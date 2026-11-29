@@ -85,6 +85,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [完了] 2026-11-29 18:30 JST / 動画の方針(冒頭2秒以内に画面の大きな変化)を追加・HF の動画生成(Wan 2.2)を使える状態に / threads-ando: notes/muse-handoff-2026-11-29_video-policy.md(threads-autopilot: CLAUDE.md にも追記) / Muse への確認依頼3件あり(申し送り §6)
 - [完了] 2026-11-29 18:40 JST / 地球儀動画 ホタテ30秒 v0(音なし)と、Muse への依頼(ホタテ投稿のコメントの読み取りと追加調査・TTS と合成) / chiri-site: notes/muse-handoff-2026-11-29_hotate-video-30s.md(ブランチ step2-design)・threads-images: video/202611/scape-hotate-30s-v0-silent.mp4 / Muse への依頼あり(§3 期限 12/01・§4)
 - [完了] 2026-11-29 19:10 JST / ホタテ地球儀動画 v2 台本(約2秒ごとに画面が変わる構成)・物語モードの拡張・GitHub Actions での撮影(Muse が push だけで動画を作れる)/ chiri-site: notes/muse-handoff-2026-11-29_hotate-video-v2.md(ブランチ step2-design) / Muse への依頼あり(画像6枚・環境整備・リサーチ2件)、ユーザーの判断あり(§7)
+- [完了] 2026-11-29 19:05 JST / ホタテ動画 v2 の画像6枚を配置(push で再撮影) / chiri-site: notes/muse-handoff-2026-11-29_hotate-video-v2-images.md(ブランチ step2-design)
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
 （まだなし）
