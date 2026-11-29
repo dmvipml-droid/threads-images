@@ -25,4 +25,6 @@
 - Muse: PM。Claude が書いたプロンプトを各 AI へ運び、実行と完了を監視し、一次フィードバックをする。
 - 調査: Muse と Gemini/NotebookLM(収集は Muse、分析は NotebookLM)。
 - 画像生成: Gemini と Hugging Face(できる限り Claude 以外から使う)。Claude は画像の仕様とプロンプトを書き、仕上がりを最終チェックする。
+- 例外(2026-11-29 ユーザー決定 b): 位置や数字の正確さが要る地図・図表だけは Claude がコードで作る。並行して Gemini 向けの地図プロンプトを改善してテストする(prompts/agents/gemini-map.md、tickets/2026-11-29_gemini-map-test_gemini.md)。合格した種類から Gemini へ移す。
+- 運用の設計: docs/ai-operating-model.md(チケット tickets/ で受け渡し、やり直しは Muse の中で2回まで、Claude に戻すのは判断と最終FBだけ)。
 - フロー: ユーザーの依頼 → Claude が目的とプロンプトを書く(申し送り) → Muse が運ぶ・実行させる・監視・一次FB → Claude が最終FB → ユーザーの承認 → 予約。

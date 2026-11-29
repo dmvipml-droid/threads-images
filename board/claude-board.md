@@ -17,6 +17,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 質問や確認待ちが発生したら「確認待ち」に書く
 
 ## 完了ログ
+- [完了] 2026-11-29 JST / AI の連携フローの改善(運用設計・チケット運用・Gemini 地図テストのチケット) / threads-ando: notes/muse-handoff-2026-11-29_ai-flow.md(すぐ実行: tickets/2026-11-29_gemini-map-test_gemini.md)
 - [完了] 2026-11-29 18:50 JST / AI 動画編集社員キット(PC の Local 接続用: フォルダ構成・セットアップ/ルール作りのプロンプト・編集ルール v0・制作手順)の準備物。インストールは未実施 / threads-ando: notes/muse-handoff-2026-11-29_video-edit-kit.md(成果物は docs/video-edit-kit/) / ユーザーの判断が要る(HyperFrames の扱い・実行場所・完成動画のチェック・dev フォルダ)+要追加調査4件
 - [完了] 2026-11-29 17:40 JST / Scape Note 2週間PDCA(11/14〜11/28)の分析と次の2週間の方針 / threads-ando: notes/muse-handoff-2026-11-29_pdca-2weeks.md / ユーザーの判断が要る(A型下書きの承認は12/05期限ほか)
 - [完了] 2026-11-23 JST / 西濃・岡山の清書を訂正(11/24業務開始、2026-11-19発表を正本に) / threads-ando: notes/muse-handoff-2026-11-23_fish-seino.md(「訂正の反映」)
