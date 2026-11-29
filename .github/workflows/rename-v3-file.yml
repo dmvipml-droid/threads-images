@@ -1,0 +1,17 @@
+name: rename-v3-file
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rename file
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git mv video/202611/scape-hotote-v3.mp4 video/202611/scape-hotate-v3.mp4
+          git commit -m "Rename scape-hotote-v3.mp4 to scape-hotate-v3.mp4"
+          git push
