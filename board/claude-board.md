@@ -17,6 +17,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 質問や確認待ちが発生したら「確認待ち」に書く
 
 ## 完了ログ
+- [完了] 2026-11-29 18:50 JST / AI 動画編集社員キット(PC の Local 接続用: フォルダ構成・セットアップ/ルール作りのプロンプト・編集ルール v0・制作手順)の準備物。インストールは未実施 / threads-ando: notes/muse-handoff-2026-11-29_video-edit-kit.md(成果物は docs/video-edit-kit/) / ユーザーの判断が要る(HyperFrames の扱い・実行場所・完成動画のチェック・dev フォルダ)+要追加調査4件
 - [完了] 2026-11-29 17:40 JST / Scape Note 2週間PDCA(11/14〜11/28)の分析と次の2週間の方針 / threads-ando: notes/muse-handoff-2026-11-29_pdca-2weeks.md / ユーザーの判断が要る(A型下書きの承認は12/05期限ほか)
 - [完了] 2026-11-23 JST / 西濃・岡山の清書を訂正(11/24業務開始、2026-11-19発表を正本に) / threads-ando: notes/muse-handoff-2026-11-23_fish-seino.md(「訂正の反映」)
 - [完了] 2026-11-23 JST / 下書き2件(魚の輸入・西濃岡山)の文面フィードバックと清書、魚の画像を配置 / threads-ando: notes/muse-handoff-2026-11-23_fish-seino.md(確認依頼2件あり)
@@ -88,6 +89,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 （まだなし）
 
 ## 確認待ち
+- 2026-11-29 / AI 動画編集社員キット: HyperFrames の扱い(推奨: まず使わず Python+ffmpeg)、編集の実行場所(推奨: 部品はクラウド・組み立ては PC)、完成動画のチェックを残すか、dev フォルダとの関係、winget/pip の導入を PC 側の Claude に任せる線引き。要追加調査4件。詳細は threads-ando: notes/muse-handoff-2026-11-29_video-edit-kit.md
 - 2026-11-23 西濃運輸・新岡山支店の裏取りは11/25までに返してほしい。27うめきたの森の見出しの扱い(詳細 threads-ando: notes/muse-handoff-2026-11-23_batch.md)
 - 2026-11-21 丸亀製麺・トレトレ倉庫は今日中に出す前提。下書きOKと画像の扱い、投稿前の軽い確認(丸亀の香川県内店舗数、長野の振替発表の有無)(詳細 threads-ando: notes/muse-handoff-2026-11-21_bulk-feedback.md)
 - 2026-11-13 LINEスタンプ第2弾：preview 2枚の画質OKか・著作権表記の名前・タイトル案・AI利用の申告(詳細 threads-ando: notes/muse-handoff-2026-11-13_stamp-wave2.md)
