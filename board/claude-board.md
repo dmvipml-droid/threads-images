@@ -81,6 +81,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [完了] 2026-11-22 21:40 JST / Voice DNA 実験の準備(文体カード試作2本・カードあり/なしの下書き各6本・目隠し比較シート) / threads-ando: notes/muse-handoff-2026-11-22_voice-dna.md(threads-autopilot: voice/ にすずの分) / ユーザーの判定が要る(下の確認待ち)
 - [完了] 2026-11-29 17:55 JST / 自動投稿ボットの投稿完全性の修正(返信画像の取得失敗は画像なしで出し直し・再送の上限撤廃と reply_complete・公開後の実在確認・復旧と再送を起動のたびに実行)と CLAUDE.md の照合の原則 / threads-ando: notes/muse-handoff-2026-11-29_post-integrity.md / ユーザーの確認が要る(下の確認待ち)
 - [完了] 2026-11-29 JST / 地球儀動画 第1号「海を2回渡るホタテ」の脚本レビュー(直した脚本の全文)・地球儀の物語モードの実装案・リサーチ用プロンプト、制作フロー変更(チェック1回)を各 CLAUDE.md に反映 / chiri-site: notes/muse-handoff-2026-11-29_globe-video-hotate.md(ブランチ step2-design) / ユーザーの判断が要る(下の確認待ち)
+- [完了] 2026-11-29 18:30 JST / 動画の方針(冒頭2秒以内に画面の大きな変化)を追加・HF の動画生成(Wan 2.2)を使える状態に / threads-ando: notes/muse-handoff-2026-11-29_video-policy.md(threads-autopilot: CLAUDE.md にも追記) / Muse への確認依頼3件あり(申し送り §6)
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
 （まだなし）
