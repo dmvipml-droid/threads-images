@@ -93,6 +93,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [完了] 2026-11-29 20:00 JST / ホタテ動画 v3 案(リール調査を受けた文字・テンポの直し)と一次FB用プロンプト / chiri-site: notes/muse-handoff-2026-11-29_hotate-video-v3-proposal.md(ブランチ step2-design)
 - [完了] 2026-11-29 20:30 JST / ホタテ動画 v2 完成品を配置、最終FB(0秒のコマの不具合を修正して撮り直し中)、v3 案の修正 / threads-images: video/202611/scape-hotate-v2.mp4 ・ chiri-site: notes/muse-handoff-2026-11-29_hotate-video-v2-final.md(ブランチ step2-design)
 - [完了] 2026-11-29 20:50 JST / 地球儀のちらつきの原因特定と修正(撮り直しは Actions で自動) / chiri-site: notes/muse-handoff-2026-11-29_globe-flicker-fix.md(ブランチ step2-design)
+- [完了] 2026-11-29 22:40 JST / ホタテ動画 v3(台本を設計からやり直し・約90秒、サムネと表示範囲、バズ動画リサーチ反映)の無音版を撮影済み(Actions 実行 46265641955、成果物 scape-hotate-video に mp4 とサムネ) / chiri-site: notes/muse-handoff-2026-11-29_hotate-video-v3.md(ブランチ step2-design) / Muse: 音声の合成(§6 ①)へ
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
 （まだなし）
@@ -119,3 +120,4 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 2026-11-29 / 投稿完全性の修正のデプロイ済み: (1) 周波数変換の残り返信4本が次の起動で自動投稿される(返信2の画像 r2.png が未配置のためテキストのみ。画像付きにするなら次の起動までに配置) (2) ヤマト東雲の queue の扱い (3) 手で投稿したズワイガニ・サウジ・焼津はボットの返信対象外。詳細 threads-ando: notes/muse-handoff-2026-11-29_post-integrity.md §3・§5
 - 2026-11-29 / 地球儀動画(ホタテ): 直した脚本でよいか(特に締め)、動画化の方法(おすすめは物語モード+1コマずつ撮る、約3〜4日)、60秒版も作るか、TTS をどこで作るか。S7 の中国向けの現状は制作直前に再確認。詳細は chiri-site: notes/muse-handoff-2026-11-29_globe-video-hotate.md
 - 2026-11-29 / ホタテ30秒動画 v0: 映像の方向でよいか(Muse には muse.ai のチャットで依頼済み)。詳細は chiri-site: notes/muse-handoff-2026-11-29_hotate-video-30s.md
+- 2026-11-29 / ホタテ動画 v3: 完成品(映像+音声)の分かりやすさとペース、減税の誤解への答えを投稿の自己返信で扱う形でよいか。詳細は chiri-site: notes/muse-handoff-2026-11-29_hotate-video-v3.md
