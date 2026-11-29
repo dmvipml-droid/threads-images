@@ -95,6 +95,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [完了] 2026-11-29 20:30 JST / ホタテ動画 v2 完成品を配置、最終FB(0秒のコマの不具合を修正して撮り直し中)、v3 案の修正 / threads-images: video/202611/scape-hotate-v2.mp4 ・ chiri-site: notes/muse-handoff-2026-11-29_hotate-video-v2-final.md(ブランチ step2-design)
 - [完了] 2026-11-29 20:50 JST / 地球儀のちらつきの原因特定と修正(撮り直しは Actions で自動) / chiri-site: notes/muse-handoff-2026-11-29_globe-flicker-fix.md(ブランチ step2-design)
 - [完了] 2026-11-29 22:40 JST / ホタテ動画 v3(台本を設計からやり直し・約90秒、サムネと表示範囲、バズ動画リサーチ反映)の無音版を撮影済み(Actions 実行 46265641955、成果物 scape-hotate-video に mp4 とサムネ) / chiri-site: notes/muse-handoff-2026-11-29_hotate-video-v3.md(ブランチ step2-design) / Muse: 音声の合成(§6 ①)へ
+- [完了] 2026-11-29 23:05 JST / ホタテ動画 v3: 禁輸前の中国の場面を追加して再撮影(実行 46268589792、約98秒)、収まらない3行のナレーションを短縮 / chiri-site: notes/muse-handoff-2026-11-29_hotate-video-v3.md(§2d・§12、ブランチ step2-design)
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
 （まだなし）
