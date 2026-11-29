@@ -97,6 +97,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [完了] 2026-11-29 22:40 JST / ホタテ動画 v3(台本を設計からやり直し・約90秒、サムネと表示範囲、バズ動画リサーチ反映)の無音版を撮影済み(Actions 実行 46265641955、成果物 scape-hotate-video に mp4 とサムネ) / chiri-site: notes/muse-handoff-2026-11-29_hotate-video-v3.md(ブランチ step2-design) / Muse: 音声の合成(§6 ①)へ
 - [完了] 2026-11-29 23:05 JST / ホタテ動画 v3: 禁輸前の中国の場面を追加して再撮影(実行 46268589792、約98秒)、収まらない3行のナレーションを短縮 / chiri-site: notes/muse-handoff-2026-11-29_hotate-video-v3.md(§2d・§12、ブランチ step2-design)
 - [完了] 2026-11-30 01:30 JST / ホタテ動画 v4 台本(元投稿の型・無音なし・見立てで締め、22場面、見込み約2分50秒)と、ナレーション実測から場面を決める仕組み。下見版を撮影中(実行 46281378490)/ chiri-site: notes/muse-handoff-2026-11-30_hotate-video-v4.md(ブランチ step2-design) / Muse: ナレーション22本を合成→durations.json を push(§3)
+- [完了] 2026-11-30 02:10 JST / ホタテ動画 v4: #5(俵物)の文を出典に合わせて確定(build_story_hotate.py 反映済み) / chiri-site: notes/muse-handoff-2026-11-30_hotate-video-v4.md(§12、ブランチ step2-design) / Muse: 22行の合成→durations.json を push
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
 （まだなし）
