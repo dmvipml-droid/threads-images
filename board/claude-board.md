@@ -17,6 +17,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 質問や確認待ちが発生したら「確認待ち」に書く
 
 ## 完了ログ
+- [完了] 2026-11-29 20:40 JST / 方向転換を受けた「既存下書きの見直し＋未下書きネタの投稿化」の実行依頼プロンプト(①実行用・②一次FB用・③やり直し用)を作成。本作業は未着手 / threads-ando: notes/muse-handoff-2026-11-29_redirect-drafts-prompt.md / ユーザーの判断は不要(送信前に Muse が入力ファイルを置く。12/05 期限の A型があるため送信は 11/30 中)
 - [完了] 2026-11-29 JST / 一次FB を二段構えに(Claude の条件+Muse の追加観点で補い合う) / threads-ando: notes/muse-handoff-2026-11-29_ai-flow.md(追記)
 - [完了] 2026-11-29 JST / 一次FB用プロンプトも Claude が書く形に(チケットのひな形・Gemini 地図テンプレート・テストチケット・CLAUDE.md) / threads-ando: notes/muse-handoff-2026-11-29_ai-flow.md(追記)
 - [完了] 2026-11-29 JST / AI の連携フローの改善(運用設計・チケット運用・Gemini 地図テストのチケット) / threads-ando: notes/muse-handoff-2026-11-29_ai-flow.md(すぐ実行: tickets/2026-11-29_gemini-map-test_gemini.md)
