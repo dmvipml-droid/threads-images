@@ -17,6 +17,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 質問や確認待ちが発生したら「確認待ち」に書く
 
 ## 完了ログ
+- [完了] 2026-11-29 23:20 JST / Threads過去投稿のX・note展開の全体方針(方針文書・再利用プロンプト2本・初回2テーマの作業設計。下書きは未着手) / threads-ando: notes/muse-handoff-2026-11-29_crosspost-policy.md / ユーザーの判断が要る(初回2本目を八代→千歳に変更する案ほか5点)
 - [完了] 2026-11-29 20:40 JST / 方向転換を受けた「既存下書きの見直し＋未下書きネタの投稿化」の実行依頼プロンプト(①実行用・②一次FB用・③やり直し用)を作成。本作業は未着手 / threads-ando: notes/muse-handoff-2026-11-29_redirect-drafts-prompt.md / ユーザーの判断は不要(送信前に Muse が入力ファイルを置く。12/05 期限の A型があるため送信は 11/30 中)
 - [完了] 2026-11-29 JST / 一次FB を二段構えに(Claude の条件+Muse の追加観点で補い合う) / threads-ando: notes/muse-handoff-2026-11-29_ai-flow.md(追記)
 - [完了] 2026-11-29 JST / 一次FB用プロンプトも Claude が書く形に(チケットのひな形・Gemini 地図テンプレート・テストチケット・CLAUDE.md) / threads-ando: notes/muse-handoff-2026-11-29_ai-flow.md(追記)
@@ -99,6 +100,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 （まだなし）
 
 ## 確認待ち
+- X・note展開の方針: 初回2テーマ(ホタテ＋千歳の案)、noteの原稿担当、Threads元投稿への訂正返信、note無料、本数 → threads-ando: notes/muse-handoff-2026-11-29_crosspost-policy.md「ユーザーの確認・判断が要る点」
 - 2026-11-29 / AI 動画編集社員キット: HyperFrames の扱い(推奨: まず使わず Python+ffmpeg)、編集の実行場所(推奨: 部品はクラウド・組み立ては PC)、完成動画のチェックを残すか、dev フォルダとの関係、winget/pip の導入を PC 側の Claude に任せる線引き。要追加調査4件。詳細は threads-ando: notes/muse-handoff-2026-11-29_video-edit-kit.md
 - 2026-11-23 西濃運輸・新岡山支店の裏取りは11/25までに返してほしい。27うめきたの森の見出しの扱い(詳細 threads-ando: notes/muse-handoff-2026-11-23_batch.md)
 - 2026-11-21 丸亀製麺・トレトレ倉庫は今日中に出す前提。下書きOKと画像の扱い、投稿前の軽い確認(丸亀の香川県内店舗数、長野の振替発表の有無)(詳細 threads-ando: notes/muse-handoff-2026-11-21_bulk-feedback.md)
