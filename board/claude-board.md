@@ -17,6 +17,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 質問や確認待ちが発生したら「確認待ち」に書く
 
 ## 完了ログ
+- [完了] 2026-11-29 17:40 JST / Scape Note 2週間PDCA(11/14〜11/28)の分析と次の2週間の方針 / threads-ando: notes/muse-handoff-2026-11-29_pdca-2weeks.md / ユーザーの判断が要る(A型下書きの承認は12/05期限ほか)
 - [完了] 2026-11-23 JST / 西濃・岡山の清書を訂正(11/24業務開始、2026-11-19発表を正本に) / threads-ando: notes/muse-handoff-2026-11-23_fish-seino.md(「訂正の反映」)
 - [完了] 2026-11-23 JST / 下書き2件(魚の輸入・西濃岡山)の文面フィードバックと清書、魚の画像を配置 / threads-ando: notes/muse-handoff-2026-11-23_fish-seino.md(確認依頼2件あり)
 - [完了] 2026-11-23 JST / Gemini 画像 37(差し替え版)を配置・image_url 設定 / threads-ando: notes/muse-handoff-2026-11-23_gemini-images-37-51-62-64.md
@@ -99,3 +100,4 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 2026-11-22 / Scape Note の方向性: 見出しの方向(案A〜E)、次の機能の優先順(おすすめ: 産地 → 商社 → 都道府県)、方針書から子ども・共通テスト向けの記述を外してよいか。決まった機能から申し送り §6 のリサーチを標準形で実行。詳細は chiri-site: notes/muse-handoff-2026-11-22_direction-meeting.md
 - 2026-11-22 / Context7 の導入コマンドをユーザーの PC で実行(おすすめは --scope user 付き)。Voice DNA の手本投稿パック待ち(置き場所の指定あり)。詳細 threads-ando: notes/muse-handoff-2026-11-22_ai-tools-decisions.md
 - 2026-11-22 / Voice DNA 目隠し判定: threads-ando の voice/experiment-2026-11-22/blind-sheet.md の回答欄6行を埋める(key.md は判定後に開く)。詳細 threads-ando: notes/muse-handoff-2026-11-22_voice-dna.md
+- 2026-11-29 / Scape Note 2週間PDCA: (1) 立地ニュース型(A型)下書きの承認、優先13本・期限12/05 (2) 配分の変更(A型6割以上・概念/地学は出さない・雑学は週2本まで) (3) 2週間は毎日2本で土日の3本目は在庫次第 (4) プロフィールと固定投稿の見直し (5) 締めの問いの試行。詳細 threads-ando: notes/muse-handoff-2026-11-29_pdca-2weeks.md §10
