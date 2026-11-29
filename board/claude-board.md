@@ -96,6 +96,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [完了] 2026-11-29 20:50 JST / 地球儀のちらつきの原因特定と修正(撮り直しは Actions で自動) / chiri-site: notes/muse-handoff-2026-11-29_globe-flicker-fix.md(ブランチ step2-design)
 - [完了] 2026-11-29 22:40 JST / ホタテ動画 v3(台本を設計からやり直し・約90秒、サムネと表示範囲、バズ動画リサーチ反映)の無音版を撮影済み(Actions 実行 46265641955、成果物 scape-hotate-video に mp4 とサムネ) / chiri-site: notes/muse-handoff-2026-11-29_hotate-video-v3.md(ブランチ step2-design) / Muse: 音声の合成(§6 ①)へ
 - [完了] 2026-11-29 23:05 JST / ホタテ動画 v3: 禁輸前の中国の場面を追加して再撮影(実行 46268589792、約98秒)、収まらない3行のナレーションを短縮 / chiri-site: notes/muse-handoff-2026-11-29_hotate-video-v3.md(§2d・§12、ブランチ step2-design)
+- [完了] 2026-11-30 01:30 JST / ホタテ動画 v4 台本(元投稿の型・無音なし・見立てで締め、22場面、見込み約2分50秒)と、ナレーション実測から場面を決める仕組み。下見版を撮影中(実行 46281378490)/ chiri-site: notes/muse-handoff-2026-11-30_hotate-video-v4.md(ブランチ step2-design) / Muse: ナレーション22本を合成→durations.json を push(§3)
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
 （まだなし）
@@ -124,3 +125,4 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 2026-11-29 / 地球儀動画(ホタテ): 直した脚本でよいか(特に締め)、動画化の方法(おすすめは物語モード+1コマずつ撮る、約3〜4日)、60秒版も作るか、TTS をどこで作るか。S7 の中国向けの現状は制作直前に再確認。詳細は chiri-site: notes/muse-handoff-2026-11-29_globe-video-hotate.md
 - 2026-11-29 / ホタテ30秒動画 v0: 映像の方向でよいか(Muse には muse.ai のチャットで依頼済み)。詳細は chiri-site: notes/muse-handoff-2026-11-29_hotate-video-30s.md
 - 2026-11-29 / ホタテ動画 v3: 完成品(映像+音声)の分かりやすさとペース、減税の誤解への答えを投稿の自己返信で扱う形でよいか。詳細は chiri-site: notes/muse-handoff-2026-11-29_hotate-video-v3.md
+- 2026-11-30 / ホタテ動画 v4: 完成品(見込み約2分50秒)の流れ・ペース・締め。長ければ申し送り §6 の削る候補。詳細は chiri-site: notes/muse-handoff-2026-11-30_hotate-video-v4.md
