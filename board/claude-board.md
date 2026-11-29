@@ -82,6 +82,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [完了] 2026-11-29 17:55 JST / 自動投稿ボットの投稿完全性の修正(返信画像の取得失敗は画像なしで出し直し・再送の上限撤廃と reply_complete・公開後の実在確認・復旧と再送を起動のたびに実行)と CLAUDE.md の照合の原則 / threads-ando: notes/muse-handoff-2026-11-29_post-integrity.md / ユーザーの確認が要る(下の確認待ち)
 - [完了] 2026-11-29 JST / 地球儀動画 第1号「海を2回渡るホタテ」の脚本レビュー(直した脚本の全文)・地球儀の物語モードの実装案・リサーチ用プロンプト、制作フロー変更(チェック1回)を各 CLAUDE.md に反映 / chiri-site: notes/muse-handoff-2026-11-29_globe-video-hotate.md(ブランチ step2-design) / ユーザーの判断が要る(下の確認待ち)
 - [完了] 2026-11-29 18:30 JST / 動画の方針(冒頭2秒以内に画面の大きな変化)を追加・HF の動画生成(Wan 2.2)を使える状態に / threads-ando: notes/muse-handoff-2026-11-29_video-policy.md(threads-autopilot: CLAUDE.md にも追記) / Muse への確認依頼3件あり(申し送り §6)
+- [完了] 2026-11-29 18:40 JST / 地球儀動画 ホタテ30秒 v0(音なし)と、Muse への依頼(ホタテ投稿のコメントの読み取りと追加調査・TTS と合成) / chiri-site: notes/muse-handoff-2026-11-29_hotate-video-30s.md(ブランチ step2-design)・threads-images: video/202611/scape-hotate-30s-v0-silent.mp4 / Muse への依頼あり(§3 期限 12/01・§4)
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
 （まだなし）
@@ -106,3 +107,4 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 2026-11-29 / Scape Note 2週間PDCA: (1) 立地ニュース型(A型)下書きの承認、優先13本・期限12/05 (2) 配分の変更(A型6割以上・概念/地学は出さない・雑学は週2本まで) (3) 2週間は毎日2本で土日の3本目は在庫次第 (4) プロフィールと固定投稿の見直し (5) 締めの問いの試行。詳細 threads-ando: notes/muse-handoff-2026-11-29_pdca-2weeks.md §10
 - 2026-11-29 / 投稿完全性の修正のデプロイ済み: (1) 周波数変換の残り返信4本が次の起動で自動投稿される(返信2の画像 r2.png が未配置のためテキストのみ。画像付きにするなら次の起動までに配置) (2) ヤマト東雲の queue の扱い (3) 手で投稿したズワイガニ・サウジ・焼津はボットの返信対象外。詳細 threads-ando: notes/muse-handoff-2026-11-29_post-integrity.md §3・§5
 - 2026-11-29 / 地球儀動画(ホタテ): 直した脚本でよいか(特に締め)、動画化の方法(おすすめは物語モード+1コマずつ撮る、約3〜4日)、60秒版も作るか、TTS をどこで作るか。S7 の中国向けの現状は制作直前に再確認。詳細は chiri-site: notes/muse-handoff-2026-11-29_globe-video-hotate.md
+- 2026-11-29 / ホタテ30秒動画 v0: 映像の方向でよいか。Claude in Chrome で Muse に直接頼むための Muse の画面の URL。詳細は chiri-site: notes/muse-handoff-2026-11-29_hotate-video-30s.md
