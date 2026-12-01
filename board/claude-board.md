@@ -99,6 +99,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [完了] 2026-11-30 01:30 JST / ホタテ動画 v4 台本(元投稿の型・無音なし・見立てで締め、22場面、見込み約2分50秒)と、ナレーション実測から場面を決める仕組み。下見版を撮影中(実行 46281378490)/ chiri-site: notes/muse-handoff-2026-11-30_hotate-video-v4.md(ブランチ step2-design) / Muse: ナレーション22本を合成→durations.json を push(§3)
 - [完了] 2026-11-30 02:10 JST / ホタテ動画 v4: #5(俵物)の文を出典に合わせて確定(build_story_hotate.py 反映済み) / chiri-site: notes/muse-handoff-2026-11-30_hotate-video-v4.md(§12、ブランチ step2-design) / Muse: 22行の合成→durations.json を push
 - [完了] 2026-12-01 23:40 JST / Scape Note 週次PDCA W49(型別の勝敗・方向性は継続・12/13 の見通し・翌週の重点・優先順の次アクション) / threads-ando: notes/muse-handoff-2026-12-01_pdca-w49.md / ユーザーの判断が要る(下の確認待ち)
+- [完了] 2026-12-01 23:50 JST / 返信説明画像17枚を ando/202611/ に配置(届いた名前のずれ3枚は内容に合わせて 18-r1・25-r1・37-r4 に。バンダイ堺の JSON は変更不要) / threads-ando: notes/muse-handoff-2026-12-01_reply-images-17.md / ユーザーの判断が要る(下の確認待ち)
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
 （まだなし）
@@ -129,3 +130,4 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 2026-11-29 / ホタテ動画 v3: 完成品(映像+音声)の分かりやすさとペース、減税の誤解への答えを投稿の自己返信で扱う形でよいか。詳細は chiri-site: notes/muse-handoff-2026-11-29_hotate-video-v3.md
 - 2026-11-30 / ホタテ動画 v4: 完成品(見込み約2分50秒)の流れ・ペース・締め。長ければ申し送り §6 の削る候補。詳細は chiri-site: notes/muse-handoff-2026-11-30_hotate-video-v4.md
 - 2026-12-01 / Scape Note W49: (1) 承認待ち4本の判断(マツダ・人工イクラは 12/05 期限、サバはモノの往復枠) (2) Muse が 12/03 までに上げる A型下書きのまとめ承認。詳細 threads-ando: notes/muse-handoff-2026-12-01_pdca-w49.md §e
+- 2026-12-01 / 返信説明画像17枚: 地図の位置の誤り5枚(17-r2・20-r3・23-r1・51-r2・64-r4)と数字と絵が合わない2枚(25-r1・15-r2)を予約前に作り直すか、「イメージ」表記を足すか。詳細 threads-ando: notes/muse-handoff-2026-12-01_reply-images-17.md §4
