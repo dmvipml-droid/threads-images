@@ -101,6 +101,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
 （まだなし）
+- [完了] 2026-12-01 23:40 JST / Scape Note 週次PDCA W49(型別の勝敗・方向性は継続・12/13 の見通し・翌週の重点・優先順の次アクション) / threads-ando: notes/muse-handoff-2026-12-01_pdca-w49.md / ユーザーの判断が要る(下の確認待ち)
 
 ## 確認待ち
 - X・note展開の方針: 初回2テーマ(ホタテ＋千歳の案)、noteの原稿担当、Threads元投稿への訂正返信、note無料、本数 → threads-ando: notes/muse-handoff-2026-11-29_crosspost-policy.md「ユーザーの確認・判断が要る点」
@@ -127,3 +128,4 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 2026-11-29 / ホタテ30秒動画 v0: 映像の方向でよいか(Muse には muse.ai のチャットで依頼済み)。詳細は chiri-site: notes/muse-handoff-2026-11-29_hotate-video-30s.md
 - 2026-11-29 / ホタテ動画 v3: 完成品(映像+音声)の分かりやすさとペース、減税の誤解への答えを投稿の自己返信で扱う形でよいか。詳細は chiri-site: notes/muse-handoff-2026-11-29_hotate-video-v3.md
 - 2026-11-30 / ホタテ動画 v4: 完成品(見込み約2分50秒)の流れ・ペース・締め。長ければ申し送り §6 の削る候補。詳細は chiri-site: notes/muse-handoff-2026-11-30_hotate-video-v4.md
+- 2026-12-01 / Scape Note W49: (1) 承認待ち4本の判断(マツダ・人工イクラは 12/05 期限、サバはモノの往復枠) (2) Muse が 12/03 までに上げる A型下書きのまとめ承認。詳細 threads-ando: notes/muse-handoff-2026-12-01_pdca-w49.md §e
