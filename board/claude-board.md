@@ -17,6 +17,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 質問や確認待ちが発生したら「確認待ち」に書く
 
 ## 完了ログ
+- [参考・重複] 2026-12-03 14:15 JST / 千歳DHL の X 再言・note 完全版の別版(同じ依頼が別チャットでも実行され、正本は main の 7631538。main は上書きしていない) / threads-ando: notes/muse-handoff-2026-12-03_chitose-dhl.md(ブランチ claude/chitose-dhl-alt-20261203) / ユーザーの判断が要る(正本の版で進める前提。ただし正本の X2「預かるのは保守部品」は DHL 発表の製造装置・材料が抜けている点、地図の前に倉庫と工場の位置の確認が要る点は、正本に取り込むかを判断してほしい)
 - [完了] 2026-12-03 13:46 JST / ホタテ X再言(x.json)・note完全版の原稿(note.md/note-meta.json)、カード F244・F245 / threads-ando: notes/muse-handoff-2026-12-03_hotate.md / ユーザーの確認は不要(裏取り待ち: Muse が §9 のプロンプトで追加リサーチ → U1〜U4 が「正しい」ならClaudeの最終FBへ)
 - [参考・重複] 2026-12-03 14:10 JST / ホタテ X再言・note完全版の別版(同じ依頼が別チャットでも実行され、正本は main の 5e488c0。main は上書きしていない) / threads-ando: notes/muse-handoff-2026-12-03_hotate-crosspost.md(ブランチ claude/hotate-crosspost-alt) / 判断は不要(正本の版で進める。別版を使う場合だけ Claude に戻す)
 - [完了] 2026-12-03 13:55 JST / バンダイ堺(op #22)の新フック画像 ando/202611/ando-20261121-37b.png を新規作成・配置(image_url の差し替えは Muse) / threads-ando: notes/muse-handoff-2026-12-03_bandai-hook-image.md / テキスト＋画像でユーザーチェックへ(期限 12/05)
