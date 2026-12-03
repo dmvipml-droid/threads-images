@@ -104,11 +104,13 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [完了] 2026-12-01 23:50 JST / 返信説明画像17枚を ando/202611/ に配置(届いた名前のずれ3枚は内容に合わせて 18-r1・25-r1・37-r4 に。バンダイ堺の JSON は変更不要) / threads-ando: notes/muse-handoff-2026-12-01_reply-images-17.md / ユーザーの判断が要る(下の確認待ち)
 - [完了] 2026-12-02 00:35 JST / 返信説明画像2枚を文字の修正版で上書き(ando/202611/ando-20261121-23-r1.png・-37-r4.png) / threads-ando: notes/muse-handoff-2026-12-02_reply-images-fix2.md / 新たな判断は不要(23-r1 のピン位置は 12/01 の確認待ちのまま)
 - [完了] 2026-12-02 01:50 JST / 操作盤の差し戻し3本(バンダイ堺・舟橋村・丸亀製麺)の文面フィードバックと最終文面、丸亀フック画像の日付なし版(ando/202611/ando-20261121-01b.png) / threads-ando: notes/muse-handoff-2026-12-02_panel-feedback.md / ユーザーの判断が要る(下の確認待ち)
+- [完了] 2026-12-03 14:10 JST / 千歳DHL の X 再言(7投稿の清書)と note 完全版の原稿(約5,600字)、カード F242・F243・V004 / threads-ando: notes/muse-handoff-2026-12-03_chitose-dhl-crosspost.md / ユーザーの判断が要る(下の確認待ち)
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
 （まだなし）
 
 ## 確認待ち
+- 2026-12-03 千歳DHL の X・note: 完成セットの承認、note 第4章を「外部コメント0件→想定の疑問」で組んだ形でよいか、note を追加リサーチ(国際貨物量・EUV など)の結果を待たず先に出すか(おすすめ: 先に出す)。詳細 threads-ando: notes/muse-handoff-2026-12-03_chitose-dhl-crosspost.md §13
 - 2026-12-02 操作盤の差し戻し3本: バンダイのフック案の選択と 12/05 の期限、舟橋村の返信1画像を外すか、丸亀の返信2「835店舗」を削るか(詳細 threads-ando: notes/muse-handoff-2026-12-02_panel-feedback.md §4)
 - X・note展開の方針: 初回2テーマ(ホタテ＋千歳の案)、noteの原稿担当、Threads元投稿への訂正返信、note無料、本数 → threads-ando: notes/muse-handoff-2026-11-29_crosspost-policy.md「ユーザーの確認・判断が要る点」
 - 2026-11-29 / AI 動画編集社員キット: HyperFrames の扱い(推奨: まず使わず Python+ffmpeg)、編集の実行場所(推奨: 部品はクラウド・組み立ては PC)、完成動画のチェックを残すか、dev フォルダとの関係、winget/pip の導入を PC 側の Claude に任せる線引き。要追加調査4件。詳細は threads-ando: notes/muse-handoff-2026-11-29_video-edit-kit.md
