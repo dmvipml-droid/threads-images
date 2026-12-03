@@ -17,6 +17,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 質問や確認待ちが発生したら「確認待ち」に書く
 
 ## 完了ログ
+- [完了] 2026-12-03 13:46 JST / ホタテ X再言(x.json)・note完全版の原稿(note.md/note-meta.json)、カード F244・F245 / threads-ando: notes/muse-handoff-2026-12-03_hotate.md / ユーザーの確認は不要(裏取り待ち: Muse が §9 のプロンプトで追加リサーチ → U1〜U4 が「正しい」ならClaudeの最終FBへ)
 - [参考・重複] 2026-12-03 14:10 JST / ホタテ X再言・note完全版の別版(同じ依頼が別チャットでも実行され、正本は main の 5e488c0。main は上書きしていない) / threads-ando: notes/muse-handoff-2026-12-03_hotate-crosspost.md(ブランチ claude/hotate-crosspost-alt) / 判断は不要(正本の版で進める。別版を使う場合だけ Claude に戻す)
 - [完了] 2026-12-03 13:55 JST / バンダイ堺(op #22)の新フック画像 ando/202611/ando-20261121-37b.png を新規作成・配置(image_url の差し替えは Muse) / threads-ando: notes/muse-handoff-2026-12-03_bandai-hook-image.md / テキスト＋画像でユーザーチェックへ(期限 12/05)
 - [完了] 2026-12-02 01:55 JST / 貨物列車う回ルート図 ando/202611/ando-20261121-17-r2.png を海岸線データで作り直し・上書き(op #26) / threads-ando: notes/muse-handoff-2026-12-02_kamotsu-map-fix.md / raw URL の表示確認を Muse に依頼、凡例「所要時間短」の扱いはユーザー判断(任意)
