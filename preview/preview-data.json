@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-02 18:29 JST",
+ "generated_at": "2026-12-03 18:51 JST",
  "counts": {
   "news": 42,
   "draft": 62,
   "claude": 0,
   "checking": 7,
-  "approved": 5,
-  "posted": 49,
+  "approved": 3,
+  "posted": 51,
   "held": 7
  },
  "items": [
@@ -3040,7 +3040,7 @@
     "生産が静岡に集まっていると、全国や海外へ運ぶ道すじも、静岡から始まる線に限られます。\n\n大阪にもう1つ拠点があれば、西日本の港からも出荷できます。物流施設の中に工場を置けば、作ったものをすぐに運ぶ側へ渡せる。静岡の外に2つめの拠点を置いた理由は、そう読めます。",
     "今後の見立てとしては、海外への出荷が増えるなら、静岡と大阪の2つの拠点から、届け先に近い港を使い分ける形が強まるかもしれません。\n\nでは、ほかのメーカーの工場は、どこに2つめの拠点を置くでしょう。\n\nニュースの「なぜそこで?」を地理で読み解くメディアも作ろうとしています。応援してもらえると嬉しいです。\nhttps://www.threads.com/share/FDaknqR04"
    ],
-   "image_url": "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-37.png",
+   "image_url": "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-37b.png",
    "reply_image_urls": [
     null,
     null,
@@ -3324,74 +3324,6 @@
    "anticipated_pushback": null,
    "fact_ids": [
     "F214"
-   ],
-   "score": null,
-   "score_reason": null
-  },
-  {
-   "id": "queue/ando-draft-nagano-fans.json",
-   "group": "approved",
-   "kind": "post",
-   "status": "approved",
-   "phase": null,
-   "source": "queue/ando-draft-nagano-fans.json",
-   "topic_tag": "地理",
-   "post_type": "news",
-   "text": "長野市のライブが延期になっても、\nファンは長野に来ていました。\n\nなぜ、公演がなくなったのに、人は長野に集まったのか",
-   "reply_texts": [
-    "Mrs. GREEN APPLEの長野公演(11月18・19日、長野市ビッグハット)は、メンバーのインフルエンザのため、15日に延期が発表されました。\n\n市内のホテルでは、予約の半数ほどがキャンセルになったといいます。それでも、そのまま長野を訪れたファンがいました(信濃毎日新聞)。",
-    "18日の朝、善光寺の仲見世通りの店では、長野限定のメタルチャームを求めて、開店前から100人以上が並びました。一番乗りは、午前2時半に茨城県の自宅を車で出た人だったそうです。\n\nライブはなくなっても、「長野でしか買えない物」は残っていました。",
-    "もう一つ残っていたのが、行き先です。長野はキーボードの藤澤涼架さんの出身地で、ゆかりの店や場所を巡る「聖地巡礼」の行き先が、もともと街の中にありました。\n\nしかも行列ができたのは、善光寺の参道の商店街です。参拝客が歩いて回ることを前提にできた通りなので、人が集まっても、歩いて巡る旅の受け皿になります。",
-    "公演が消えても、街の側には「ここでしか買えない物」「ゆかりの場所」「歩いて回れる参道」が残っていました。だから旅の目的地が、会場から街そのものに切り替わったんです。\n\nちなみに、地理の言葉でいうと、善光寺の周りのように、寺や神社への参拝客を相手に店が集まってできた町を「門前町」と呼びます。",
-    "今後の見立てとしては、振替の日程は2027年3月23日・24日に決まりました。同じ人の流れがもう一度長野に来るのか、それとも今回の「街めぐり」で一度来た人が多い分、流れが変わるのかが次に見るところです。\n\nニュースの「なぜそこで?」を地理で読み解くメディアも作ろうとしています。応援してもらえると嬉しいです。\nhttps://www.threads.com/share/FDaknqR04"
-   ],
-   "image_url": "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-05.png",
-   "reply_image_urls": [
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "hook_rationale": null,
-   "expected_reaction": null,
-   "anticipated_pushback": null,
-   "fact_ids": [
-    "F123"
-   ],
-   "score": null,
-   "score_reason": null
-  },
-  {
-   "id": "queue/ando-draft-naoshima-suido.json",
-   "group": "approved",
-   "kind": "post",
-   "status": "approved",
-   "phase": null,
-   "source": "queue/ando-draft-naoshima-suido.json",
-   "topic_tag": "地理",
-   "post_type": "news",
-   "text": "香川県の直島の水道水は、\n岡山県から海の底を通って届きます。\n\nなぜ、香川の島が、県境の向こうから水を引くのか",
-   "reply_texts": [
-    "直島と、岡山県倉敷市の児島を結ぶ新しい航路の話が進んでいます。2026年11月、倉敷市長と直島町長が共同宣言書を結びました。2027年度に試験運航、2028年4月の本格運行を目指す計画です(岡山放送)。\n\n航路はこれからですが、直島と岡山側のつながりは、実は島の蛇口の中にもう通っています。",
-    "水道の水は、自分の町の川やダムからとるもの、と思いがちです。直島も、もともとは島の中の直島ダムが唯一の水がめでした。\n\nところが1967年の大干ばつで、そのダムが底をつき始めます。同じころ島では、新しい製錬所の計画や観光開発も進み、使う水はさらに増える見込みでした。",
-    "そこで目を向けたのが、海をはさんだ岡山県玉野市です。直島は、玉野市の南わずか3kmの位置にあります。\n\n1968年、玉野市から1日最大5,000トンの水を分けてもらうことが決まり、海の底に水を送る管を通しました。1969年10月30日に管のバルブが開かれ、岡山側の水が島に届き始めます。",
-    "直島は、県の境で見れば香川県の町です。けれど、すぐ目の前の対岸は岡山県。水がいちばん足りなくなったとき、頼れたのは同じ県の中ではなく、3km先の対岸でした。\n\n国の資料でも、岡山の高梁川の水道用水が、直島町にも配られているとされています。",
-    "今後の見立てとしては、児島との新しい航路が計画どおり動けば、直島は水だけでなく人の行き来でも、岡山側との結びつきを強めることになりそうです。\n\nちなみに、地理の言葉でいうと、県や市の境とは別に、暮らしが実際につながっている範囲を「生活圏」といいます。\n\nニュースの「なぜそこで?」を地理で読み解くメディアも作ろうとしています。応援してもらえると嬉しいです。\nhttps://www.threads.com/share/FDaknqR04"
-   ],
-   "image_url": "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-24.png",
-   "reply_image_urls": [
-    null,
-    null,
-    "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-24-r3.png",
-    null,
-    null
-   ],
-   "hook_rationale": null,
-   "expected_reaction": null,
-   "anticipated_pushback": null,
-   "fact_ids": [
-    "F190"
    ],
    "score": null,
    "score_reason": null
@@ -4108,6 +4040,74 @@
    "anticipated_pushback": null,
    "fact_ids": [
     "F172"
+   ],
+   "score": null,
+   "score_reason": null
+  },
+  {
+   "id": "queue/ando-draft-nagano-fans.json",
+   "group": "posted",
+   "kind": "post",
+   "status": "posted",
+   "phase": null,
+   "source": "queue/ando-draft-nagano-fans.json",
+   "topic_tag": "地理",
+   "post_type": "news",
+   "text": "長野市のライブが延期になっても、\nファンは長野に来ていました。\n\nなぜ、公演がなくなったのに、人は長野に集まったのか",
+   "reply_texts": [
+    "Mrs. GREEN APPLEの長野公演(11月18・19日、長野市ビッグハット)は、メンバーのインフルエンザのため、15日に延期が発表されました。\n\n市内のホテルでは、予約の半数ほどがキャンセルになったといいます。それでも、そのまま長野を訪れたファンがいました(信濃毎日新聞)。",
+    "18日の朝、善光寺の仲見世通りの店では、長野限定のメタルチャームを求めて、開店前から100人以上が並びました。一番乗りは、午前2時半に茨城県の自宅を車で出た人だったそうです。\n\nライブはなくなっても、「長野でしか買えない物」は残っていました。",
+    "もう一つ残っていたのが、行き先です。長野はキーボードの藤澤涼架さんの出身地で、ゆかりの店や場所を巡る「聖地巡礼」の行き先が、もともと街の中にありました。\n\nしかも行列ができたのは、善光寺の参道の商店街です。参拝客が歩いて回ることを前提にできた通りなので、人が集まっても、歩いて巡る旅の受け皿になります。",
+    "公演が消えても、街の側には「ここでしか買えない物」「ゆかりの場所」「歩いて回れる参道」が残っていました。だから旅の目的地が、会場から街そのものに切り替わったんです。\n\nちなみに、地理の言葉でいうと、善光寺の周りのように、寺や神社への参拝客を相手に店が集まってできた町を「門前町」と呼びます。",
+    "今後の見立てとしては、振替の日程は2027年3月23日・24日に決まりました。同じ人の流れがもう一度長野に来るのか、それとも今回の「街めぐり」で一度来た人が多い分、流れが変わるのかが次に見るところです。\n\nニュースの「なぜそこで?」を地理で読み解くメディアも作ろうとしています。応援してもらえると嬉しいです。\nhttps://www.threads.com/share/FDaknqR04"
+   ],
+   "image_url": "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-05.png",
+   "reply_image_urls": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "hook_rationale": null,
+   "expected_reaction": null,
+   "anticipated_pushback": null,
+   "fact_ids": [
+    "F123"
+   ],
+   "score": null,
+   "score_reason": null
+  },
+  {
+   "id": "queue/ando-draft-naoshima-suido.json",
+   "group": "posted",
+   "kind": "post",
+   "status": "posted",
+   "phase": null,
+   "source": "queue/ando-draft-naoshima-suido.json",
+   "topic_tag": "地理",
+   "post_type": "news",
+   "text": "香川県の直島の水道水は、\n岡山県から海の底を通って届きます。\n\nなぜ、香川の島が、県境の向こうから水を引くのか",
+   "reply_texts": [
+    "直島と、岡山県倉敷市の児島を結ぶ新しい航路の話が進んでいます。2026年11月、倉敷市長と直島町長が共同宣言書を結びました。2027年度に試験運航、2028年4月の本格運行を目指す計画です(岡山放送)。\n\n航路はこれからですが、直島と岡山側のつながりは、実は島の蛇口の中にもう通っています。",
+    "水道の水は、自分の町の川やダムからとるもの、と思いがちです。直島も、もともとは島の中の直島ダムが唯一の水がめでした。\n\nところが1967年の大干ばつで、そのダムが底をつき始めます。同じころ島では、新しい製錬所の計画や観光開発も進み、使う水はさらに増える見込みでした。",
+    "そこで目を向けたのが、海をはさんだ岡山県玉野市です。直島は、玉野市の南わずか3kmの位置にあります。\n\n1968年、玉野市から1日最大5,000トンの水を分けてもらうことが決まり、海の底に水を送る管を通しました。1969年10月30日に管のバルブが開かれ、岡山側の水が島に届き始めます。",
+    "直島は、県の境で見れば香川県の町です。けれど、すぐ目の前の対岸は岡山県。水がいちばん足りなくなったとき、頼れたのは同じ県の中ではなく、3km先の対岸でした。\n\n国の資料でも、岡山の高梁川の水道用水が、直島町にも配られているとされています。",
+    "今後の見立てとしては、児島との新しい航路が計画どおり動けば、直島は水だけでなく人の行き来でも、岡山側との結びつきを強めることになりそうです。\n\nちなみに、地理の言葉でいうと、県や市の境とは別に、暮らしが実際につながっている範囲を「生活圏」といいます。\n\nニュースの「なぜそこで?」を地理で読み解くメディアも作ろうとしています。応援してもらえると嬉しいです。\nhttps://www.threads.com/share/FDaknqR04"
+   ],
+   "image_url": "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-24.png",
+   "reply_image_urls": [
+    null,
+    null,
+    "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-24-r3.png",
+    null,
+    null
+   ],
+   "hook_rationale": null,
+   "expected_reaction": null,
+   "anticipated_pushback": null,
+   "fact_ids": [
+    "F190"
    ],
    "score": null,
    "score_reason": null
