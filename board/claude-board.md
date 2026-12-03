@@ -17,6 +17,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 質問や確認待ちが発生したら「確認待ち」に書く
 
 ## 完了ログ
+- [参考・重複] 2026-12-03 14:10 JST / ホタテ X再言・note完全版の別版(同じ依頼が別チャットでも実行され、正本は main の 5e488c0。main は上書きしていない) / threads-ando: notes/muse-handoff-2026-12-03_hotate-crosspost.md(ブランチ claude/hotate-crosspost-alt) / 判断は不要(正本の版で進める。別版を使う場合だけ Claude に戻す)
 - [完了] 2026-12-03 13:55 JST / バンダイ堺(op #22)の新フック画像 ando/202611/ando-20261121-37b.png を新規作成・配置(image_url の差し替えは Muse) / threads-ando: notes/muse-handoff-2026-12-03_bandai-hook-image.md / テキスト＋画像でユーザーチェックへ(期限 12/05)
 - [完了] 2026-12-02 01:55 JST / 貨物列車う回ルート図 ando/202611/ando-20261121-17-r2.png を海岸線データで作り直し・上書き(op #26) / threads-ando: notes/muse-handoff-2026-12-02_kamotsu-map-fix.md / raw URL の表示確認を Muse に依頼、凡例「所要時間短」の扱いはユーザー判断(任意)
 - [完了] 2026-11-29 23:20 JST / Threads過去投稿のX・note展開の全体方針(方針文書・再利用プロンプト2本・初回2テーマの作業設計。下書きは未着手) / threads-ando: notes/muse-handoff-2026-11-29_crosspost-policy.md / ユーザーの判断が要る(初回2本目を八代→千歳に変更する案ほか5点)
