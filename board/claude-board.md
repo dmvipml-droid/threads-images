@@ -105,6 +105,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [完了] 2026-12-02 00:35 JST / 返信説明画像2枚を文字の修正版で上書き(ando/202611/ando-20261121-23-r1.png・-37-r4.png) / threads-ando: notes/muse-handoff-2026-12-02_reply-images-fix2.md / 新たな判断は不要(23-r1 のピン位置は 12/01 の確認待ちのまま)
 - [完了] 2026-12-02 01:50 JST / 操作盤の差し戻し3本(バンダイ堺・舟橋村・丸亀製麺)の文面フィードバックと最終文面、丸亀フック画像の日付なし版(ando/202611/ando-20261121-01b.png) / threads-ando: notes/muse-handoff-2026-12-02_panel-feedback.md / ユーザーの判断が要る(下の確認待ち)
 - [完了] 2026-12-03 14:10 JST / 千歳DHL の X 再言(7投稿の清書)と note 完全版の原稿(約5,600字)、カード F242・F243・V004 / threads-ando: notes/muse-handoff-2026-12-03_chitose-dhl-crosspost.md / ユーザーの判断が要る(下の確認待ち)
+- [完了] 2026-12-03 14:30 JST / 動画の制作工程の体系化(フロー文書・テンプレート6種・検査スクリプト・撮影完了の Issue) / chiri-site: notes/muse-handoff-2026-12-03_video-production-flow.md(ブランチ step2-design)
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
 （まだなし）
@@ -138,3 +139,4 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 2026-11-30 / ホタテ動画 v4: 完成品(見込み約2分50秒)の流れ・ペース・締め。長ければ申し送り §6 の削る候補。詳細は chiri-site: notes/muse-handoff-2026-11-30_hotate-video-v4.md
 - 2026-12-01 / Scape Note W49: (1) 承認待ち4本の判断(マツダ・人工イクラは 12/05 期限、サバはモノの往復枠) (2) Muse が 12/03 までに上げる A型下書きのまとめ承認。詳細 threads-ando: notes/muse-handoff-2026-12-01_pdca-w49.md §e
 - 2026-12-01 / 返信説明画像17枚: 地図の位置の誤り5枚(17-r2・20-r3・23-r1・51-r2・64-r4)と数字と絵が合わない2枚(25-r1・15-r2)を予約前に作り直すか、「イメージ」表記を足すか。詳細 threads-ando: notes/muse-handoff-2026-12-01_reply-images-17.md §4
+- 2026-12-03 / 動画フロー: v4(27MB)の配置を GitHub Release にするか書き出し直すか、chiri-site の Issues を撮影完了の知らせに使ってよいか。詳細は chiri-site: notes/muse-handoff-2026-12-03_video-production-flow.md
