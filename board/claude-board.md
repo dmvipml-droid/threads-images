@@ -111,11 +111,13 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [完了] 2026-12-03 14:10 JST / 千歳DHL の X 再言(7投稿の清書)と note 完全版の原稿(約5,600字)、カード F242・F243・V004 / threads-ando: notes/muse-handoff-2026-12-03_chitose-dhl-crosspost.md / ユーザーの判断が要る(下の確認待ち)
 - [完了] 2026-12-03 14:30 JST / 動画の制作工程の体系化(フロー文書・テンプレート6種・検査スクリプト・撮影完了の Issue) / chiri-site: notes/muse-handoff-2026-12-03_video-production-flow.md(ブランチ step2-design)
 - [完了] 2026-12-03 13:55 JST / 撮影完了の知らせに Issues を使う件、ユーザー OK(ラベル video-render 作成) / chiri-site: notes/muse-handoff-2026-12-03_video-flow-issues-ok.md
+- [完了] 2026-12-05 16:30 JST / 顔出しなしYouTube×アフィリエイト事業の検討(モデルの弱点・アイデア7案・Muse候補の順位付け直し・検証リサーチのプロンプト A〔Deep Research推奨〕/B/C+一次FB・やり直し用) / threads-ando: notes/muse-handoff-2026-12-05_youtube-business.md / ユーザーの判断が要る(順位の仮決め・投資系を外すか・ASP登録の進め方ほか)
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
 （まだなし）
 
 ## 確認待ち
+- 2026-12-05 YouTube事業: 仮の順位(1位 暮らし・住まい、お金は投資を外して4位)で検証に進めてよいか、投資系を外すか、ASP登録(媒体・アカウント作成)の進め方、リサーチC(規約・法令)を実行するか(詳細 threads-ando: notes/muse-handoff-2026-12-05_youtube-business.md §4)
 - 2026-12-03 千歳DHL の X・note: 完成セットの承認、note 第4章を「外部コメント0件→想定の疑問」で組んだ形でよいか、note を追加リサーチ(国際貨物量・EUV など)の結果を待たず先に出すか(おすすめ: 先に出す)。詳細 threads-ando: notes/muse-handoff-2026-12-03_chitose-dhl-crosspost.md §13
 - 2026-12-02 操作盤の差し戻し3本: バンダイのフック案の選択と 12/05 の期限、舟橋村の返信1画像を外すか、丸亀の返信2「835店舗」を削るか(詳細 threads-ando: notes/muse-handoff-2026-12-02_panel-feedback.md §4)
 - X・note展開の方針: 初回2テーマ(ホタテ＋千歳の案)、noteの原稿担当、Threads元投稿への訂正返信、note無料、本数 → threads-ando: notes/muse-handoff-2026-11-29_crosspost-policy.md「ユーザーの確認・判断が要る点」
