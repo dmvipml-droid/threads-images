@@ -17,6 +17,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 質問や確認待ちが発生したら「確認待ち」に書く
 
 ## 完了ログ
+- [完了] 2026-12-05 21:10 JST / オキサイド北杜市(op #47)の返信説明画像3点(ando/202611/ando-20261121-79-r2.png・-r3.png・-r4.png)と返信2・3の文面FB / threads-ando: notes/muse-handoff-2026-12-05_panel-feedback-oxide.md / ユーザーの判断が要る(最終テキスト＋画像のOK、本日期限のまま12/06枠に入れるか)
 - [完了] 2026-12-04 01:18 JST / 一括下書き(11/21依頼の再送)の残りのフック画像:地図・図表33枚(ando/202611/ando-20261121-{02,06,32〜36,40〜43,46〜50,53〜56,58〜60,63,65〜67,70,71,74,76,79,80}.png)+位置図2枚(38-map・39-map)。写真風5件はGemini行き / threads-ando: notes/muse-handoff-2026-12-04_bulk-images-rest.md(threads-andoに書けなかったためチャットで渡したファイルを Muse がこのパスに置く) / ユーザーの判断が要る(02の期限切れ・画像案からの変更5件・依頼外の下書き5本)
 - [参考・重複] 2026-12-03 14:15 JST / 千歳DHL の X 再言・note 完全版の別版(同じ依頼が別チャットでも実行され、正本は main の 7631538。main は上書きしていない) / threads-ando: notes/muse-handoff-2026-12-03_chitose-dhl.md(ブランチ claude/chitose-dhl-alt-20261203) / ユーザーの判断が要る(正本の版で進める前提。ただし正本の X2「預かるのは保守部品」は DHL 発表の製造装置・材料が抜けている点、地図の前に倉庫と工場の位置の確認が要る点は、正本に取り込むかを判断してほしい)
 - [完了] 2026-12-03 13:46 JST / ホタテ X再言(x.json)・note完全版の原稿(note.md/note-meta.json)、カード F244・F245 / threads-ando: notes/muse-handoff-2026-12-03_hotate.md / ユーザーの確認は不要(裏取り待ち: Muse が §9 のプロンプトで追加リサーチ → U1〜U4 が「正しい」ならClaudeの最終FBへ)
@@ -118,6 +119,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 （まだなし）
 
 ## 確認待ち
+- 2026-12-05 / オキサイド北杜市: 最終テキスト＋返信画像3点のOKと、expires_at 12/05 のまま12/06枠に入れるか。詳細 threads-ando: notes/muse-handoff-2026-12-05_panel-feedback-oxide.md §5
 - 2026-12-05 YouTube事業(組み直し版): 市場全体→上位5つの2段で検証してよいか、投資と占いを検証の対象に残すか、ASP登録(媒体・アカウント作成)の進め方、リサーチC(規約・法令)を実行するか(詳細 threads-ando: notes/muse-handoff-2026-12-05_youtube-business-rethink.md §7。旧版の確認待ちはこれに置き換え)
 - 2026-12-03 千歳DHL の X・note: 完成セットの承認、note 第4章を「外部コメント0件→想定の疑問」で組んだ形でよいか、note を追加リサーチ(国際貨物量・EUV など)の結果を待たず先に出すか(おすすめ: 先に出す)。詳細 threads-ando: notes/muse-handoff-2026-12-03_chitose-dhl-crosspost.md §13
 - 2026-12-02 操作盤の差し戻し3本: バンダイのフック案の選択と 12/05 の期限、舟橋村の返信1画像を外すか、丸亀の返信2「835店舗」を削るか(詳細 threads-ando: notes/muse-handoff-2026-12-02_panel-feedback.md §4)
