@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05 21:18 JST",
+ "generated_at": "2026-12-05 21:34 JST",
  "counts": {
   "news": 42,
-  "draft": 55,
+  "draft": 53,
   "claude": 0,
-  "checking": 3,
-  "approved": 0,
+  "checking": 2,
+  "approved": 3,
   "posted": 65,
   "held": 7
  },
@@ -1940,38 +1940,6 @@
    "score_reason": null
   },
   {
-   "id": "2026-11-21_oxide_hokuto.json",
-   "group": "draft",
-   "kind": "post",
-   "status": "draft",
-   "phase": null,
-   "source": "drafts/2026-11-21_oxide_hokuto.json",
-   "topic_tag": "経済ニュース",
-   "post_type": "news",
-   "text": "AIの通信を支える小さな部品が、\n山梨県北杜市で増産されます。\n\nなぜ、AIが広がると、山梨の工場が忙しくなるのか",
-   "reply_texts": [
-    "増産するのは、オキサイドという会社の「ファラデー回転子」という部品です。山梨県北杜市の第6工場で、生産能力を増やします。投資予定額は14億5500万円で、2027年2月期の下半期中に動き出す予定です(オートメーション新聞)。",
-    "AIといえば、巨大なデータセンターの話だと思いがちです。けれどAIを動かすには、計算する機械どうしをつなぐ通信も要ります。\n\nデータセンターの中や、データセンター同士をつなぐ通信には、光の信号が使われます。電気の信号を光に変えて送り受けする部品が、光トランシーバです。",
-    "生成AIが広がって、データセンターの中とデータセンター同士の通信は、より速く、より大容量になってきました。そのため光トランシーバの需要が急に増えています。\n\n光トランシーバの中には、光アイソレータという部品があります。レーザの光源を、戻ってくる反射光から守り、信号を安定させる部品です。その中核がファラデー回転子です。",
-    "AIの広がりは、データセンター、光トランシーバ、光アイソレータ、ファラデー回転子と、部品を一段ずつたどって、北杜市の工場まで届いています。\n\n今後の見立てとしては、データセンターの通信の高速化が続く限り、こうした小さな光の部品の増産も続きそうです。\n\nニュースの「なぜそこで?」を地理で読み解くメディアも作ろうとしています。応援してもらえると嬉しいです。\nhttps://www.threads.com/share/FDaknqR04"
-   ],
-   "image_url": "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-79.png",
-   "reply_image_urls": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "hook_rationale": "遠回り型。1行目は山梨県北杜市での増産という事実。2行目で『AI→山梨の工場』という遠い組み合わせを問う。元案の問い『なぜ世界のデータセンターの部品が山梨で作られるのか』は、北杜市に工場がある理由(立地)を問うのに答えが需要の話でずれていたので、問いを『なぜAIが広がると山梨の工場が忙しくなるのか』に変え、需要の連鎖で答える。前提(AI=巨大データセンターの話)は返信2で植える。",
-   "expected_reaction": "フックで『AIと山梨?』と止まり、返信3の部品の入れ子で『そこまでつながるのか』と納得。想定コメント:『光アイソレータ、仕事で使ってます』『山梨は精密部品の工場が多い』『AI関連はデータセンターだけじゃないのか』。再現のロジック:水俣×アマゾンと同じく、離れた場所どうしが一本の線でつながる型。専門職の補足と、山梨の人の地元コメントを呼ぶ。",
-   "anticipated_pushback": "①『なぜ北杜市に工場があるのか』→ 受け止めていない。出典にないため書かない(要追加調査1)。\n②『14億5500万円は追加投資8億4100万円と合算か』→ 受け止めていない。関係が未確認のため8億4100万円は使わない(要追加調査1)。\n③『専門用語が多い』→ 受け止め済み(返信2・3で部品ごとに一言でかみくだいた)。\n④『世界のデータセンターへ出荷?』→ 受け止め済み(出荷先は未確認のため書かない)。",
-   "fact_ids": [
-    "F155"
-   ],
-   "score": null,
-   "score_reason": null
-  },
-  {
    "id": "2026-11-21_sakaide_dc.json",
    "group": "draft",
    "kind": "post",
@@ -2003,40 +1971,6 @@
     "F160",
     "F026",
     "V001"
-   ],
-   "score": null,
-   "score_reason": null
-  },
-  {
-   "id": "2026-11-21_sanyo_towada.json",
-   "group": "draft",
-   "kind": "post",
-   "status": "draft",
-   "phase": null,
-   "source": "drafts/2026-11-21_sanyo_towada.json",
-   "topic_tag": "ビジネス",
-   "post_type": "news",
-   "text": "青森のコート工場が、\n七戸町から十和田市へ移ります。\n\nなぜ、服の約98％が輸入品の時代に、国内の工場を建て直すのか",
-   "reply_texts": [
-    "移るのは「サンヨーソーイング青森ファクトリー」です。アパレルの三陽商会のグループの、主にコートを作る工場で、七戸町で1975年から動いてきました。従業員は59人、年間1万3,500着のコートを出荷しています。\n\n十和田市の新しい工場は、2028年度上期の稼働予定です。",
-    "国内で作られる服は、1990年には10億5千万点を超えていました。それが直近では5千3百万点まで減り、約20分の1になっています。輸入品の割合は、約98％に達しました。\n\n国内で服を縫う量は、30年あまりで大きく減りました。そんな中で、国内の工場を新しく建てる判断です。",
-    "三陽商会が挙げた移転の理由は3つです。工場の建物が古くなったこと。従業員が安全で快適に働ける職場を整えること。そして、技術を受け継ぐ人を確保することです。\n\n取締役は、「ここで働いてみたい」と思えるような建物と環境を考えて、十和田市を選んだという趣旨で話しています(青森放送)。",
-    "国内で作り続けるために、いちばん要るのは人です。縫う技術は、機械ではなく人に付いています。人が集まらなければ、技術も次の世代に残りません。\n\nだから工場は、働く人が来たくなる建物と場所を選んで移ります。十和田市への移転は、作る場所を変える話というより、人を集める場所を選び直す話です。",
-    "今後の見立てとしては、新しい工場で若い人の採用が進むかどうかが、国内でコートを作り続けられるかの分かれ目になりそうです。十和田市を選んだ細かい理由は、まだ発表されていません。\n\nニュースの「なぜそこで?」を地理で読み解くメディアも作ろうとしています。応援してもらえると嬉しいです。\nhttps://www.threads.com/share/FDaknqR04"
-   ],
-   "image_url": "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-41.png",
-   "reply_image_urls": [
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "hook_rationale": "逆転型。1行目は青森のコート工場の移転という事実。2行目で『服の約98％が輸入なのに国内工場を建て直す』の逆説。前提(国内生産は約20分の1に減った)は返信2で数字で植え、返信3で会社が挙げた3つの理由、返信4で『技術は人に付く→人を集める場所へ移る』と答える。元案の問い『なぜ国内で作り続けるのか』に対し、元案の答えは『人が集まる場所』で、問い(続ける理由)と答え(移る理由)がずれていたので、問いを『国内の工場を建て直すのか』にした。",
-   "expected_reaction": "フックで『98％輸入なのに?』と止まり、返信2の『約20分の1』で驚き、返信4の『技術は人に付く』で製造業の人が頷く。想定コメント:『三陽商会のコート、青森で縫ってたのか』『地元です、十和田の方が人が集まりやすい』『縫製の現場は本当に人が足りない』。再現のロジック:山梨ヌーボーと同じく、地名と商品の意外な結びつき(青森×高級コート)に、地元の人の補足が付く型。",
-   "anticipated_pushback": "①『結局は人手不足対策では』→ 受け止め済み(会社の挙げた理由として人材確保を前面に出した)。\n②『なぜ十和田市なのか、具体的には』→ 一部受け止め(未発表と明記。要追加調査1)。\n③『5千3百万点は何年の数字』→ 受け止めていない。『直近では』とし、年次は要追加調査1。\n④『98％は点数ベースか金額ベースか』→ 受け止めていない。数量ベースの輸入浸透率と思われるが要確認。",
-   "fact_ids": [
-    "F152"
    ],
    "score": null,
    "score_reason": null
@@ -2751,10 +2685,76 @@
    "score_reason": null
   },
   {
-   "id": "queue/ando-draft-imabari-towel.json",
+   "id": "queue/ando-draft-oxide-hokuto.json",
    "group": "checking",
    "kind": "post",
    "status": "pending_approval",
+   "phase": null,
+   "source": "queue/ando-draft-oxide-hokuto.json",
+   "topic_tag": "経済ニュース",
+   "post_type": "news",
+   "text": "AIの通信を支える小さな部品が、\n山梨県北杜市で増産されます。\n\nなぜ、AIが広がると、山梨の工場が忙しくなるのか",
+   "reply_texts": [
+    "増産するのは、オキサイドという会社の「ファラデー回転子」という部品です。山梨県北杜市の第6工場で、生産能力を増やします。投資予定額は14億5500万円で、2027年2月期の下半期中に動き出す予定です(オートメーション新聞)。",
+    "AIといえば、巨大なデータセンターの話だと思いがちです。けれどAIを動かすには、計算する機械どうしをつなぐ通信も要ります。\n\nデータセンターの中や、データセンター同士をつなぐ通信には、光の信号が使われます。電気の信号を光に変えて送り、受け取った光を電気に戻す部品が、光トランシーバです。",
+    "生成AIが広がって、データセンターの通信はより速く、より大容量になってきました。そのため光トランシーバの需要が急に増えています。\n\n光トランシーバの中には、光アイソレータという部品があります。光を出すレーザーを、跳ね返って戻ってくる光(反射光)から守り、信号を安定させる部品です。その光アイソレータの中心にある部品が、北杜市でつくるファラデー回転子です。",
+    "AIの広がりは、データセンター、光トランシーバ、光アイソレータ、ファラデー回転子と、部品を一段ずつたどって、北杜市の工場まで届いています。\n\n今後の見立てとしては、データセンターの通信の高速化が続く限り、こうした小さな光の部品の増産も続きそうです。\n\nニュースの「なぜそこで?」を地理で読み解くメディアも作ろうとしています。応援してもらえると嬉しいです。\nhttps://www.threads.com/share/FDaknqR04"
+   ],
+   "image_url": "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-79.png",
+   "reply_image_urls": [
+    null,
+    "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-79-r2.png",
+    "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-79-r3.png",
+    "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-79-r4.png"
+   ],
+   "hook_rationale": null,
+   "expected_reaction": null,
+   "anticipated_pushback": null,
+   "fact_ids": [
+    "F155"
+   ],
+   "score": null,
+   "score_reason": null
+  },
+  {
+   "id": "queue/ando-draft-sanyo-towada.json",
+   "group": "checking",
+   "kind": "post",
+   "status": "pending_approval",
+   "phase": null,
+   "source": "queue/ando-draft-sanyo-towada.json",
+   "topic_tag": "ビジネス",
+   "post_type": "news",
+   "text": "青森のコート工場が、\n七戸町から十和田市へ移ります。\n\nなぜ、服の約98％が輸入品の時代に、国内の工場を建て直すのか",
+   "reply_texts": [
+    "移るのは「サンヨーソーイング青森ファクトリー」です。アパレルの三陽商会のグループの、主にコートを作る工場で、七戸町で1975年から動いてきました。従業員は59人、年間1万3,500着のコートを出荷しています。\n\n十和田市の新しい工場は、2028年度上期の稼働予定です。",
+    "国内で作られる服は、1990年には10億5千万点を超えていました。それが直近では5千3百万点まで減り、約20分の1になっています。輸入品の割合は、約98％に達しました。\n\n国内で服を縫う量は、30年あまりで大きく減りました。そんな中で、国内の工場を新しく建てる判断です。",
+    "三陽商会が挙げた移転の理由は3つです。工場の建物が古くなったこと。従業員が安全で快適に働ける職場を整えること。そして、技術を受け継ぐ人を確保することです。\n\n取締役は、「ここで働いてみたい」と思えるような建物と環境を考えて、十和田市を選んだという趣旨で話しています(青森放送)。",
+    "国内で作り続けるために、いちばん要るのは人です。縫う技術は、機械ではなく人に付いています。人が集まらなければ、技術も次の世代に残りません。\n\nだから工場は、働く人が来たくなる建物と場所を選んで移ります。十和田市への移転は、作る場所を変える話というより、人を集める場所を選び直す話です。",
+    "今後の見立てとしては、新しい工場で若い人の採用が進むかどうかが、国内でコートを作り続けられるかの分かれ目になりそうです。十和田市を選んだ細かい理由は、まだ発表されていません。\n\nニュースの「なぜそこで?」を地理で読み解くメディアも作ろうとしています。応援してもらえると嬉しいです。\nhttps://www.threads.com/share/FDaknqR04"
+   ],
+   "image_url": "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-41.png",
+   "reply_image_urls": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "hook_rationale": null,
+   "expected_reaction": null,
+   "anticipated_pushback": null,
+   "fact_ids": [
+    "F152"
+   ],
+   "score": null,
+   "score_reason": null
+  },
+  {
+   "id": "queue/ando-draft-imabari-towel.json",
+   "group": "approved",
+   "kind": "post",
+   "status": "approved",
    "phase": null,
    "source": "queue/ando-draft-imabari-towel.json",
    "topic_tag": "地理",
@@ -2786,9 +2786,9 @@
   },
   {
    "id": "queue/ando-draft-marugame-hangaku.json",
-   "group": "checking",
+   "group": "approved",
    "kind": "post",
-   "status": "pending_approval",
+   "status": "approved",
    "phase": null,
    "source": "queue/ando-draft-marugame-hangaku.json",
    "topic_tag": "経済ニュース",
@@ -2823,9 +2823,9 @@
   },
   {
    "id": "queue/ando-draft-saba-yunyu.json",
-   "group": "checking",
+   "group": "approved",
    "kind": "post",
-   "status": "pending_approval",
+   "status": "approved",
    "phase": null,
    "source": "queue/ando-draft-saba-yunyu.json",
    "topic_tag": "地理",
