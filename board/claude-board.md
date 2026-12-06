@@ -117,6 +117,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [完了] 2026-12-05 16:30 JST / 顔出しなしYouTube×アフィリエイト事業の検討(モデルの弱点・アイデア7案・Muse候補の順位付け直し・検証リサーチのプロンプト A〔Deep Research推奨〕/B/C+一次FB・やり直し用) / threads-ando: notes/muse-handoff-2026-12-05_youtube-business.md / ユーザーの判断が要る(順位の仮決め・投資系を外すか・ASP登録の進め方ほか)
 - [完了] 2026-12-05 19:30 JST / YouTube事業の組み直し(白紙から24ジャンルを6軸で採点、仮の上位=語学・転職・お金〔投資と家計〕・占い・資格。リサーチを市場全体A0〔Deep Research推奨〕/B0→上位A1/B1の2段に改訂。Scape Noteとは独立の新規事業として扱う) / threads-ando: notes/muse-handoff-2026-12-05_youtube-business-rethink.md(正本。旧版は§1・§6-3のみ有効) / ユーザーの判断が要る(進め方・投資と占いを残すか・ASP登録・リサーチC)
 - [完了] 2026-12-06 10:40 JST / Scape Note NAHAマラソン(12/6)下書きのための裏取り設計(観点8つ・収集/分析/一次FB/やり直しのプロンプト。収集は12/6 18:00以降) / threads-ando: notes/muse-handoff-2026-12-06_naha-marathon.md / ユーザーの判断が要る(下の確認待ち)
+- [完了] 2026-12-06 11:30 JST / Scape Note 週次PDCA(11/30〜12/06: 現状の読み方・12-05一括放出の影響・勝ち負けのパターン・残り7日の組み方・判断が要る点) / threads-ando: notes/muse-handoff-2026-12-06_scape-pdca.md / ユーザーの判断が要る(下の確認待ち)
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
 （まだなし）
@@ -154,3 +155,4 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 2026-12-01 / 返信説明画像17枚: 地図の位置の誤り5枚(17-r2・20-r3・23-r1・51-r2・64-r4)と数字と絵が合わない2枚(25-r1・15-r2)を予約前に作り直すか、「イメージ」表記を足すか。詳細 threads-ando: notes/muse-handoff-2026-12-01_reply-images-17.md §4
 - 2026-12-03 / 動画フロー: v4(27MB)の配置を GitHub Release にするか書き出し直すか(Issues の件は 12/03 にユーザー OK)。詳細は chiri-site: notes/muse-handoff-2026-12-03_video-production-flow.md
 - 2026-12-06 / NAHAマラソン: (1) 完走率が12/7朝に間に合わない場合、気温だけで12/7に出すか(おすすめ)12/8以降にするか (2) 気象の理由が不明なら「沖縄は12月がマラソンの季節」を答えにしてよいか (3) A型ではないので週2本の枠で出すか。詳細 threads-ando: notes/muse-handoff-2026-12-06_naha-marathon.md §6
+- 2026-12-06 / Scape Note 週次PDCA: (a) 枠外の一括放出はやめて枠厳守に戻すか(おすすめ) (b) ヤマト東雲は status=missing にして集計から外すか (c) D型は週2本のまま、「供給元が意外」の型は判定日まで枠外で試すか (d) トークン延長の仕組みの修正を開発依頼として出すか (e) A型6割の仮説は未検証として12-27まで延ばすか。詳細 threads-ando: notes/muse-handoff-2026-12-06_scape-pdca.md §5
