@@ -118,11 +118,13 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [完了] 2026-12-05 19:30 JST / YouTube事業の組み直し(白紙から24ジャンルを6軸で採点、仮の上位=語学・転職・お金〔投資と家計〕・占い・資格。リサーチを市場全体A0〔Deep Research推奨〕/B0→上位A1/B1の2段に改訂。Scape Noteとは独立の新規事業として扱う) / threads-ando: notes/muse-handoff-2026-12-05_youtube-business-rethink.md(正本。旧版は§1・§6-3のみ有効) / ユーザーの判断が要る(進め方・投資と占いを残すか・ASP登録・リサーチC)
 - [完了] 2026-12-06 10:40 JST / Scape Note NAHAマラソン(12/6)下書きのための裏取り設計(観点8つ・収集/分析/一次FB/やり直しのプロンプト。収集は12/6 18:00以降) / threads-ando: notes/muse-handoff-2026-12-06_naha-marathon.md / ユーザーの判断が要る(下の確認待ち)
 - [完了] 2026-12-06 11:30 JST / Scape Note 週次PDCA(11/30〜12/06: 現状の読み方・12-05一括放出の影響・勝ち負けのパターン・残り7日の組み方・判断が要る点) / threads-ando: notes/muse-handoff-2026-12-06_scape-pdca.md / ユーザーの判断が要る(下の確認待ち)
+- [完了] 2026-12-06 11:45 JST / 八戸酒造の県名表記の文面FB(フック1行目は「青森県八戸市の港町で」を推奨、返信5は現状のまま)+フック画像の修正版 ando/202611/ando-20261121-63-r1.png(見出しに県名・出典をカードに合わせ・日本地図に八戸の印) / threads-ando: notes/muse-handoff-2026-12-06_hachinohe-prefname.md / ユーザーの判断が要る(下の確認待ち)
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
 （まだなし）
 
 ## 確認待ち
+- 2026-12-06 / 八戸酒造: 最終フック＋画像63-r1のOKと、expires_at 12/05 切れのまま12/06以降の枠に入れるか(F135 の再確認と工業団地の位置確認が先)。詳細 threads-ando: notes/muse-handoff-2026-12-06_hachinohe-prefname.md §5・§6
 - 2026-12-05 / オキサイド北杜市: 最終テキスト＋返信画像3点のOKと、expires_at 12/05 のまま12/06枠に入れるか。詳細 threads-ando: notes/muse-handoff-2026-12-05_panel-feedback-oxide.md §5
 - 2026-12-05 YouTube事業(組み直し版): 市場全体→上位5つの2段で検証してよいか、投資と占いを検証の対象に残すか、ASP登録(媒体・アカウント作成)の進め方、リサーチC(規約・法令)を実行するか(詳細 threads-ando: notes/muse-handoff-2026-12-05_youtube-business-rethink.md §7。旧版の確認待ちはこれに置き換え)
 - 2026-12-03 千歳DHL の X・note: 完成セットの承認、note 第4章を「外部コメント0件→想定の疑問」で組んだ形でよいか、note を追加リサーチ(国際貨物量・EUV など)の結果を待たず先に出すか(おすすめ: 先に出す)。詳細 threads-ando: notes/muse-handoff-2026-12-03_chitose-dhl-crosspost.md §13
