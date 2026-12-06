@@ -126,6 +126,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [完了] 2026-12-06 21:10 JST / 地球儀動画の制作方法のアップデート検討(リサーチ用プロンプト2本・設計フィードバック) / chiri-site: notes/muse-handoff-2026-12-06_video-pipeline-update.md(ブランチ step2-design)
 - [完了] 2026-12-06 22:00 JST / 動画の段階1(spec.json・組み立て器・push/fly/follow/orbit、ホタテ v4 移行で出力一致、見本を Actions で撮影成功・完了 Issue #2) / chiri-site: notes/muse-handoff-2026-12-06_video-stage1.md(ブランチ step2-design)
 - [完了] 2026-12-06 22:20 JST / 動画の制作方法リサーチを受けた判断(書き出しの並列化を先に、2つ目の描き方は HyperFrames → Remotion の順、MapLibre は寄りの場面だけ、地図データの利用条件の調査プロンプト) / chiri-site: notes/muse-handoff-2026-12-06_video-renderer-review.md(ブランチ step2-design)
+- [完了] 2026-12-06 22:20 JST / 動画の段階2a(撮影を8区間で並列、ホタテ v4 で約44分→約8分、コマ数一致・Issue #3) / chiri-site: notes/muse-handoff-2026-12-06_video-stage2a.md(ブランチ step2-design)
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
 （まだなし）
@@ -171,4 +172,4 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 2026-12-06 / 広島カキ(広島×岡山): テキスト＋画像3点がそろった。1回だけの確認(OKか)、12/07〜12/09 のどの枠か、地図の粗さをこのまま出すか。詳細 threads-ando: notes/muse-handoff-2026-12-06_hiroshima-kaki-images.md §5
 - 2026-12-06 / 動画の制作方法: (段階1は 12/06 にユーザー OK → 実装済み)2つ目の描き方はリサーチ後に決める、手元の常時稼働PCでの書き出しはユーザーの回答待ち。詳細は chiri-site: notes/muse-handoff-2026-12-06_video-pipeline-update.md
 - 2026-12-06 / カメラの見本(成果物 scape-shots-demo-video)の寄り・移動・追いかけの速さと感じでよいか。詳細は chiri-site: notes/muse-handoff-2026-12-06_video-stage1.md
-- 2026-12-06 / 動画の描き方: 段階2a(書き出しの並列化、約44分→約10分)を先に行ってよいか、試作は HyperFrames → Remotion の順でよいか、MapLibre は県・港まで寄る場面だけでよいか。詳細は chiri-site: notes/muse-handoff-2026-12-06_video-renderer-review.md
+- 2026-12-06 / 動画の描き方: (3点とも 12/06 にユーザー承認。段階2a は実装済み)詳細は chiri-site: notes/muse-handoff-2026-12-06_video-renderer-review.md
