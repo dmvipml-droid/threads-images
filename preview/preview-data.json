@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-06 14:25 JST",
+ "generated_at": "2026-12-06 17:24 JST",
  "counts": {
   "news": 42,
   "draft": 52,
   "claude": 0,
   "checking": 3,
-  "approved": 2,
-  "posted": 66,
+  "approved": 1,
+  "posted": 67,
   "held": 7
  },
  "items": [
@@ -2751,40 +2751,6 @@
    "score_reason": null
   },
   {
-   "id": "queue/ando-draft-imabari-towel.json",
-   "group": "approved",
-   "kind": "post",
-   "status": "approved",
-   "phase": null,
-   "source": "queue/ando-draft-imabari-towel.json",
-   "topic_tag": "地理",
-   "post_type": "sangyo",
-   "text": "今治で作ったタオルでも、\n「今治タオル」と名乗れないものがあります。\n\nなぜ、産地で作っただけでは、産地の名前を名乗れないのか",
-   "reply_texts": [
-    "地名の付いた商品なら、その土地で作ったもの。ふつうはそう考えます。タオルの産地として知られる愛媛県今治市のタオルなら、なおさらです。\n\nところが「今治タオル」は、今治で作られたタオルすべてに付く名前ではありません。ブランドとして認められるには、決められた品質の基準を通る必要があります。",
-    "基準の一つが、水の吸いやすさです。測り方はJISの「沈降法」で、小さく切ったタオルを水面に置き、水に沈むまでの時間を測ります。合格の基準は5秒以内です。\n\nしかも新品のままの状態だけでなく、3回洗濯した後の状態でも、5秒以内に沈まなければなりません。",
-    "だから、今治で作られたタオルでも、こうした基準に届かなければ、今治タオルとしては売られません。今治タオルの名前は、作った場所を示すだけでなく、使い心地を約束する印として使われています。\n\n産地の名前を名乗れるかどうかは、地図の上の場所だけでは決まりません。試験の結果と組み合わせて決まっています。",
-    "今後の見立てとしては、店頭でほかの産地のタオルと並ぶ場面が増えるほど、作った場所に加えて、どんな基準に通ったかが、産地の名前の価値を支える役目を強めていきそうです。",
-    "ニュースの「なぜそこで?」を地理で読み解くメディアも作ろうとしています。応援してもらえると嬉しいです。\nhttps://www.threads.com/share/FDaknqR04"
-   ],
-   "image_url": "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-29.png",
-   "reply_image_urls": [
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "hook_rationale": null,
-   "expected_reaction": null,
-   "anticipated_pushback": null,
-   "fact_ids": [
-    "F177"
-   ],
-   "score": null,
-   "score_reason": null
-  },
-  {
    "id": "queue/ando-draft-saba-yunyu.json",
    "group": "approved",
    "kind": "post",
@@ -3771,6 +3737,40 @@
    "anticipated_pushback": null,
    "fact_ids": [
     "F222"
+   ],
+   "score": null,
+   "score_reason": null
+  },
+  {
+   "id": "queue/ando-draft-imabari-towel.json",
+   "group": "posted",
+   "kind": "post",
+   "status": "posted",
+   "phase": null,
+   "source": "queue/ando-draft-imabari-towel.json",
+   "topic_tag": "地理",
+   "post_type": "sangyo",
+   "text": "今治で作ったタオルでも、\n「今治タオル」と名乗れないものがあります。\n\nなぜ、産地で作っただけでは、産地の名前を名乗れないのか",
+   "reply_texts": [
+    "地名の付いた商品なら、その土地で作ったもの。ふつうはそう考えます。タオルの産地として知られる愛媛県今治市のタオルなら、なおさらです。\n\nところが「今治タオル」は、今治で作られたタオルすべてに付く名前ではありません。ブランドとして認められるには、決められた品質の基準を通る必要があります。",
+    "基準の一つが、水の吸いやすさです。測り方はJISの「沈降法」で、小さく切ったタオルを水面に置き、水に沈むまでの時間を測ります。合格の基準は5秒以内です。\n\nしかも新品のままの状態だけでなく、3回洗濯した後の状態でも、5秒以内に沈まなければなりません。",
+    "だから、今治で作られたタオルでも、こうした基準に届かなければ、今治タオルとしては売られません。今治タオルの名前は、作った場所を示すだけでなく、使い心地を約束する印として使われています。\n\n産地の名前を名乗れるかどうかは、地図の上の場所だけでは決まりません。試験の結果と組み合わせて決まっています。",
+    "今後の見立てとしては、店頭でほかの産地のタオルと並ぶ場面が増えるほど、作った場所に加えて、どんな基準に通ったかが、産地の名前の価値を支える役目を強めていきそうです。",
+    "ニュースの「なぜそこで?」を地理で読み解くメディアも作ろうとしています。応援してもらえると嬉しいです。\nhttps://www.threads.com/share/FDaknqR04"
+   ],
+   "image_url": "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-29.png",
+   "reply_image_urls": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "hook_rationale": null,
+   "expected_reaction": null,
+   "anticipated_pushback": null,
+   "fact_ids": [
+    "F177"
    ],
    "score": null,
    "score_reason": null
