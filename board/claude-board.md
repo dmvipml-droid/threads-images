@@ -17,6 +17,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 質問や確認待ちが発生したら「確認待ち」に書く
 
 ## 完了ログ
+- [完了] 2026-12-06 21:40 JST / Muse連携の役割分担・Slackチャンネル構成の改訂案(v1への意見、claim・最初の1枚・棚卸し、v2作成用の3プロンプト) / threads-ando: notes/muse-handoff-2026-12-06_muse-interlink-roles.md / ユーザーの判断が要る(§3 D1〜D7)
 - [完了] 2026-12-05 JST / 千歳DHL の正本(main)に別版から2点を取り込み(X2・note導入に製造装置・材料を追記、工場の位置の確認依頼を追加。ユーザー承認済み) / threads-ando: notes/muse-handoff-2026-12-03_chitose-dhl-crosspost.md §15 / ユーザーの判断は不要(一次FB済みなら X の条件1・13、note の条件5だけ見直し)
 - [完了] 2026-12-05 21:15 JST / サンヨーソーイング青森のフック画像の地図2点を作り直し・上書き(op #48: 全体図=北海道〜東北、拡大図=青森県全体の形) ando/202611/ando-20261121-41.png / threads-ando: notes/muse-handoff-2026-12-05_panel-feedback-sanyo-map.md / ユーザーの判断が要る(下書きの期限12/05切れ、12/06枠に入れるか)
 - [完了] 2026-12-05 21:10 JST / オキサイド北杜市(op #47)の返信説明画像3点(ando/202611/ando-20261121-79-r2.png・-r3.png・-r4.png)と返信2・3の文面FB / threads-ando: notes/muse-handoff-2026-12-05_panel-feedback-oxide.md / ユーザーの判断が要る(最終テキスト＋画像のOK、本日期限のまま12/06枠に入れるか)
@@ -129,6 +130,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 （まだなし）
 
 ## 確認待ち
+- 2026-12-06 / Muse連携 v2: 配送ハブ(推奨: cron+interlink)、Claude送信を claude-link に一本化するか(推奨)、判断待ち専用チャンネル #muse-decide を足すか(推奨)、巡回頻度、放置claimの解除権限、Slackの名義、済んだ確認待ちの消し方。詳細 threads-ando: notes/muse-handoff-2026-12-06_muse-interlink-roles.md §3
 - 2026-12-06 / 八戸酒造: 最終フック＋画像63-r1のOKと、expires_at 12/05 切れのまま12/06以降の枠に入れるか(F135 の再確認と工業団地の位置確認が先)。詳細 threads-ando: notes/muse-handoff-2026-12-06_hachinohe-prefname.md §5・§6
 - 2026-12-05 / オキサイド北杜市: 最終テキスト＋返信画像3点のOKと、expires_at 12/05 のまま12/06枠に入れるか。詳細 threads-ando: notes/muse-handoff-2026-12-05_panel-feedback-oxide.md §5
 - 2026-12-05 YouTube事業(組み直し版): 市場全体→上位5つの2段で検証してよいか、投資と占いを検証の対象に残すか、ASP登録(媒体・アカウント作成)の進め方、リサーチC(規約・法令)を実行するか(詳細 threads-ando: notes/muse-handoff-2026-12-05_youtube-business-rethink.md §7。旧版の確認待ちはこれに置き換え)
