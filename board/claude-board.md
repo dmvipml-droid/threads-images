@@ -17,6 +17,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 質問や確認待ちが発生したら「確認待ち」に書く
 
 ## 完了ログ
+- [完了] 2026-12-07 03:50 JST / フェーズ1の補足を統合: 残高管理の主軸にMuse実行(media)・Muse調査・連携(claude-link)を追加、相互補完の配分ルール、リセット周期ごとの残量記録(台帳v0.1) / threads-ando: notes/muse-handoff-2026-12-07_ai-uplift-phase1.md §5・data/ai-balance-ledger.md / ユーザーの判断は不要(Museの枠が共有か別かは§8 K2で確認)
 - [完了] 2026-12-07 03:40 JST / Claudeクレジット活用プログラム フェーズ1(AI連携体制v3・セルフ議論/立場別パネルの型・共通ルールと固定文の棚卸し・未活用機能・先行バックログ・残高管理・収益を遅らせるルールの棚卸し。追加2件を統合) / threads-ando: notes/muse-handoff-2026-12-07_ai-uplift-phase1.md / ユーザーの判断が要る(§7 U1〜U4)
 - [完了] 2026-12-07 02:55 JST / SNS漫画プロジェクト(女性キャラ×ねむらし)競合リサーチの観点整理とプロンプト(収集=Perplexity・分析=NotebookLM・一次FB・やり直し)。リサーチは未実行 / threads-ando: notes/muse-handoff-2026-12-07_manga-sns-research-prompts.md / ユーザーの判断が要る(§5:置き場所・すずアイコンとの兼用・女性キャラの名前・海外例の範囲)
 - [完了] 2026-12-06 21:40 JST / Muse連携の役割分担・Slackチャンネル構成の改訂案(v1への意見、claim・最初の1枚・棚卸し、v2作成用の3プロンプト) / threads-ando: notes/muse-handoff-2026-12-06_muse-interlink-roles.md / ユーザーの判断が要る(§3 D1〜D7)
