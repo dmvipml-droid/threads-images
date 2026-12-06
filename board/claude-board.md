@@ -127,6 +127,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [完了] 2026-12-06 22:00 JST / 動画の段階1(spec.json・組み立て器・push/fly/follow/orbit、ホタテ v4 移行で出力一致、見本を Actions で撮影成功・完了 Issue #2) / chiri-site: notes/muse-handoff-2026-12-06_video-stage1.md(ブランチ step2-design)
 - [完了] 2026-12-06 22:20 JST / 動画の制作方法リサーチを受けた判断(書き出しの並列化を先に、2つ目の描き方は HyperFrames → Remotion の順、MapLibre は寄りの場面だけ、地図データの利用条件の調査プロンプト) / chiri-site: notes/muse-handoff-2026-12-06_video-renderer-review.md(ブランチ step2-design)
 - [完了] 2026-12-06 22:20 JST / 動画の段階2a(撮影を8区間で並列、ホタテ v4 で約44分→約8分、コマ数一致・Issue #3) / chiri-site: notes/muse-handoff-2026-12-06_video-stage2a.md(ブランチ step2-design)
+- [完了] 2026-12-07 00:10 JST / 地図データの利用条件を受けた決まり(map-data.md、商用不可の国土数値情報の一覧、出典の文例、段階2b は地理院タイルか OSM 系) / chiri-site: notes/muse-handoff-2026-12-07_map-data-rules.md(ブランチ step2-design)
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
 （まだなし）
