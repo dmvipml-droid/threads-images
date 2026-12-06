@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-06 18:25 JST",
+ "generated_at": "2026-12-06 21:33 JST",
  "counts": {
   "news": 42,
   "draft": 52,
   "claude": 0,
   "checking": 3,
-  "approved": 1,
-  "posted": 67,
+  "approved": 0,
+  "posted": 68,
   "held": 7
  },
  "items": [
@@ -2755,40 +2755,6 @@
    "score_reason": null
   },
   {
-   "id": "queue/ando-draft-saba-yunyu.json",
-   "group": "approved",
-   "kind": "post",
-   "status": "approved",
-   "phase": null,
-   "source": "queue/ando-draft-saba-yunyu.json",
-   "topic_tag": "地理",
-   "post_type": "sangyo",
-   "text": "日本はサバを海外へ輸出しながら、\nノルウェーからも輸入しています。\n\nなぜ、自分の国で獲れる魚を、わざわざ輸入するのか",
-   "reply_texts": [
-    "分かれ目は、大きさと脂ののりです。日本の近くで獲れるサバは小ぶりで脂の少ないものが多く、缶詰の原料などとして、ベトナムやタイ、エジプトなどへ輸出されています。\n\n一方、焼きサバやしめさばに合う、大ぶりで脂ののったサバは、ノルウェーから輸入されています。福井の名物「へしこ」の原料も、いまはノルウェー産が中心です(水産政策審議会)。",
-    "では、なぜ店の棚では輸入が目立つのか。スーパーは、価格・量・品質・大きさが一年中そろう「4定」を仕入れの条件にしています(元バイヤーの小谷一彦さん、nippon.com)。\n\n天然の国産は、獲れる量や大きさが季節や年でぶれて、この条件に応えにくい。規格のそろう輸入品のほうが、棚に並びやすくなります。",
-    "ただし、「魚はほとんど輸入」というわけではありません。食用の魚全体の自給率は53%(2025年度概算、重さで計算、水産庁)。マイワシやブリ、ホタテは国産が中心です。\n\n反対に、サーモンは輸入が中心で、チリから約6割、ノルウェーから約2割(貿易統計)。魚の種類によって、はっきり分かれています。",
-    "背景には、獲れる魚と、よく食べる魚のずれがあります。魚の自給率は、1964年度には113%ありました。\n\n海の環境の変化や漁をする人の減少で漁獲が減るなか、よく食べる魚は輸入に頼り、獲れる魚の一部は海外へ出ていく。この入れ違いが、同じサバの輸出と輸入を同時に起こしています。",
-    "つまり、日本の海で獲れるサバと、日本の食卓で求められるサバが違うのです。小ぶりなサバは海外の缶詰の原料へ、大ぶりなサバは北のノルウェーの海から日本の食卓へ。\n\nちなみに、サバ缶が流行したときには、国産のサバを東南アジアで缶詰にして、日本へ輸入し直したこともあります。\n\nニュースの「なぜそこで?」を地理で読み解くメディアも作ろうとしています。応援してもらえると嬉しいです。\nhttps://www.threads.com/share/FDaknqR04"
-   ],
-   "image_url": "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261123-saba.png",
-   "reply_image_urls": [
-    "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261123-saba-r1.png",
-    null,
-    null,
-    null,
-    null
-   ],
-   "hook_rationale": null,
-   "expected_reaction": null,
-   "anticipated_pushback": null,
-   "fact_ids": [
-    "F240"
-   ],
-   "score": null,
-   "score_reason": null
-  },
-  {
    "id": "2026-11-07_ネタ回.json#5",
    "group": "posted",
    "kind": "post",
@@ -4044,6 +4010,40 @@
    "anticipated_pushback": null,
    "fact_ids": [
     "F215"
+   ],
+   "score": null,
+   "score_reason": null
+  },
+  {
+   "id": "queue/ando-draft-saba-yunyu.json",
+   "group": "posted",
+   "kind": "post",
+   "status": "posted",
+   "phase": null,
+   "source": "queue/ando-draft-saba-yunyu.json",
+   "topic_tag": "地理",
+   "post_type": "sangyo",
+   "text": "日本はサバを海外へ輸出しながら、\nノルウェーからも輸入しています。\n\nなぜ、自分の国で獲れる魚を、わざわざ輸入するのか",
+   "reply_texts": [
+    "分かれ目は、大きさと脂ののりです。日本の近くで獲れるサバは小ぶりで脂の少ないものが多く、缶詰の原料などとして、ベトナムやタイ、エジプトなどへ輸出されています。\n\n一方、焼きサバやしめさばに合う、大ぶりで脂ののったサバは、ノルウェーから輸入されています。福井の名物「へしこ」の原料も、いまはノルウェー産が中心です(水産政策審議会)。",
+    "では、なぜ店の棚では輸入が目立つのか。スーパーは、価格・量・品質・大きさが一年中そろう「4定」を仕入れの条件にしています(元バイヤーの小谷一彦さん、nippon.com)。\n\n天然の国産は、獲れる量や大きさが季節や年でぶれて、この条件に応えにくい。規格のそろう輸入品のほうが、棚に並びやすくなります。",
+    "ただし、「魚はほとんど輸入」というわけではありません。食用の魚全体の自給率は53%(2025年度概算、重さで計算、水産庁)。マイワシやブリ、ホタテは国産が中心です。\n\n反対に、サーモンは輸入が中心で、チリから約6割、ノルウェーから約2割(貿易統計)。魚の種類によって、はっきり分かれています。",
+    "背景には、獲れる魚と、よく食べる魚のずれがあります。魚の自給率は、1964年度には113%ありました。\n\n海の環境の変化や漁をする人の減少で漁獲が減るなか、よく食べる魚は輸入に頼り、獲れる魚の一部は海外へ出ていく。この入れ違いが、同じサバの輸出と輸入を同時に起こしています。",
+    "つまり、日本の海で獲れるサバと、日本の食卓で求められるサバが違うのです。小ぶりなサバは海外の缶詰の原料へ、大ぶりなサバは北のノルウェーの海から日本の食卓へ。\n\nちなみに、サバ缶が流行したときには、国産のサバを東南アジアで缶詰にして、日本へ輸入し直したこともあります。\n\nニュースの「なぜそこで?」を地理で読み解くメディアも作ろうとしています。応援してもらえると嬉しいです。\nhttps://www.threads.com/share/FDaknqR04"
+   ],
+   "image_url": "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261123-saba.png",
+   "reply_image_urls": [
+    "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261123-saba-r1.png",
+    null,
+    null,
+    null,
+    null
+   ],
+   "hook_rationale": null,
+   "expected_reaction": null,
+   "anticipated_pushback": null,
+   "fact_ids": [
+    "F240"
    ],
    "score": null,
    "score_reason": null
