@@ -17,6 +17,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 質問や確認待ちが発生したら「確認待ち」に書く
 
 ## 完了ログ
+- [完了] 2026-12-07 05:00 JST / 動画の段階2b: 音も HyperFrames で一緒に書き出す試作(1回で完了・1台で約10分・ナレーションのずれなし・-15.3 LUFS)。推奨は本番切り替え(サイズだけ crf 26 で 25MB 以下に) / chiri-site: notes/muse-handoff-2026-12-07_video-hf-audio.md(ブランチ step2-design) / ユーザーの判断が要る(本番切り替え)
 - [完了] 2026-12-07 03:50 JST / フェーズ1の補足を統合: 残高管理の主軸にMuse実行(media)・Muse調査・連携(claude-link)を追加、相互補完の配分ルール、リセット周期ごとの残量記録(台帳v0.1) / threads-ando: notes/muse-handoff-2026-12-07_ai-uplift-phase1.md §5・data/ai-balance-ledger.md / ユーザーの判断は不要(Museの枠が共有か別かは§8 K2で確認)
 - [完了] 2026-12-07 03:40 JST / Claudeクレジット活用プログラム フェーズ1(AI連携体制v3・セルフ議論/立場別パネルの型・共通ルールと固定文の棚卸し・未活用機能・先行バックログ・残高管理・収益を遅らせるルールの棚卸し。追加2件を統合) / threads-ando: notes/muse-handoff-2026-12-07_ai-uplift-phase1.md / ユーザーの判断が要る(§7 U1〜U4)
 - [完了] 2026-12-07 02:55 JST / SNS漫画プロジェクト(女性キャラ×ねむらし)競合リサーチの観点整理とプロンプト(収集=Perplexity・分析=NotebookLM・一次FB・やり直し)。リサーチは未実行 / threads-ando: notes/muse-handoff-2026-12-07_manga-sns-research-prompts.md / ユーザーの判断が要る(§5:置き場所・すずアイコンとの兼用・女性キャラの名前・海外例の範囲)
@@ -180,4 +181,4 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 2026-12-06 / 動画の制作方法: (段階1は 12/06 にユーザー OK → 実装済み)2つ目の描き方はリサーチ後に決める、手元の常時稼働PCでの書き出しはユーザーの回答待ち。詳細は chiri-site: notes/muse-handoff-2026-12-06_video-pipeline-update.md
 - 2026-12-06 / カメラの見本(成果物 scape-shots-demo-video)の寄り・移動・追いかけの速さと感じでよいか。詳細は chiri-site: notes/muse-handoff-2026-12-06_video-stage1.md
 - 2026-12-06 / 動画の描き方: (3点とも 12/06 にユーザー承認。段階2a は実装済み)詳細は chiri-site: notes/muse-handoff-2026-12-06_video-renderer-review.md
-- 2026-12-07 / 動画の段階2b: 次の試作(音も HyperFrames で一緒に書き出し、Muse の合成工程をなくす)を進めてよいか。進めるならナレーション22本と BGM をリポジトリへ。詳細は chiri-site: notes/muse-handoff-2026-12-07_video-stage2b-results.md
+- 2026-12-07 / 動画の書き出しを、音も一緒に出す HyperFrames 方式に本番切り替えしてよいか(Muse の合成工程がなくなる)。詳細は chiri-site: notes/muse-handoff-2026-12-07_video-hf-audio.md
