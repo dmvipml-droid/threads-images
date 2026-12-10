@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-09 07:45 JST",
+ "generated_at": "2026-12-10 07:39 JST",
  "counts": {
   "news": 42,
   "draft": 51,
   "claude": 0,
   "checking": 4,
-  "approved": 1,
-  "posted": 68,
+  "approved": 0,
+  "posted": 69,
   "held": 7
  },
  "items": [
@@ -2757,40 +2757,6 @@
    "score_reason": null
   },
   {
-   "id": "queue/ando-draft-godo-chimei.json",
-   "group": "approved",
-   "kind": "post",
-   "status": "approved",
-   "phase": null,
-   "source": "queue/ando-draft-godo-chimei.json",
-   "topic_tag": "地理",
-   "post_type": "sangyo",
-   "text": "「神戸」と書く地名は、兵庫県の外にも\nたくさんあります。\n\nなぜ、港町と同じ名前の地名が、海のない内陸にもあるのか",
-   "reply_texts": [
-    "たとえば岐阜県の神戸町。読み方は「こうべ」ではなく「ごうど」です。海に面していない岐阜県の町ですが、漢字は港町の神戸と同じです。\n\n「神戸」と聞くと港を思い浮かべますが、この名前、もともと海とは関係がありません。",
-    "神戸は、もとは「かんべ」と読み、神社に割り当てられた世帯を指す言葉でした。古代、神社は決まった世帯から税を受け取っていて、その世帯を封戸(ふこ)といいます。\n\nその世帯が住む土地が、そのまま「神戸」という地名になりました(平凡社『日本歴史地名大系』)。",
-    "神社は全国にあります。だから神戸という地名も、海沿いだけでなく、内陸も含めて各地に残りました。\n\nたとえば尾張(いまの愛知県西部)の神戸は、伊勢神宮に属した世帯に由来するとされます。兵庫の神戸は、生田神社に属した世帯に由来するという説があります。",
-    "読み方は、土地によってばらばらです。かんべ、こうべ、ごうど、かんど、じんご。岡山県津山市には「じんご」と読む例があります。\n\nなぜ読みが分かれたのかは、土地ごとに説が違い、一つには決められません。信濃の「ごうど」は「かんべ」とは別の由来とする見方もあります。",
-    "港町と同じ名前が内陸にもあるのは、「神戸」がもともと港の名前ではなく、全国の神社に属した世帯の名前だったからです。\n\nちなみに、地理の言葉でいうと、昔の土地の使われ方が名前に残ったものを「歴史的地名」と呼びます。地名を読むと、その土地が昔だれとつながっていたかが見えてくるんです。\n\nニュースの「なぜそこで?」を地理で読み解くメディアも作ろうとしています。応援してもらえると嬉しいです。\nhttps://www.threads.com/share/FDaknqR04"
-   ],
-   "image_url": "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-74.png",
-   "reply_image_urls": [
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "hook_rationale": null,
-   "expected_reaction": null,
-   "anticipated_pushback": null,
-   "fact_ids": [
-    "F228"
-   ],
-   "score": null,
-   "score_reason": null
-  },
-  {
    "id": "2026-11-07_ネタ回.json#5",
    "group": "posted",
    "kind": "post",
@@ -3743,6 +3709,40 @@
    "anticipated_pushback": null,
    "fact_ids": [
     "F222"
+   ],
+   "score": null,
+   "score_reason": null
+  },
+  {
+   "id": "queue/ando-draft-godo-chimei.json",
+   "group": "posted",
+   "kind": "post",
+   "status": "posted",
+   "phase": null,
+   "source": "queue/ando-draft-godo-chimei.json",
+   "topic_tag": "地理",
+   "post_type": "sangyo",
+   "text": "「神戸」と書く地名は、兵庫県の外にも\nたくさんあります。\n\nなぜ、港町と同じ名前の地名が、海のない内陸にもあるのか",
+   "reply_texts": [
+    "たとえば岐阜県の神戸町。読み方は「こうべ」ではなく「ごうど」です。海に面していない岐阜県の町ですが、漢字は港町の神戸と同じです。\n\n「神戸」と聞くと港を思い浮かべますが、この名前、もともと海とは関係がありません。",
+    "神戸は、もとは「かんべ」と読み、神社に割り当てられた世帯を指す言葉でした。古代、神社は決まった世帯から税を受け取っていて、その世帯を封戸(ふこ)といいます。\n\nその世帯が住む土地が、そのまま「神戸」という地名になりました(平凡社『日本歴史地名大系』)。",
+    "神社は全国にあります。だから神戸という地名も、海沿いだけでなく、内陸も含めて各地に残りました。\n\nたとえば尾張(いまの愛知県西部)の神戸は、伊勢神宮に属した世帯に由来するとされます。兵庫の神戸は、生田神社に属した世帯に由来するという説があります。",
+    "読み方は、土地によってばらばらです。かんべ、こうべ、ごうど、かんど、じんご。岡山県津山市には「じんご」と読む例があります。\n\nなぜ読みが分かれたのかは、土地ごとに説が違い、一つには決められません。信濃の「ごうど」は「かんべ」とは別の由来とする見方もあります。",
+    "港町と同じ名前が内陸にもあるのは、「神戸」がもともと港の名前ではなく、全国の神社に属した世帯の名前だったからです。\n\nちなみに、地理の言葉でいうと、昔の土地の使われ方が名前に残ったものを「歴史的地名」と呼びます。地名を読むと、その土地が昔だれとつながっていたかが見えてくるんです。\n\nニュースの「なぜそこで?」を地理で読み解くメディアも作ろうとしています。応援してもらえると嬉しいです。\nhttps://www.threads.com/share/FDaknqR04"
+   ],
+   "image_url": "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-74.png",
+   "reply_image_urls": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "hook_rationale": null,
+   "expected_reaction": null,
+   "anticipated_pushback": null,
+   "fact_ids": [
+    "F228"
    ],
    "score": null,
    "score_reason": null
