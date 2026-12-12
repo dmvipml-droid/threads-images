@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-12 07:37 JST",
+ "generated_at": "2026-12-12 16:01 JST",
  "counts": {
   "news": 42,
   "draft": 52,
   "claude": 0,
   "checking": 2,
-  "approved": 2,
-  "posted": 72,
+  "approved": 0,
+  "posted": 74,
   "held": 7
  },
  "items": [
@@ -2721,72 +2721,6 @@
    "score_reason": null
   },
   {
-   "id": "queue/ando-draft-hachinohe-sake.json",
-   "group": "approved",
-   "kind": "post",
-   "status": "approved",
-   "phase": null,
-   "source": "queue/ando-draft-hachinohe-sake.json",
-   "topic_tag": "地理",
-   "post_type": "news",
-   "text": "青森県八戸市の港町で138年続いた酒造りが、\n来年6月で終わります。\n\nなぜ、売れているのに、歴史ある蔵を出るのか",
-   "reply_texts": [
-    "八戸酒造は、青森県八戸市の湊町(みなとまち)にある酒蔵です。この港町の蔵で138年、酒を造ってきました。\n\nいま進んでいる今シーズンの酒造りが、湊町での最後の酒造りです。来年6月までで、湊町での酒造りは終わります。",
-    "酒蔵が古い場所を離れると聞くと、売れなくなったのかと思いがちです。ところが、話は逆。\n\n湊町での最後のシーズンは、最盛期の忙しさです。今季に造る量は、一升瓶にして30万本分の原酒にあたります。",
-    "移る理由は、売れる量に、蔵の大きさが追いつかなくなったからです。農林水産省の認定を受けた計画にも、いまの工場の規模と製造能力では「十分応えられない」とあります。\n\n移転先は、内陸にある北インター工業団地。新しい工場では、生産能力をいまの2倍にして、2027年9月の稼働を目指します。",
-    "湊町の蔵の建物は、大正13年(1924年)に建てられた煉瓦蔵などが、国の登録有形文化財になっています(青森県)。港町の歴史を伝える建物です。\n\n一方、工業団地は、工場を建てるために区画を整えた土地。生産を2倍にする新しい工場は、古い港町の中ではなく、そうした内陸の土地に建てられます。",
-    "今後の見立てとしては、需要が蔵の大きさを超えるほど伸びている酒蔵なら、同じように、造る場所を広い土地へ移す動きが出てきそうです。湊町の蔵の建物がこれからどう使われるのかも、見ておきたいところです。\n\n八戸の方、湊町の蔵の思い出があれば教えてください。\n\nニュースの「なぜそこで?」を地理で読み解くメディアも作ろうとしています。応援してもらえると嬉しいです。\nhttps://www.threads.com/share/FDaknqR04"
-   ],
-   "image_url": "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-63-r1.png",
-   "reply_image_urls": [
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "hook_rationale": null,
-   "expected_reaction": null,
-   "anticipated_pushback": null,
-   "fact_ids": [
-    "F135"
-   ],
-   "score": null,
-   "score_reason": null
-  },
-  {
-   "id": "queue/ando-draft-isono-inazawa.json",
-   "group": "approved",
-   "kind": "post",
-   "status": "approved",
-   "phase": null,
-   "source": "queue/ando-draft-isono-inazawa.json",
-   "topic_tag": "経済ニュース",
-   "post_type": "news",
-   "text": "愛知県稲沢市に、再生プラスチックの\n新しい工場ができます。\n\nなぜ、きっかけは欧州のルールなのに、工場は愛知に建つのか",
-   "reply_texts": [
-    "プラスチック原料の会社「いその」(本社・名古屋市)が、約30億円を投じて稲沢市内に新工場を建てる計画です。\n\n作るのは、自動車に使う再生プラスチック。その生産能力を、大幅に引き上げるための工場です。",
-    "背景にあるのは、自動車に再生プラスチックを使うよう求める、欧州連合(EU)の規則への対応です(中部経済新聞)。\n\n車の材料の基準が変われば、材料を作る会社も、その基準に合う材料を用意することになります。遠くの国のルールが、日本の工場の「何を作るか」を変えているんです。",
-    "では、なぜ稲沢なのか。いそのの稲沢事業所には、用途の違うプラスチックを均一に混ぜ合わせる「攪拌(かくはん)ライン」があります。新工場は、この中核の設備に合わせて整備されます。\n\n混ぜ合わせる設備がもうある場所に、その設備を使う工場を足す。だから、場所は稲沢でした。",
-    "「何を作るか」は欧州のルールが決め、「どこで作るか」はすでにある設備が決めた。稲沢の新工場は、この順番で場所が決まっています。\n\n今後の見立てとしては、再生プラスチックの使用を求めるルールが広がるなら、混ぜ合わせる設備を持つ工場の役割は大きくなりそうです。\n\nニュースの「なぜそこで?」を地理で読み解くメディアも作ろうとしています。応援してもらえると嬉しいです。\nhttps://www.threads.com/share/FDaknqR04"
-   ],
-   "image_url": "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-76.png",
-   "reply_image_urls": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "hook_rationale": null,
-   "expected_reaction": null,
-   "anticipated_pushback": null,
-   "fact_ids": [
-    "F163"
-   ],
-   "score": null,
-   "score_reason": null
-  },
-  {
    "id": "2026-11-07_ネタ回.json#5",
    "group": "posted",
    "kind": "post",
@@ -3846,6 +3780,40 @@
    "score_reason": null
   },
   {
+   "id": "queue/ando-draft-hachinohe-sake.json",
+   "group": "posted",
+   "kind": "post",
+   "status": "posted",
+   "phase": null,
+   "source": "queue/ando-draft-hachinohe-sake.json",
+   "topic_tag": "地理",
+   "post_type": "news",
+   "text": "青森県八戸市の港町で138年続いた酒造りが、\n来年6月で終わります。\n\nなぜ、売れているのに、歴史ある蔵を出るのか",
+   "reply_texts": [
+    "八戸酒造は、青森県八戸市の湊町(みなとまち)にある酒蔵です。この港町の蔵で138年、酒を造ってきました。\n\nいま進んでいる今シーズンの酒造りが、湊町での最後の酒造りです。来年6月までで、湊町での酒造りは終わります。",
+    "酒蔵が古い場所を離れると聞くと、売れなくなったのかと思いがちです。ところが、話は逆。\n\n湊町での最後のシーズンは、最盛期の忙しさです。今季に造る量は、一升瓶にして30万本分の原酒にあたります。",
+    "移る理由は、売れる量に、蔵の大きさが追いつかなくなったからです。農林水産省の認定を受けた計画にも、いまの工場の規模と製造能力では「十分応えられない」とあります。\n\n移転先は、内陸にある北インター工業団地。新しい工場では、生産能力をいまの2倍にして、2027年9月の稼働を目指します。",
+    "湊町の蔵の建物は、大正13年(1924年)に建てられた煉瓦蔵などが、国の登録有形文化財になっています(青森県)。港町の歴史を伝える建物です。\n\n一方、工業団地は、工場を建てるために区画を整えた土地。生産を2倍にする新しい工場は、古い港町の中ではなく、そうした内陸の土地に建てられます。",
+    "今後の見立てとしては、需要が蔵の大きさを超えるほど伸びている酒蔵なら、同じように、造る場所を広い土地へ移す動きが出てきそうです。湊町の蔵の建物がこれからどう使われるのかも、見ておきたいところです。\n\n八戸の方、湊町の蔵の思い出があれば教えてください。\n\nニュースの「なぜそこで?」を地理で読み解くメディアも作ろうとしています。応援してもらえると嬉しいです。\nhttps://www.threads.com/share/FDaknqR04"
+   ],
+   "image_url": "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-63-r1.png",
+   "reply_image_urls": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "hook_rationale": null,
+   "expected_reaction": null,
+   "anticipated_pushback": null,
+   "fact_ids": [
+    "F135"
+   ],
+   "score": null,
+   "score_reason": null
+  },
+  {
    "id": "queue/ando-draft-imabari-towel.json",
    "group": "posted",
    "kind": "post",
@@ -3875,6 +3843,38 @@
    "anticipated_pushback": null,
    "fact_ids": [
     "F177"
+   ],
+   "score": null,
+   "score_reason": null
+  },
+  {
+   "id": "queue/ando-draft-isono-inazawa.json",
+   "group": "posted",
+   "kind": "post",
+   "status": "posted",
+   "phase": null,
+   "source": "queue/ando-draft-isono-inazawa.json",
+   "topic_tag": "経済ニュース",
+   "post_type": "news",
+   "text": "愛知県稲沢市に、再生プラスチックの\n新しい工場ができます。\n\nなぜ、きっかけは欧州のルールなのに、工場は愛知に建つのか",
+   "reply_texts": [
+    "プラスチック原料の会社「いその」(本社・名古屋市)が、約30億円を投じて稲沢市内に新工場を建てる計画です。\n\n作るのは、自動車に使う再生プラスチック。その生産能力を、大幅に引き上げるための工場です。",
+    "背景にあるのは、自動車に再生プラスチックを使うよう求める、欧州連合(EU)の規則への対応です(中部経済新聞)。\n\n車の材料の基準が変われば、材料を作る会社も、その基準に合う材料を用意することになります。遠くの国のルールが、日本の工場の「何を作るか」を変えているんです。",
+    "では、なぜ稲沢なのか。いそのの稲沢事業所には、用途の違うプラスチックを均一に混ぜ合わせる「攪拌(かくはん)ライン」があります。新工場は、この中核の設備に合わせて整備されます。\n\n混ぜ合わせる設備がもうある場所に、その設備を使う工場を足す。だから、場所は稲沢でした。",
+    "「何を作るか」は欧州のルールが決め、「どこで作るか」はすでにある設備が決めた。稲沢の新工場は、この順番で場所が決まっています。\n\n今後の見立てとしては、再生プラスチックの使用を求めるルールが広がるなら、混ぜ合わせる設備を持つ工場の役割は大きくなりそうです。\n\nニュースの「なぜそこで?」を地理で読み解くメディアも作ろうとしています。応援してもらえると嬉しいです。\nhttps://www.threads.com/share/FDaknqR04"
+   ],
+   "image_url": "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-76.png",
+   "reply_image_urls": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "hook_rationale": null,
+   "expected_reaction": null,
+   "anticipated_pushback": null,
+   "fact_ids": [
+    "F163"
    ],
    "score": null,
    "score_reason": null
