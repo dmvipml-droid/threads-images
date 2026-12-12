@@ -17,6 +17,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 質問や確認待ちが発生したら「確認待ち」に書く
 
 ## 完了ログ
+- [完了] 2026-12-12 15:54 JST / 灯油(touyu-hokkaido) X再言の前段: 裏取りの観点R1〜R11とリサーチ用プロンプト2本(収集=Perplexity・分析=NotebookLM、R2・R3はDeep Research推奨)・一次FB用。リサーチは未実行 / threads-ando: notes/muse-handoff-2026-12-12_touyu-research-prompts.md / ユーザーの判断は今は不要(最新価格で北海道が全国平均より高くなければ、フックの作り直しか見送りの判断が要る)
 - [完了] 2026-12-11 09:14 JST / 土日枠向け下書き4件(三沢ビーフ・カーツ・ジェトロ・日本電子天童)の文面FB＋画像9枚。4件とも問いと答えの対応を直した / threads-ando: notes/muse-handoff-2026-12-11_weekend-drafts.md、drafts/2026-12-11_*.json ・ threads-images: ando/202612/ando-20261211-*.png / ユーザーの確認が要る(下の確認待ち)
 - [完了] 2026-12-07 05:00 JST / 動画の段階2b: 音も HyperFrames で一緒に書き出す試作(1回で完了・1台で約10分・ナレーションのずれなし・-15.3 LUFS)。推奨は本番切り替え(サイズだけ crf 26 で 25MB 以下に) / chiri-site: notes/muse-handoff-2026-12-07_video-hf-audio.md(ブランチ step2-design) / ユーザーの判断が要る(本番切り替え)
 - [完了] 2026-12-07 03:50 JST / フェーズ1の補足を統合: 残高管理の主軸にMuse実行(media)・Muse調査・連携(claude-link)を追加、相互補完の配分ルール、リセット周期ごとの残量記録(台帳v0.1) / threads-ando: notes/muse-handoff-2026-12-07_ai-uplift-phase1.md §5・data/ai-balance-ledger.md / ユーザーの判断は不要(Museの枠が共有か別かは§8 K2で確認)
