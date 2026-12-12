@@ -141,6 +141,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [完了] 2026-12-12 17:30 JST / Scape Note 週次PDCA(12/06〜12/12、12/07依頼分を統合: 型別の役割・方向性の修正案・12/13判定の扱い・翌週の重点と発見回8件の順位・次アクション) / threads-ando: notes/muse-handoff-2026-12-12_scape-pdca.md / ユーザーの判断が要る(下の確認待ち)
 - [完了] 2026-12-12 18:40 JST / Scape Note 日本電子・天童の深掘り直し(今夜20:30枠)+三沢・カーツ・ジェトロへ同じ基準を適用(答えの深掘り・キーメッセージと有識者の想定反応・図説画像・締めの返信)、リサーチ用プロンプト2件 / threads-ando: notes/muse-handoff-2026-12-12_deepen-weekend4.md / ユーザーの承認が要る(下の確認待ち)
 - 2026-11-25 threads-ando：アスクル関東DC 下書きの文面FB完了 → notes/muse-handoff-2026-11-25_askul-kanto-dc.md（確認待ち：フック案A/Bの選択）
+- [完了] 2026-12-12 17:35 JST / フックの矛盾の成立条件(共通ルール)と12/07の段階ルールを正本に反映(prompts/system.md・CLAUDE.md・prompts/critics.md・notes/learn.md) / threads-ando: notes/muse-handoff-2026-12-12_hook-contradiction-rule.md
 
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
