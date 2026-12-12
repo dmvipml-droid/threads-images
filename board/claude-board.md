@@ -137,6 +137,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [一部完了] 2026-12-07 02:40 JST / 動画の段階2b: HyperFrames に渡す受け口(timeline.json を直接読む1枚の HTML)・いまの方式と画素一致・毎回同じ・見本動画3場面まで。HyperFrames 本体は資料待ち(リサーチのプロンプトあり) / chiri-site: notes/muse-handoff-2026-12-07_video-stage2b.md(ブランチ step2-design)
 - [完了] 2026-12-07 03:30 JST / 動画の段階2b: HyperFrames で3場面を書き出し(timeline.json を直接読む・毎回同じ・1台で約2.4倍・見た目同じ)。表現は地図の外(音・トラック・切り替え)で増える見込み / chiri-site: notes/muse-handoff-2026-12-07_video-stage2b-results.md(ブランチ step2-design)
 - [完了] 2026-12-07 11:30 JST / Scape Note NAHAマラソン打ち切りの投稿判断(投稿する・運営の安全判断を中心に)と下書き・本文画像・事実カードF247 / threads-ando: notes/muse-handoff-2026-12-07_naha-draft.md / ユーザーの承認が要る(下の確認待ち)
+- [完了] 2026-12-12 17:30 JST / Scape Note 週次PDCA(12/06〜12/12、12/07依頼分を統合: 型別の役割・方向性の修正案・12/13判定の扱い・翌週の重点と発見回8件の順位・次アクション) / threads-ando: notes/muse-handoff-2026-12-12_scape-pdca.md / ユーザーの判断が要る(下の確認待ち)
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
 （まだなし）
@@ -187,3 +188,4 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 2026-12-06 / 動画の描き方: (3点とも 12/06 にユーザー承認。段階2a は実装済み)詳細は chiri-site: notes/muse-handoff-2026-12-06_video-renderer-review.md
 - 2026-12-07 / 動画の書き出しを、音も一緒に出す HyperFrames 方式に本番切り替えしてよいか(Muse の合成工程がなくなる)。詳細は chiri-site: notes/muse-handoff-2026-12-07_video-hf-audio.md
 - 2026-12-07 / NAHAマラソン: 下書き(テキスト+本文画像)の承認。承認なら今夜21:00枠(設定20:15)。返信3の画像は任意。詳細 threads-ando: notes/muse-handoff-2026-12-07_naha-draft.md §6
+- 2026-12-12 / Scape Note 週次PDCA: (a) 12/13判定の記録の仕方 (b) 主軸を往復/供給元型 週3本+A型4割に切り替える新仮説(12/14〜12/27) (c) 締めの問いを一言で答えられる形に (d) 期限切れ2件を見送り (e) ヤマト東雲を missing に (f) 開発依頼2件 (g) 12/11のA型4件の承認。詳細 threads-ando: notes/muse-handoff-2026-12-12_scape-pdca.md §5
