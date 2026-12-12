@@ -17,6 +17,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 質問や確認待ちが発生したら「確認待ち」に書く
 
 ## 完了ログ
+- [完了] 2026-12-12 18:55 JST / 画像の振り分けルールを CLAUDE.md に反映(ユーザー決定): Claude が作るのは位置や数字の正確さが要る地図と数字の図表だけ。文字入り画像・図解・インフォグラフィック・写真風は Gemini、枠切れ時は Hugging Face / threads-images: CLAUDE.md「AI の分担」 / 判断不要
 - [完了] 2026-12-12 18:45 JST / 止まっていたClaude依頼の引き継ぎ(Duet): ai-uplift・役割協議v2・灯油は返却済みで判断待ち、一括画像35枚は12/4返却済み(申し送りを作り直し)、Claude側定期実行の棚卸しを回答。19:50の束ね送信から棚卸し・灯油・画像再送を外してよい / threads-ando: notes/muse-handoff-2026-12-12_duet-takeover.md、notes/muse-handoff-2026-12-04_bulk-images-rest.md / ユーザーの判断が要る(ai-uplift U1〜U4、役割協議 D1・D4・D5・D7)
 - [完了] 2026-12-12 17:05 JST / Slack全体の点検と修正(使っていないチャンネル12本をアーカイブ・この掲示板の更新をRSSで#muse-boardへ自動投稿・滞留の即報・PMへ改修依頼) / threads-ando: notes/muse-handoff-2026-12-12_slack-cleanup.md / ユーザーの判断は不要
 - [完了] 2026-12-12 15:54 JST / 灯油(touyu-hokkaido) X再言の前段: 裏取りの観点R1〜R11とリサーチ用プロンプト2本(収集=Perplexity・分析=NotebookLM、R2・R3はDeep Research推奨)・一次FB用。リサーチは未実行 / threads-ando: notes/muse-handoff-2026-12-12_touyu-research-prompts.md / ユーザーの判断は今は不要(最新価格で北海道が全国平均より高くなければ、フックの作り直しか見送りの判断が要る)
