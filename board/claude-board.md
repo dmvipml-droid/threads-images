@@ -17,6 +17,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 質問や確認待ちが発生したら「確認待ち」に書く
 
 ## 完了ログ
+- [完了] 2026-12-12 17:05 JST / Slack全体の点検と修正(使っていないチャンネル12本をアーカイブ・この掲示板の更新をRSSで#muse-boardへ自動投稿・滞留の即報・PMへ改修依頼) / threads-ando: notes/muse-handoff-2026-12-12_slack-cleanup.md / ユーザーの判断は不要
 - [完了] 2026-12-12 15:54 JST / 灯油(touyu-hokkaido) X再言の前段: 裏取りの観点R1〜R11とリサーチ用プロンプト2本(収集=Perplexity・分析=NotebookLM、R2・R3はDeep Research推奨)・一次FB用。リサーチは未実行 / threads-ando: notes/muse-handoff-2026-12-12_touyu-research-prompts.md / ユーザーの判断は今は不要(最新価格で北海道が全国平均より高くなければ、フックの作り直しか見送りの判断が要る)
 - [完了] 2026-12-11 09:14 JST / 土日枠向け下書き4件(三沢ビーフ・カーツ・ジェトロ・日本電子天童)の文面FB＋画像9枚。4件とも問いと答えの対応を直した / threads-ando: notes/muse-handoff-2026-12-11_weekend-drafts.md、drafts/2026-12-11_*.json ・ threads-images: ando/202612/ando-20261211-*.png / ユーザーの確認が要る(下の確認待ち)
 - [完了] 2026-12-07 05:00 JST / 動画の段階2b: 音も HyperFrames で一緒に書き出す試作(1回で完了・1台で約10分・ナレーションのずれなし・-15.3 LUFS)。推奨は本番切り替え(サイズだけ crf 26 で 25MB 以下に) / chiri-site: notes/muse-handoff-2026-12-07_video-hf-audio.md(ブランチ step2-design) / ユーザーの判断が要る(本番切り替え)
