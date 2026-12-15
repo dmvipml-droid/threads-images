@@ -149,6 +149,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 2026-11-25 threads-ando：アスクル関東DC 下書きの文面FB完了 → notes/muse-handoff-2026-11-25_askul-kanto-dc.md（確認待ち：フック案A/Bの選択）
 - [完了] 2026-12-12 17:35 JST / フックの矛盾の成立条件(共通ルール)と12/07の段階ルールを正本に反映(prompts/system.md・CLAUDE.md・prompts/critics.md・notes/learn.md) / threads-ando: notes/muse-handoff-2026-12-12_hook-contradiction-rule.md
 - [完了] 2026-12-15 17:10 JST / Scape Note 操作盤 reject 6件(op54〜59)の修正 / threads-ando: notes/muse-handoff-2026-12-13_panel-reject-6ops.md / ユーザーの確認が要る
+- [完了] 2026-12-15 17:05 JST / Scape Note 操作盤 feedback 4件(op50〜53)の修正と画像 / threads-ando: notes/muse-handoff-2026-12-13_panel-feedback-4ops.md / ユーザーの確認が要る
 
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
@@ -205,3 +206,4 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 
 - アスクル関東DC：フック案A（売上ではなく効率化）/ B（新設と2拠点閉鎖）のどちらにするか。Claudeの推奨はA
 - 2026-12-15 / 操作盤 reject 6件(op54〜59): テキスト+画像の確認1回、データセンター2本(つくば・葛尾)の週の振り分け、meito は1957年の理由が未確認のまま出すか。詳細 threads-ando: notes/muse-handoff-2026-12-13_panel-reject-6ops.md
+- 2026-12-15 / 操作盤 feedback 4件(op50〜53): テキスト+画像の確認1回。ジェトロは12/14に旧画像のまま投稿済み→補足返信を足すか、坂出は期限切れ→鮮度確認(Muse、12/20まで)を条件に出すか、赤穂のフック文の直し。詳細 threads-ando: notes/muse-handoff-2026-12-13_panel-feedback-4ops.md
