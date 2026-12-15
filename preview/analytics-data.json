@@ -1,24 +1,16 @@
 {
- "generated_at": "2026-12-13 12:18 JST",
+ "generated_at": "2026-12-15 07:38 JST",
  "account": "scape.note",
  "snapshot": {
-  "followers": 191,
-  "views_total": 207803,
-  "likes_total": 1161,
-  "replies_total": 107,
-  "reposts_total": 65,
-  "quotes_total": 12,
-  "period": "2026-11-13〜2026-12-12"
+  "followers": 198,
+  "views_total": 195532,
+  "likes_total": 642,
+  "replies_total": 89,
+  "reposts_total": 28,
+  "quotes_total": 5,
+  "period": "2026-11-15〜2026-12-14"
  },
  "views_daily": [
-  {
-   "date": "2026-11-13",
-   "views": 22981
-  },
-  {
-   "date": "2026-11-14",
-   "views": 13090
-  },
   {
    "date": "2026-11-15",
    "views": 56120
@@ -129,14 +121,22 @@
   },
   {
    "date": "2026-12-12",
-   "views": 3491
+   "views": 3632
+  },
+  {
+   "date": "2026-12-13",
+   "views": 6687
+  },
+  {
+   "date": "2026-12-14",
+   "views": 4225
   }
  ],
  "posts": [
   {
    "posted_at": "2026-11-15T21:59:58+09:00",
    "caption": "熊本県八代市の製紙工場は、\n新聞用紙などの紙づくりをやめますが、工場の場所は残します。\n\nなぜ、新聞用紙をやめるのに、場所は手放さないのか",
-   "views": 20653,
+   "views": 20685,
    "likes": 48,
    "replies": 11,
    "reposts": 1,
@@ -146,7 +146,7 @@
   {
    "posted_at": "2026-12-06T20:40:03+09:00",
    "caption": "日本はサバを海外へ輸出しながら、\nノルウェーからも輸入しています。\n\nなぜ、自分の国で獲れる魚を、わざわざ輸入するのか",
-   "views": 18696,
+   "views": 18700,
    "likes": 80,
    "replies": 5,
    "reposts": 2,
@@ -154,29 +154,9 @@
    "url": "https://www.threads.net/@scape.note/post/DgmxI3elMOy"
   },
   {
-   "posted_at": "2026-11-13T20:32:18+09:00",
-   "caption": "北海道で使う石油製品の約8割は、\n道内の製油所で作られています。\n\nなぜ、地元で作っているのに、いまの灯油は全国平均より高いのか",
-   "views": 12467,
-   "likes": 358,
-   "replies": 26,
-   "reposts": 30,
-   "quotes": 3,
-   "url": "https://www.threads.net/@scape.note/post/Dfrh9oCkTqb"
-  },
-  {
-   "posted_at": "2026-11-14T19:54:58+09:00",
-   "caption": "北海道千歳市に、半導体工場の保守部品を\n預かる倉庫ができました。\n\nなぜ、工場の隣ではなく、工場から離れた空港のそばに作ったのか",
-   "views": 7824,
-   "likes": 17,
-   "replies": 5,
-   "reposts": 1,
-   "quotes": 1,
-   "url": "https://www.threads.net/@scape.note/post/DfuCfdWnGs3"
-  },
-  {
    "posted_at": "2026-11-15T20:26:32+09:00",
    "caption": "ケンタッキーの鶏肉の約3割を担う2つの工場のうち、\n1つは青森県八戸市の廃校跡地にあります。\n\nなぜ、生徒のいなくなった学校が、140人の働く鶏肉の工場になったのか",
-   "views": 7773,
+   "views": 7774,
    "likes": 28,
    "replies": 5,
    "reposts": 1,
@@ -186,7 +166,7 @@
   {
    "posted_at": "2026-12-05T18:35:24+09:00",
    "caption": "マツダの海外向け部品の拠点が、\n広島港の中で引っ越します。\n\nなぜ、同じ港の中の引っ越しで、約1.8日のむだが消えるのか",
-   "views": 7514,
+   "views": 7516,
    "likes": 12,
    "replies": 16,
    "reposts": 0,
@@ -196,7 +176,7 @@
   {
    "posted_at": "2026-11-17T06:59:06+09:00",
    "caption": "ヤマト運輸が、中国・四国地方の広域輸送の拠点を、\n岡山県でいちばん面積の小さな町・早島に置きます。\n\nなぜ、県でいちばん小さな町に、中四国の荷物の流れが集まるのか",
-   "views": 4511,
+   "views": 4512,
    "likes": 8,
    "replies": 5,
    "reposts": 1,
@@ -206,7 +186,7 @@
   {
    "posted_at": "2026-12-05T20:36:27+09:00",
    "caption": "半導体を作らない日本IBMが、\n千歳に新しい事業所を開きました。\n\nなぜ、作らない会社が、工場の町に拠点を置くのか",
-   "views": 4335,
+   "views": 4337,
    "likes": 3,
    "replies": 5,
    "reposts": 0,
@@ -216,12 +196,22 @@
   {
    "posted_at": "2026-11-15T13:43:57+09:00",
    "caption": "ズワイガニ漁が11月6日に解禁され、\n初日には1匹50万円の値がついたカニもいました。\n\nなぜ、高く売れるのに、獲っていい期間はこんなに短いのか",
-   "views": 4268,
+   "views": 4269,
    "likes": 10,
    "replies": 6,
    "reposts": 0,
    "quotes": 0,
    "url": "https://www.threads.net/@scape.note/post/Dfv806CCcN4"
+  },
+  {
+   "posted_at": "2026-12-13T22:10:25+09:00",
+   "caption": "和牛を輸出する食肉大手が、青森に新しい加工拠点を建てます。\n\nこの会社の和牛の輸出拠点は、すでに南の鹿児島に1つ。それなのに、もう一つを本州の北の端の青森に置きます。\n\nなぜ、南の鹿児島だけでなく、本州の北の端にも置くのか",
+   "views": 3927,
+   "likes": 16,
+   "replies": 5,
+   "reposts": 2,
+   "quotes": 0,
+   "url": "https://www.threads.net/@scape.note/post/Dg49CxOjtd2"
   },
   {
    "posted_at": "2026-11-16T10:26:06+09:00",
@@ -256,12 +246,32 @@
   {
    "posted_at": "2026-12-12T09:29:17+09:00",
    "caption": "青森県八戸市の港町で138年続いた酒造りが、\n来年6月で終わります。\n\nなぜ、売れているのに、歴史ある蔵を出るのか",
-   "views": 2343,
+   "views": 2352,
    "likes": 3,
    "replies": 5,
    "reposts": 0,
    "quotes": 0,
    "url": "https://www.threads.net/@scape.note/post/Dg1BJMdD5Lq"
+  },
+  {
+   "posted_at": "2026-12-14T06:20:30+09:00",
+   "caption": "日系企業の生産の切り替え先は、中国からベトナムが最多です。\n中国から離れる動きです。\n\nところが、調達先の切り替えでは、日本から中国が200件と突出しています。こちらは中国から買う動きです。\n\nなぜ日系企業で、中国から離れる動きと、中国から買う動きが同時に起きるのか",
+   "views": 1935,
+   "likes": 7,
+   "replies": 2,
+   "reposts": 0,
+   "quotes": 0,
+   "url": "https://www.threads.net/@scape.note/post/Dg51IU9GgmL"
+  },
+  {
+   "posted_at": "2026-12-11T20:10:41+09:00",
+   "caption": "長野県朝日村のグミ工場が、\n約130億円をかけて大きくなります。\n\nなぜ、全国で売るグミを、都市ではなく村で増産するのか",
+   "views": 1811,
+   "likes": 2,
+   "replies": 5,
+   "reposts": 0,
+   "quotes": 0,
+   "url": "https://www.threads.net/@scape.note/post/DgzlwKeFsZR"
   },
   {
    "posted_at": "2026-12-03T21:33:02+09:00",
@@ -272,16 +282,6 @@
    "reposts": 0,
    "quotes": 0,
    "url": "https://www.threads.net/@scape.note/post/DgfI0dkG0Mt"
-  },
-  {
-   "posted_at": "2026-12-11T20:10:41+09:00",
-   "caption": "長野県朝日村のグミ工場が、\n約130億円をかけて大きくなります。\n\nなぜ、全国で売るグミを、都市ではなく村で増産するのか",
-   "views": 1803,
-   "likes": 2,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "url": "https://www.threads.net/@scape.note/post/DgzlwKeFsZR"
   },
   {
    "posted_at": "2026-12-02T20:16:01+09:00",
@@ -296,7 +296,7 @@
   {
    "posted_at": "2026-12-05T18:39:33+09:00",
    "caption": "三菱の新型パジェロは、\nタイでつくられて日本に届きます。\n\nなぜ、日本で売る日本車を、わざわざタイでつくるのか",
-   "views": 1422,
+   "views": 1424,
    "likes": 1,
    "replies": 11,
    "reposts": 0,
@@ -306,7 +306,7 @@
   {
    "posted_at": "2026-12-05T18:49:06+09:00",
    "caption": "山形県鶴岡市で、お弁当を\nドローンで届ける実験がありました。\n\nなぜ、最先端の配送が、都市より先に地方の町で試されるのか",
-   "views": 1294,
+   "views": 1297,
    "likes": 14,
    "replies": 8,
    "reposts": 1,
@@ -316,7 +316,7 @@
   {
    "posted_at": "2026-12-05T18:45:32+09:00",
    "caption": "九州では、晴れた日に太陽光の発電を止めています。\n\nなぜ、いちばん発電できる日に、わざわざ止めるのか",
-   "views": 829,
+   "views": 831,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -326,7 +326,7 @@
   {
    "posted_at": "2026-12-05T18:42:38+09:00",
    "caption": "水族館のラッコは、国内でもう1頭だけです。\n\nなぜ、全国28か所の水族館にいたのに、1か所だけになったのか",
-   "views": 705,
+   "views": 707,
    "likes": 2,
    "replies": 6,
    "reposts": 0,
