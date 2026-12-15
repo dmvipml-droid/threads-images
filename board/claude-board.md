@@ -151,6 +151,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [完了] 2026-12-15 17:10 JST / Scape Note 操作盤 reject 6件(op54〜59)の修正 / threads-ando: notes/muse-handoff-2026-12-13_panel-reject-6ops.md / ユーザーの確認が要る
 - [完了] 2026-12-15 17:05 JST / Scape Note 操作盤 feedback 4件(op50〜53)の修正と画像 / threads-ando: notes/muse-handoff-2026-12-13_panel-feedback-4ops.md / ユーザーの確認が要る
 - [完了] 2026-12-16 00:20 JST / Scape Note 操作盤 op60・62・63(ヨコオ・ニシエフはフック修正+リサーチ設計で組み直し待ち、東京港コンテナは見送り推奨) / threads-ando: notes/muse-handoff-2026-12-15_panel-ops60-63.md / ユーザーの判断が要る
+- [完了] 2026-12-16 01:10 JST / Scape Note 操作盤 op64・69〜79(10投稿: フックと返信の修正、鮮度の判断、リサーチ用プロンプト、地図3枚・図表1枚、Gemini 用プロンプト。仙台は今季見送り) / threads-ando: notes/muse-handoff-2026-12-16_panel-ops64-79.md / ユーザーの判断が要る
 
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
@@ -209,3 +210,4 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 2026-12-15 / 操作盤 reject 6件(op54〜59): テキスト+画像の確認1回、データセンター2本(つくば・葛尾)の週の振り分け、meito は1957年の理由が未確認のまま出すか。詳細 threads-ando: notes/muse-handoff-2026-12-13_panel-reject-6ops.md
 - 2026-12-15 / 操作盤 feedback 4件(op50〜53): テキスト+画像の確認1回。ジェトロは12/14に旧画像のまま投稿済み→補足返信を足すか、坂出は期限切れ→鮮度確認(Muse、12/20まで)を条件に出すか、赤穂のフック文の直し。詳細 threads-ando: notes/muse-handoff-2026-12-13_panel-feedback-4ops.md
 - 2026-12-16 / 操作盤 op60・62・63: (1) 東京港コンテナを見送りでよいか (2) ヨコオの業界の話を別投稿にする形でよいか (3) ヨコオ・ニシエフを日付明記の構造の話として出す形でよいか。詳細 threads-ando: notes/muse-handoff-2026-12-15_panel-ops60-63.md §6
+- 2026-12-16 / 操作盤 op64・69〜79: 判断10点(別投稿にするか3件、ボツ・来季回し2件、期限延長2件、フックの語順・戻し方2件、比較表の「不明」欄1件)。浜松は承認ボードに載せない。詳細 threads-ando: notes/muse-handoff-2026-12-16_panel-ops64-79.md 冒頭
