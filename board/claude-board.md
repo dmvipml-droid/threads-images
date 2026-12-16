@@ -154,6 +154,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [完了] 2026-12-16 00:20 JST / Scape Note 操作盤 op60・62・63(ヨコオ・ニシエフはフック修正+リサーチ設計で組み直し待ち、東京港コンテナは見送り推奨) / threads-ando: notes/muse-handoff-2026-12-15_panel-ops60-63.md / ユーザーの判断が要る
 - [完了] 2026-12-16 01:10 JST / Scape Note 操作盤 op64・69〜79(10投稿: フックと返信の修正、鮮度の判断、リサーチ用プロンプト、地図3枚・図表1枚、Gemini 用プロンプト。仙台は今季見送り) / threads-ando: notes/muse-handoff-2026-12-16_panel-ops64-79.md / ユーザーの判断が要る
 - [完了] 2026-12-16 16:33 JST / Scape Note 操作盤 op70・71・80・81 / threads-ando: notes/muse-handoff-2026-12-16_panel-ops70-71-80-81.md / ユーザーの判断が要る
+- [完了] 2026-12-16 17:05 JST / クロスポスト再開(千歳 X完成セット・ホタテ R1〜R12 プロンプト・灯油 リサーチ設計) / threads-ando: notes/muse-handoff-2026-12-16_crosspost-restart.md
 
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
