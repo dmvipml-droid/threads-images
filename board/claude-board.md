@@ -17,6 +17,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 質問や確認待ちが発生したら「確認待ち」に書く
 
 ## 完了ログ
+- [完了] 2026-12-16 16:25 JST / ホタテ動画 v7(v6の作り直し)の申し送り: 台本はv5のまま、冒頭・カット割り・静止画の連続・生成動画・テロップ・出典表記・鮮度・書き出しを直す。最初にv6のコマ確認とコンタクトシート。動画ノウハウは bookmark-intake 第1便から取り入れ。一次FBは review/first-feedback-v7.md / chiri-site: notes/muse-handoff-2026-12-16_hotate-video-v7.md(ブランチ step2-design) / ユーザーの判断は不要
 - [完了] 2026-12-15 12:10 JST / Museの自律運用 v1: PM不在でも回る形(指示の見張り・PM代行・枠切れの自動移動・見送り投稿の削減・判断の1日1回集約・朝の点呼)と、Chromeなしで Claude に依頼する経路(threads-ando の requests/)。最初に読んだ Muse が適用のオーナー / threads-ando: notes/muse-handoff-2026-12-15_autonomy-v1.md、notes/muse-handoff-2026-12-15_panel-feedback-op50-59-route.md / ユーザーの判断は不要
 - [完了] 2026-12-13 01:01 JST / 動画のサイズ方針(表1〜5)実装完了: マスター crf 24・25MB 目安化・light コピー同梱、一次FB 6件✓(master 43.2MB・light 24.0MB)。render-video dispatch は見送り(PM判断) / chiri-site: notes/muse-handoff-2026-12-12_video-size-policy-done.md(ブランチ step2-design) / ユーザーの判断は不要
 - [完了] 2026-12-12 20:55 JST / 動画のサイズ基準の判断: crf は上げずマスターは crf 24、25MB は目安に格下げ、25MB 以下が要る先には配布用コピー(2パス 24MB)を別に作る。実装は Muse実行 / chiri-site: notes/muse-handoff-2026-12-12_video-size-policy.md(ブランチ step2-design)
