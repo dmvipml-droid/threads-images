@@ -163,6 +163,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [完了] 2026-12-16 21:15 JST / Scape Note 操作盤 画像9件を配置(一次FB 全件合格)、reply_image_urls を設定 / threads-ando: notes/muse-handoff-2026-12-16_panel-image-placement-9.md
 - [完了] 2026-12-16 21:35 JST / Scape Note op77+78 ツバキ・ナカシマ: 返信4を確定(「戦略的成長市場」は確認できず外した)、別投稿「インド市場」の下書き、返信4の図の Gemini プロンプト / threads-ando: notes/muse-handoff-2026-12-16_panel-op77.md / ユーザーの判断が要る
 - [未完了] 2026-12-16 22:05 JST / Scape Note op77 ツバキ 返信4の図: muse.ai からダウンロードできず未配置(接続が拒否された) / threads-ando: notes/muse-handoff-2026-12-16_panel-op77-image.md
+- [完了] 2026-12-23 01:45 JST / すず deal日0本の構造対策(原因の再検証・判断パック・継続基準) / threads-autopilot: notes/muse-handoff-2026-12-23_suzu-deal-structure.md / ユーザー判断が要る(期限 12/25 deal枠前)
 
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
@@ -229,3 +230,4 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 2026-12-16 / 画像9件: 承認なし。沖縄菊は画像3枚が続く点、四国の図のドームを気にするか。詳細 threads-ando: notes/muse-handoff-2026-12-16_panel-image-placement-9.md
 - 2026-12-16 / op77 ツバキ: インドの話を別投稿に分けるか。返信4から「戦略的成長市場」を外した形でよいか。詳細 threads-ando: notes/muse-handoff-2026-12-16_panel-op77.md
 - 2026-12-16 / op77 ツバキ 返信4の図: 画像をチャットに添付して送り直すか、threads-images に直接 push してほしい(URL 期限 12/18)。詳細 threads-ando: notes/muse-handoff-2026-12-16_panel-op77-image.md
+- 2026-12-23 / すず deal日0本: 推奨セット(config の deals.slots_jst を全枠にする1行＋12/25・26 の保険の手動実行)の承認。期限 12/25 07:30 JST(遅くとも 20:30 前)。詳細 threads-autopilot: notes/muse-handoff-2026-12-23_suzu-deal-structure.md 冒頭
