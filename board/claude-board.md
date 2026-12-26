@@ -166,6 +166,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [完了] 2026-12-23 01:45 JST / すず deal日0本の構造対策(原因の再検証・判断パック・継続基準) / threads-autopilot: notes/muse-handoff-2026-12-23_suzu-deal-structure.md / ユーザー判断が要る(期限 12/25 deal枠前)
 - [完了] 2026-12-24 01:55 JST / りと 投稿再開の判断パック(原因の再検証・推奨セット・判断なしでできること・続ける/やめるの基準) / threads-ando: notes/muse-handoff-2026-12-24_rito-restart.md / ユーザー判断が要る(期限 12/26 19:00 の枠の前)
 - [完了] 2026-12-25 02:00 JST / scape.note X・note 展開の滞留を解消する判断パック(原因の再検証・推奨セット・すぐできること・続ける/止めるの基準) / threads-ando: notes/muse-handoff-2026-12-25_x-note-unblock.md / ユーザー判断が要る(期限 12/28 週次PDCA)
+- [完了・第1報] 2026-12-26 JST / Scape Note 一週間分スプリント: Batch1 の最終FB(6件+ヨコオ別投稿=7本、全件承認提示可・条件つき)と17枠の割り当て・承認提示スケジュール。§C(新規8件のリサーチ設計)・§D(操作盤の未処理)は同日中に追記 / threads-ando: notes/muse-handoff-2026-12-26_week-sprint.md
 
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
@@ -235,3 +236,4 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 2026-12-23 / すず deal日0本: 推奨セット(config の deals.slots_jst を全枠にする1行＋12/25・26 の保険の手動実行)の承認。期限 12/25 07:30 JST(遅くとも 20:30 前)。詳細 threads-autopilot: notes/muse-handoff-2026-12-23_suzu-deal-structure.md 冒頭
 - 2026-12-24 / りと: 推奨セット(経路=publish-post 固定、承認は週1回まとめて投稿時のカードなし、実行担当の Muse と 19:00 を固定)の一括承認。詳細 threads-ando: notes/muse-handoff-2026-12-24_rito-restart.md
 - 2026-12-25 / scape.note X・note: 推奨セット(X は裏取り済みの再言・既存画像で週3本から、テーマは Claude が週1回決める、note は千歳→ホタテ→灯油を期限で区切る、完了=置き場所+掲示板)の一括承認。先に Muse がズワイガニ・出雲の成果物を crosspost/*/research/ に配置。詳細 threads-ando: notes/muse-handoff-2026-12-25_x-note-unblock.md
+- 2026-12-26 / 今夜19:00 Batch1: 承認7本+ヴァレオ期限1/9・西濃期限1/10の延長、ヨコオはセットで出す。提示前に Muse が F185・F154 を再確認、ヨコオの図解をチャット添付で Claude へ。詳細 threads-ando: notes/muse-handoff-2026-12-26_week-sprint.md §A
