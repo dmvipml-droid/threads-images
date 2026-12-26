@@ -1,52 +1,16 @@
 {
- "generated_at": "2026-12-17 07:39 JST",
+ "generated_at": "2026-12-26 07:37 JST",
  "account": "scape.note",
  "snapshot": {
-  "followers": 202,
-  "views_total": 132427,
-  "likes_total": 448,
-  "replies_total": 78,
-  "reposts_total": 25,
-  "quotes_total": 4,
-  "period": "2026-11-17〜2026-12-16"
+  "followers": 228,
+  "views_total": 179378,
+  "likes_total": 836,
+  "replies_total": 100,
+  "reposts_total": 47,
+  "quotes_total": 6,
+  "period": "2026-11-26〜2026-12-25"
  },
  "views_daily": [
-  {
-   "date": "2026-11-17",
-   "views": 3536
-  },
-  {
-   "date": "2026-11-18",
-   "views": 805
-  },
-  {
-   "date": "2026-11-19",
-   "views": 172
-  },
-  {
-   "date": "2026-11-20",
-   "views": 218
-  },
-  {
-   "date": "2026-11-21",
-   "views": 880
-  },
-  {
-   "date": "2026-11-22",
-   "views": 1205
-  },
-  {
-   "date": "2026-11-23",
-   "views": 983
-  },
-  {
-   "date": "2026-11-24",
-   "views": 1105
-  },
-  {
-   "date": "2026-11-25",
-   "views": 4293
-  },
   {
    "date": "2026-11-26",
    "views": 2086
@@ -129,45 +93,111 @@
   },
   {
    "date": "2026-12-16",
-   "views": 5334
+   "views": 17764
+  },
+  {
+   "date": "2026-12-17",
+   "views": 12281
+  },
+  {
+   "date": "2026-12-18",
+   "views": 282
+  },
+  {
+   "date": "2026-12-19",
+   "views": 194
+  },
+  {
+   "date": "2026-12-20",
+   "views": 387
+  },
+  {
+   "date": "2026-12-21",
+   "views": 24592
+  },
+  {
+   "date": "2026-12-22",
+   "views": 13663
+  },
+  {
+   "date": "2026-12-23",
+   "views": 7316
+  },
+  {
+   "date": "2026-12-24",
+   "views": 3293
+  },
+  {
+   "date": "2026-12-25",
+   "views": 57
   }
  ],
  "posts": [
   {
    "posted_at": "2026-12-06T20:40:03+09:00",
    "caption": "日本はサバを海外へ輸出しながら、\nノルウェーからも輸入しています。\n\nなぜ、自分の国で獲れる魚を、わざわざ輸入するのか",
-   "views": 18702,
-   "likes": 80,
+   "views": 18716,
+   "likes": 81,
    "replies": 5,
    "reposts": 2,
    "quotes": 1,
    "url": "https://www.threads.net/@scape.note/post/DgmxI3elMOy"
   },
   {
+   "posted_at": "2026-12-21T20:42:07+09:00",
+   "caption": "名古屋の菓子メーカーが、\nアイスの新工場を福岡に建てます。\n\n会社はmeito(旧・名糖産業)。工場は本社の近くに建てそうなものですが、新工場の場所は福岡県福津市です。\n\nなぜ、本社のある愛知ではなく、九州なのか",
+   "views": 17920,
+   "likes": 77,
+   "replies": 16,
+   "reposts": 1,
+   "quotes": 1,
+   "url": "https://www.threads.net/@scape.note/post/DhNZTH3kQI5"
+  },
+  {
+   "posted_at": "2026-12-16T20:45:22+09:00",
+   "caption": "香川県坂出市の、使われなくなった中学校の校庭に、\nAIのデータセンターが建ちます。\n\nデータセンターは、関東に64%、関西に24%が集まる施設です。\n\nなぜ、大都市から離れた香川の、中学校の校庭なのか",
+   "views": 11183,
+   "likes": 67,
+   "replies": 17,
+   "reposts": 15,
+   "quotes": 0,
+   "url": "https://www.threads.net/@scape.note/post/DhAhshNEQJn"
+  },
+  {
    "posted_at": "2026-12-05T18:35:24+09:00",
    "caption": "マツダの海外向け部品の拠点が、\n広島港の中で引っ越します。\n\nなぜ、同じ港の中の引っ越しで、約1.8日のむだが消えるのか",
-   "views": 7516,
-   "likes": 12,
+   "views": 7525,
+   "likes": 13,
    "replies": 16,
    "reposts": 0,
    "quotes": 0,
    "url": "https://www.threads.net/@scape.note/post/Dgj-FEMFacH"
   },
   {
-   "posted_at": "2026-11-17T06:59:06+09:00",
-   "caption": "ヤマト運輸が、中国・四国地方の広域輸送の拠点を、\n岡山県でいちばん面積の小さな町・早島に置きます。\n\nなぜ、県でいちばん小さな町に、中四国の荷物の流れが集まるのか",
-   "views": 4516,
-   "likes": 8,
-   "replies": 5,
-   "reposts": 0,
+   "posted_at": "2026-12-23T20:18:28+09:00",
+   "caption": "青森のコート工場が、\n七戸町から十和田市へ移ります。\n\nなぜ、服の約98％が輸入品の時代に、国内の工場を建て直すのか",
+   "views": 5791,
+   "likes": 89,
+   "replies": 6,
+   "reposts": 4,
    "quotes": 0,
-   "url": "https://www.threads.net/@scape.note/post/Df0YFheFL1_"
+   "url": "https://www.threads.net/@scape.note/post/DhSgLkwnuag"
+  },
+  {
+   "posted_at": "2026-12-17T06:22:25+09:00",
+   "caption": "東京の精密部品メーカーが、\n本社を秋田県湯沢市へ移しました。\n\nこの会社、Orbrayは売上が伸びていて、2029年には連結売上高450億円超を見込んでいます。本社を地方へ移すと聞くと経費を切りつめる話に見えますが、そうではありません。\n\nなぜ、売上が伸びている会社が、本社を湯沢へ移すのか",
+   "views": 4938,
+   "likes": 48,
+   "replies": 5,
+   "reposts": 1,
+   "quotes": 0,
+   "url": "https://www.threads.net/@scape.note/post/DhBju4xmZDN"
   },
   {
    "posted_at": "2026-12-05T20:36:27+09:00",
    "caption": "半導体を作らない日本IBMが、\n千歳に新しい事業所を開きました。\n\nなぜ、作らない会社が、工場の町に拠点を置くのか",
-   "views": 4339,
-   "likes": 3,
+   "views": 4350,
+   "likes": 4,
    "replies": 5,
    "reposts": 0,
    "quotes": 1,
@@ -176,8 +206,8 @@
   {
    "posted_at": "2026-12-13T22:10:25+09:00",
    "caption": "和牛を輸出する食肉大手が、青森に新しい加工拠点を建てます。\n\nこの会社の和牛の輸出拠点は、すでに南の鹿児島に1つ。それなのに、もう一つを本州の北の端の青森に置きます。\n\nなぜ、南の鹿児島だけでなく、本州の北の端にも置くのか",
-   "views": 3945,
-   "likes": 16,
+   "views": 3974,
+   "likes": 17,
    "replies": 5,
    "reposts": 2,
    "quotes": 0,
@@ -186,7 +216,7 @@
   {
    "posted_at": "2026-12-03T06:28:53+09:00",
    "caption": "香川県の直島の水道水は、\n岡山県から海の底を通って届きます。\n\nなぜ、香川の島が、県境の向こうから水を引くのか",
-   "views": 2777,
+   "views": 2779,
    "likes": 15,
    "replies": 8,
    "reposts": 0,
@@ -194,30 +224,10 @@
    "url": "https://www.threads.net/@scape.note/post/DgdhWIJm0Mo"
   },
   {
-   "posted_at": "2026-11-25T20:40:11+09:00",
-   "caption": "紙を作らなくなった釧路の工場で、\nデータセンターが動き出します。\n\nなぜ、紙の工場の跡が、データの置き場に向いているのか",
-   "views": 2763,
-   "likes": 18,
-   "replies": 7,
-   "reposts": 1,
-   "quotes": 0,
-   "url": "https://www.threads.net/@scape.note/post/DgKcaO4oDbr"
-  },
-  {
-   "posted_at": "2026-12-16T20:45:22+09:00",
-   "caption": "香川県坂出市の、使われなくなった中学校の校庭に、\nAIのデータセンターが建ちます。\n\nデータセンターは、関東に64%、関西に24%が集まる施設です。\n\nなぜ、大都市から離れた香川の、中学校の校庭なのか",
-   "views": 2372,
-   "likes": 21,
-   "replies": 8,
-   "reposts": 6,
-   "quotes": 0,
-   "url": "https://www.threads.net/@scape.note/post/DhAhshNEQJn"
-  },
-  {
    "posted_at": "2026-12-12T09:29:17+09:00",
    "caption": "青森県八戸市の港町で138年続いた酒造りが、\n来年6月で終わります。\n\nなぜ、売れているのに、歴史ある蔵を出るのか",
-   "views": 2358,
-   "likes": 3,
+   "views": 2376,
+   "likes": 4,
    "replies": 5,
    "reposts": 0,
    "quotes": 0,
@@ -226,8 +236,8 @@
   {
    "posted_at": "2026-12-14T06:20:30+09:00",
    "caption": "日系企業の生産の切り替え先は、中国からベトナムが最多です。\n中国から離れる動きです。\n\nところが、調達先の切り替えでは、日本から中国が200件と突出しています。こちらは中国から買う動きです。\n\nなぜ日系企業で、中国から離れる動きと、中国から買う動きが同時に起きるのか",
-   "views": 1948,
-   "likes": 7,
+   "views": 1968,
+   "likes": 8,
    "replies": 9,
    "reposts": 0,
    "quotes": 0,
@@ -236,8 +246,8 @@
   {
    "posted_at": "2026-12-11T20:10:41+09:00",
    "caption": "長野県朝日村のグミ工場が、\n約130億円をかけて大きくなります。\n\nなぜ、全国で売るグミを、都市ではなく村で増産するのか",
-   "views": 1813,
-   "likes": 2,
+   "views": 1824,
+   "likes": 3,
    "replies": 5,
    "reposts": 0,
    "quotes": 0,
@@ -246,7 +256,7 @@
   {
    "posted_at": "2026-12-03T21:33:02+09:00",
    "caption": "泡盛の主原料は、タイ産のインディカ米です。\n\nなぜ、沖縄の伝統の酒なのに、原料は外国の米なのか",
-   "views": 1810,
+   "views": 1812,
    "likes": 12,
    "replies": 7,
    "reposts": 0,
@@ -256,7 +266,7 @@
   {
    "posted_at": "2026-12-02T20:16:01+09:00",
    "caption": "長野市のライブが延期になっても、\nファンは長野に来ていました。\n\nなぜ、公演がなくなったのに、人は長野に集まったのか",
-   "views": 1462,
+   "views": 1465,
    "likes": 3,
    "replies": 5,
    "reposts": 0,
@@ -266,7 +276,7 @@
   {
    "posted_at": "2026-12-05T18:39:33+09:00",
    "caption": "三菱の新型パジェロは、\nタイでつくられて日本に届きます。\n\nなぜ、日本で売る日本車を、わざわざタイでつくるのか",
-   "views": 1426,
+   "views": 1437,
    "likes": 1,
    "replies": 11,
    "reposts": 0,
@@ -276,8 +286,8 @@
   {
    "posted_at": "2026-12-05T18:49:06+09:00",
    "caption": "山形県鶴岡市で、お弁当を\nドローンで届ける実験がありました。\n\nなぜ、最先端の配送が、都市より先に地方の町で試されるのか",
-   "views": 1297,
-   "likes": 14,
+   "views": 1304,
+   "likes": 15,
    "replies": 8,
    "reposts": 1,
    "quotes": 1,
@@ -286,7 +296,7 @@
   {
    "posted_at": "2026-12-05T18:45:32+09:00",
    "caption": "九州では、晴れた日に太陽光の発電を止めています。\n\nなぜ、いちばん発電できる日に、わざわざ止めるのか",
-   "views": 831,
+   "views": 839,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
@@ -296,7 +306,7 @@
   {
    "posted_at": "2026-12-05T18:42:38+09:00",
    "caption": "水族館のラッコは、国内でもう1頭だけです。\n\nなぜ、全国28か所の水族館にいたのに、1か所だけになったのか",
-   "views": 707,
+   "views": 711,
    "likes": 2,
    "replies": 6,
    "reposts": 0,
@@ -304,34 +314,24 @@
    "url": "https://www.threads.net/@scape.note/post/Dgj-6Gmm7UT"
   },
   {
-   "posted_at": "2026-11-22T10:37:33+09:00",
-   "caption": "愛知県豊田市の音楽祭は、\n大きな橋の下で開かれています。\n\nなぜ、会場はホールでも広場でもなく「橋の下」なのか",
-   "views": 645,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "url": "https://www.threads.net/@scape.note/post/DgBpD6QDchJ"
-  },
-  {
-   "posted_at": "2026-12-17T06:22:25+09:00",
-   "caption": "東京の精密部品メーカーが、\n本社を秋田県湯沢市へ移しました。\n\nこの会社、Orbrayは売上が伸びていて、2029年には連結売上高450億円超を見込んでいます。本社を地方へ移すと聞くと経費を切りつめる話に見えますが、そうではありません。\n\nなぜ、売上が伸びている会社が、本社を湯沢へ移すのか",
-   "views": 609,
+   "posted_at": "2026-12-12T20:30:42+09:00",
+   "caption": "日本電子が、東京と山形で同じ時期に工場棟を新設します。\n\n工場への投資は、一か所に集めたほうが効率がよさそうです。ところが日本電子は、山形県天童市の主力の生産拠点に約90億円(12月9日に完成)、東京・昭島の本社に約250億円と、2か所に同時に投資しています。\n\nなぜ、一か所にまとめず、2か所に分けて投資するのか",
+   "views": 592,
    "likes": 2,
    "replies": 5,
    "reposts": 0,
    "quotes": 0,
-   "url": "https://www.threads.net/@scape.note/post/DhBju4xmZDN"
+   "url": "https://www.threads.net/@scape.note/post/Dg2M1uUlN5j"
   },
   {
-   "posted_at": "2026-12-12T20:30:42+09:00",
-   "caption": "日本電子が、東京と山形で同じ時期に工場棟を新設します。\n\n工場への投資は、一か所に集めたほうが効率がよさそうです。ところが日本電子は、山形県天童市の主力の生産拠点に約90億円(12月9日に完成)、東京・昭島の本社に約250億円と、2か所に同時に投資しています。\n\nなぜ、一か所にまとめず、2か所に分けて投資するのか",
-   "views": 577,
-   "likes": 1,
+   "posted_at": "2026-12-05T20:10:10+09:00",
+   "caption": "沖縄の109人の工場で磨いた技術が、\n世界のCTの心臓部になっています。\n\nなぜ、ドイツの大手が、沖縄の小さな工場の技術を頼るのか",
+   "views": 564,
+   "likes": 2,
    "replies": 5,
    "reposts": 0,
    "quotes": 0,
-   "url": "https://www.threads.net/@scape.note/post/Dg2M1uUlN5j"
+   "url": "https://www.threads.net/@scape.note/post/DgkI7MlFgaN"
   }
  ]
 }
