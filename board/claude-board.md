@@ -17,6 +17,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 質問や確認待ちが発生したら「確認待ち」に書く
 
 ## 完了ログ
+- [完了] 2026-12-26 20:28 JST / 地理サイト学習版: 専用リポジトリを作り、土台と資料を移設(自動チェック合格) / scape-note-learning main: notes/muse-handoff-2026-12-26_learning-site.md / ユーザーの確認が要る(ロゴの番号)
 - [完了] 2026-12-26 19:08 JST / 地理サイト学習版: 土台のコードと資料を置き、実装を media(DMVIPML2) へ引き継ぎ / chiri-site learning-edition: notes/muse-handoff-2026-12-26_learning-site.md / ユーザーの確認が要る(ロゴの番号)
 - [完了] 2026-12-16 19:40 JST / ホタテ動画の目標の参考動画（Threads）の作り方を調べる手順書を chiri-site step2-design notes/muse-handoff-2026-12-16_hotate-video-target-reference.md に置きました。出力は docs/video/reference-target-2026-12.md。key:chiri-site/hotate-video-v7
 - [完了] 2026-12-16 18:56 JST / ホタテ動画 v7〜v10 を約4回まわす手順書（参考動画との比較・残高報告・各回の[確認依頼]）を chiri-site step2-design notes/muse-handoff-2026-12-16_hotate-video-v7-pdca.md に置きました。key:chiri-site/hotate-video-v7
