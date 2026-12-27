@@ -1,20 +1,16 @@
 {
- "generated_at": "2026-12-26 07:37 JST",
+ "generated_at": "2026-12-27 07:37 JST",
  "account": "scape.note",
  "snapshot": {
   "followers": 228,
-  "views_total": 179378,
-  "likes_total": 836,
-  "replies_total": 100,
-  "reposts_total": 47,
+  "views_total": 175160,
+  "likes_total": 807,
+  "replies_total": 87,
+  "reposts_total": 46,
   "quotes_total": 6,
-  "period": "2026-11-26〜2026-12-25"
+  "period": "2026-11-27〜2026-12-26"
  },
  "views_daily": [
-  {
-   "date": "2026-11-26",
-   "views": 2086
-  },
   {
    "date": "2026-11-27",
    "views": 121
@@ -129,14 +125,18 @@
   },
   {
    "date": "2026-12-25",
-   "views": 57
+   "views": 106
+  },
+  {
+   "date": "2026-12-26",
+   "views": 26
   }
  ],
  "posts": [
   {
    "posted_at": "2026-12-06T20:40:03+09:00",
    "caption": "日本はサバを海外へ輸出しながら、\nノルウェーからも輸入しています。\n\nなぜ、自分の国で獲れる魚を、わざわざ輸入するのか",
-   "views": 18716,
+   "views": 18717,
    "likes": 81,
    "replies": 5,
    "reposts": 2,
@@ -146,7 +146,7 @@
   {
    "posted_at": "2026-12-21T20:42:07+09:00",
    "caption": "名古屋の菓子メーカーが、\nアイスの新工場を福岡に建てます。\n\n会社はmeito(旧・名糖産業)。工場は本社の近くに建てそうなものですが、新工場の場所は福岡県福津市です。\n\nなぜ、本社のある愛知ではなく、九州なのか",
-   "views": 17920,
+   "views": 17924,
    "likes": 77,
    "replies": 16,
    "reposts": 1,
@@ -156,7 +156,7 @@
   {
    "posted_at": "2026-12-16T20:45:22+09:00",
    "caption": "香川県坂出市の、使われなくなった中学校の校庭に、\nAIのデータセンターが建ちます。\n\nデータセンターは、関東に64%、関西に24%が集まる施設です。\n\nなぜ、大都市から離れた香川の、中学校の校庭なのか",
-   "views": 11183,
+   "views": 11192,
    "likes": 67,
    "replies": 17,
    "reposts": 15,
@@ -176,7 +176,7 @@
   {
    "posted_at": "2026-12-23T20:18:28+09:00",
    "caption": "青森のコート工場が、\n七戸町から十和田市へ移ります。\n\nなぜ、服の約98％が輸入品の時代に、国内の工場を建て直すのか",
-   "views": 5791,
+   "views": 5793,
    "likes": 89,
    "replies": 6,
    "reposts": 4,
@@ -216,10 +216,10 @@
   {
    "posted_at": "2026-12-03T06:28:53+09:00",
    "caption": "香川県の直島の水道水は、\n岡山県から海の底を通って届きます。\n\nなぜ、香川の島が、県境の向こうから水を引くのか",
-   "views": 2779,
+   "views": 2781,
    "likes": 15,
    "replies": 8,
-   "reposts": 0,
+   "reposts": 1,
    "quotes": 0,
    "url": "https://www.threads.net/@scape.note/post/DgdhWIJm0Mo"
   },
