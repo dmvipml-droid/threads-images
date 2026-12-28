@@ -1,20 +1,16 @@
 {
- "generated_at": "2026-12-27 07:37 JST",
+ "generated_at": "2026-12-28 07:37 JST",
  "account": "scape.note",
  "snapshot": {
   "followers": 228,
-  "views_total": 175160,
-  "likes_total": 807,
+  "views_total": 173994,
+  "likes_total": 800,
   "replies_total": 87,
   "reposts_total": 46,
   "quotes_total": 6,
-  "period": "2026-11-27〜2026-12-26"
+  "period": "2026-11-28〜2026-12-27"
  },
  "views_daily": [
-  {
-   "date": "2026-11-27",
-   "views": 121
-  },
   {
    "date": "2026-11-28",
    "views": 135
@@ -129,14 +125,18 @@
   },
   {
    "date": "2026-12-26",
-   "views": 26
+   "views": 270
+  },
+  {
+   "date": "2026-12-27",
+   "views": 676
   }
  ],
  "posts": [
   {
    "posted_at": "2026-12-06T20:40:03+09:00",
    "caption": "日本はサバを海外へ輸出しながら、\nノルウェーからも輸入しています。\n\nなぜ、自分の国で獲れる魚を、わざわざ輸入するのか",
-   "views": 18717,
+   "views": 18718,
    "likes": 81,
    "replies": 5,
    "reposts": 2,
@@ -146,7 +146,7 @@
   {
    "posted_at": "2026-12-21T20:42:07+09:00",
    "caption": "名古屋の菓子メーカーが、\nアイスの新工場を福岡に建てます。\n\n会社はmeito(旧・名糖産業)。工場は本社の近くに建てそうなものですが、新工場の場所は福岡県福津市です。\n\nなぜ、本社のある愛知ではなく、九州なのか",
-   "views": 17924,
+   "views": 17935,
    "likes": 77,
    "replies": 16,
    "reposts": 1,
@@ -156,7 +156,7 @@
   {
    "posted_at": "2026-12-16T20:45:22+09:00",
    "caption": "香川県坂出市の、使われなくなった中学校の校庭に、\nAIのデータセンターが建ちます。\n\nデータセンターは、関東に64%、関西に24%が集まる施設です。\n\nなぜ、大都市から離れた香川の、中学校の校庭なのか",
-   "views": 11192,
+   "views": 11197,
    "likes": 67,
    "replies": 17,
    "reposts": 15,
@@ -176,7 +176,7 @@
   {
    "posted_at": "2026-12-23T20:18:28+09:00",
    "caption": "青森のコート工場が、\n七戸町から十和田市へ移ります。\n\nなぜ、服の約98％が輸入品の時代に、国内の工場を建て直すのか",
-   "views": 5793,
+   "views": 5800,
    "likes": 89,
    "replies": 6,
    "reposts": 4,
@@ -196,7 +196,7 @@
   {
    "posted_at": "2026-12-05T20:36:27+09:00",
    "caption": "半導体を作らない日本IBMが、\n千歳に新しい事業所を開きました。\n\nなぜ、作らない会社が、工場の町に拠点を置くのか",
-   "views": 4350,
+   "views": 4360,
    "likes": 4,
    "replies": 5,
    "reposts": 0,
@@ -219,7 +219,7 @@
    "views": 2781,
    "likes": 15,
    "replies": 8,
-   "reposts": 1,
+   "reposts": 0,
    "quotes": 0,
    "url": "https://www.threads.net/@scape.note/post/DgdhWIJm0Mo"
   },
@@ -276,7 +276,7 @@
   {
    "posted_at": "2026-12-05T18:39:33+09:00",
    "caption": "三菱の新型パジェロは、\nタイでつくられて日本に届きます。\n\nなぜ、日本で売る日本車を、わざわざタイでつくるのか",
-   "views": 1437,
+   "views": 1438,
    "likes": 1,
    "replies": 11,
    "reposts": 0,
