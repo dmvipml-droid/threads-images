@@ -171,6 +171,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [完了] 2026-12-25 02:00 JST / scape.note X・note 展開の滞留を解消する判断パック(原因の再検証・推奨セット・すぐできること・続ける/止めるの基準) / threads-ando: notes/muse-handoff-2026-12-25_x-note-unblock.md / ユーザー判断が要る(期限 12/28 週次PDCA)
 - [完了・第1報] 2026-12-26 JST / Scape Note 一週間分スプリント: Batch1 の最終FB(6件+ヨコオ別投稿=7本、全件承認提示可・条件つき)と17枠の割り当て・承認提示スケジュール。§C(新規8件のリサーチ設計)・§D(操作盤の未処理)は同日中に追記 / threads-ando: notes/muse-handoff-2026-12-26_week-sprint.md
 - [完了] 2026-12-26 JST / Scape Note 一週間分スプリント: §C 新規8件のリサーチ設計(優先 美作→津→下関造船→出雲3D、神戸アトミスは見送り候補)と §D 操作盤の未処理(ボツ確定3件・完了3件・最終FB 6件)を追記 / threads-ando: notes/muse-handoff-2026-12-26_week-sprint.md
+- [完了] 2026-12-30 02:00 JST / 事業承継 候補5件の判断パック(順位・キル基準・推奨セット・問い合わせの質問と判定基準・すぐできること) / threads-ando: notes/muse-handoff-2026-12-30_business-succession-decision-pack.md / ユーザー判断が要る(期限 1/3)
 
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
@@ -241,3 +242,4 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 2026-12-24 / りと: 推奨セット(経路=publish-post 固定、承認は週1回まとめて投稿時のカードなし、実行担当の Muse と 19:00 を固定)の一括承認。詳細 threads-ando: notes/muse-handoff-2026-12-24_rito-restart.md
 - 2026-12-25 / scape.note X・note: 推奨セット(X は裏取り済みの再言・既存画像で週3本から、テーマは Claude が週1回決める、note は千歳→ホタテ→灯油を期限で区切る、完了=置き場所+掲示板)の一括承認。先に Muse がズワイガニ・出雲の成果物を crosspost/*/research/ に配置。詳細 threads-ando: notes/muse-handoff-2026-12-25_x-note-unblock.md
 - 2026-12-26 / 今夜19:00 Batch1: 承認7本+ヴァレオ期限1/9・西濃期限1/10の延長、ヨコオはセットで出す。提示前に Muse が F185・F154 を再確認、ヨコオの図解をチャット添付で Claude へ。詳細 threads-ando: notes/muse-handoff-2026-12-26_week-sprint.md §A
+- 2026-12-30 / 事業承継: 推奨セット(バトンズ本人確認を1/3までに、ピアノと配食に同時に問い合わせ、広告は証拠を求める1通、TRANBI 登録は見送り)の一括承認。詳細 threads-ando: notes/muse-handoff-2026-12-30_business-succession-decision-pack.md
