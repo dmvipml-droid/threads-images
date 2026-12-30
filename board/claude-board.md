@@ -17,6 +17,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 質問や確認待ちが発生したら「確認待ち」に書く
 
 ## 完了ログ
+- 2026-12-30 / 学習版サイト 管理画面(見た目の編集): 作成済み・設定待ち。詳細 scape-note-learning: notes/muse-handoff-2026-12-30_admin.md
 - [完了] 2026-12-30 18:06 JST / 地理サイト学習版: main への push が自動で公開サイトに反映される形に変更、ロゴは今のもので確定 / scape-note-learning main: docs/TASKS.md
 - [完了] 2026-12-30 17:33 JST / 地理サイト学習版: Webで公開(写真と文章は仮、検索には出さない設定) / scape-note-learning main: docs/TASKS.md / ユーザーの確認が要る(ロゴの番号)
 - [完了] 2026-12-27 11:07 JST / 地理サイト学習版: カードの項目・詳細ページ・地図を実装(Museへの依頼は保留中) / scape-note-learning main: docs/TASKS.md / ユーザーの確認が要る(ロゴの番号・画面の確認)
