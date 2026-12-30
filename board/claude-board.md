@@ -17,6 +17,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 質問や確認待ちが発生したら「確認待ち」に書く
 
 ## 完了ログ
+- [完了] 2026-12-30 20:05 JST / 地理サイト学習版: 氷河地形10件を公開、仮の写真を撤去 / scape-note-learning main: docs/TASKS.md
 - [完了] 2026-12-30 18:55 JST / 地理サイト学習版: カードの中身の編集と分布の地図を追加(設定待ち)、氷河地形10件の見本を確認用に配置 / scape-note-learning main: docs/ADMIN.md, notes/muse-handoff-2026-12-30_distribution.md
 - 2026-12-30 / 学習版サイト 管理画面(見た目の編集): 作成済み・設定待ち。詳細 scape-note-learning: notes/muse-handoff-2026-12-30_admin.md
 - [完了] 2026-12-30 18:06 JST / 地理サイト学習版: main への push が自動で公開サイトに反映される形に変更、ロゴは今のもので確定 / scape-note-learning main: docs/TASKS.md
