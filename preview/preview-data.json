@@ -1,20 +1,19 @@
 {
- "generated_at": "2026-12-28 13:14 JST",
- "generated_at_iso": "2026-12-28T13:14:30.328602+09:00",
+ "generated_at": "2026-12-30 07:37 JST",
+ "generated_at_iso": "2026-12-30T07:37:54.481995+09:00",
  "counts": {
   "news": 42,
   "draft": 24,
   "claude": 0,
   "checking": 4,
-  "approved": 1,
-  "posted": 95,
+  "approved": 0,
+  "posted": 96,
   "held": 12
  },
  "reconciliation": {
   "queue_status_counts": {
    "pending_approval": 4,
-   "approved": 1,
-   "posted": 94,
+   "posted": 95,
    "held": 5
   },
   "checking_sources": [
@@ -23,9 +22,7 @@
    "queue/ando-draft-yokoo-kensa-kotei.json",
    "queue/ando-draft-yokoo-vietnam.json"
   ],
-  "approved_sources": [
-   "queue/ando-draft-shibushi-kairiku.json"
-  ],
+  "approved_sources": [],
   "terminal_in_approval": []
  },
  "items": [
@@ -1951,45 +1948,6 @@
     "F143"
    ],
    "expires_at": "2026-12-30",
-   "priority": null,
-   "post_id": null,
-   "score": null,
-   "score_reason": null
-  },
-  {
-   "id": "queue/ando-draft-shibushi-kairiku.json",
-   "group": "approved",
-   "kind": "post",
-   "status": "approved",
-   "phase": null,
-   "source": "queue/ando-draft-shibushi-kairiku.json",
-   "topic_tag": "物流",
-   "post_type": "sangyo",
-   "text": "関東・関西から南九州までは、\n高速道路でつながっています。\n\nそれなのに2026年11月、鹿児島県の志布志に、船で届く荷物を受けるための倉庫ができました。\n\nなぜ、陸でつながっているのに、わざわざ海を回るのか",
-   "reply_texts": [
-    "倉庫を開いたのは、北九州市若松区の鶴丸海運です。2026年11月10日、鹿児島県志布志市に志布志営業所を開きました。場所は志布志港から約4キロ、車で約10分のところです。\n\n受けるのは、関東・関西の港から、フェリーやRORO船(荷台を車ごと積み込める貨物船)で志布志港に届く荷物です。",
-    "理由は、トラックを運転する人の側にあります。2024年4月から、トラック運転手の時間外労働は年960時間まで、1日に仕事で縛られる時間(拘束時間)は原則13時間までになりました(厚生労働省)。\n\n東京から大阪でさえ、1人で運ぶと3日がかり・拘束約57時間になるという試算があります(NEXCO中日本、2019年)。南九州はさらにその先です。道がつながっていても、運転する人と時間が足りなければ、荷物は届けられません。",
-    "そこで使うのが船です。関東・関西の港と志布志港を結ぶ船に、荷台部分のシャシーを載せて運びます。長い海の区間では、運転手がハンドルを握らずに済みます。\n\n志布志港に着いた荷物は、港のそばの倉庫でいったん預かり、そこから南九州の各地へトラックで配る流れです。運転手が走るのは、港から先の区間だけです。",
-    "では、なぜ志布志なのか。志布志港は、鹿児島県の東の端、宮崎県との境に近い港です。都城志布志道路を使えば、宮崎県の都城インターチェンジまで約40分で着きます。\n\n港から内陸の道路網にすぐ出られるので、鹿児島・宮崎の両方へ荷物を回しやすい。港から約4キロの倉庫なら、船を降りた荷物をすぐ預けて、行き先ごとに分けられます。",
-    "関東・関西から南九州へ荷物を送るとき、選べるのは、トラックで走り切るか、長い区間を船に任せて港から先だけ走るか。この倉庫は後者の受け皿です。運賃の差や、飛行機を途中で使う方法は、同じ条件(区間・荷物の量・積み方)で比べられる公開資料がそろわなかったので、ここでは比べていません。\n\n今後の見立てとしては、運転手の不足が続くなら、長い距離は船、港から先はトラックという分け方が広がりやすいと考えています。\n\n物流の仕事をしている方へ。南九州への荷物で、船を使う便は増えていると感じますか。\n\nニュースの「なぜそこで?」を地理で読み解くメディアも作ろうとしています。応援してもらえると嬉しいです。\nhttps://www.threads.com/share/FDaknqR04"
-   ],
-   "image_url": "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-46.png",
-   "reply_image_urls": [
-    "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202612/ando-20261216-shibushi-r1.png",
-    null,
-    "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202612/ando-20261216-shibushi-r3.png",
-    null,
-    null
-   ],
-   "hook_rationale": null,
-   "expected_reaction": null,
-   "anticipated_pushback": null,
-   "fact_ids": [
-    "F211",
-    "F278",
-    "F279"
-   ],
-   "expires_at": null,
    "priority": null,
    "post_id": null,
    "score": null,
@@ -4291,6 +4249,45 @@
    "expires_at": "2026-12-27",
    "priority": 220,
    "post_id": "18131809441853604",
+   "score": null,
+   "score_reason": null
+  },
+  {
+   "id": "queue/ando-draft-shibushi-kairiku.json",
+   "group": "posted",
+   "kind": "post",
+   "status": "posted",
+   "phase": null,
+   "source": "queue/ando-draft-shibushi-kairiku.json",
+   "topic_tag": "物流",
+   "post_type": "sangyo",
+   "text": "関東・関西から南九州までは、\n高速道路でつながっています。\n\nそれなのに2026年11月、鹿児島県の志布志に、船で届く荷物を受けるための倉庫ができました。\n\nなぜ、陸でつながっているのに、わざわざ海を回るのか",
+   "reply_texts": [
+    "倉庫を開いたのは、北九州市若松区の鶴丸海運です。2026年11月10日、鹿児島県志布志市に志布志営業所を開きました。場所は志布志港から約4キロ、車で約10分のところです。\n\n受けるのは、関東・関西の港から、フェリーやRORO船(荷台を車ごと積み込める貨物船)で志布志港に届く荷物です。",
+    "理由は、トラックを運転する人の側にあります。2024年4月から、トラック運転手の時間外労働は年960時間まで、1日に仕事で縛られる時間(拘束時間)は原則13時間までになりました(厚生労働省)。\n\n東京から大阪でさえ、1人で運ぶと3日がかり・拘束約57時間になるという試算があります(NEXCO中日本、2019年)。南九州はさらにその先です。道がつながっていても、運転する人と時間が足りなければ、荷物は届けられません。",
+    "そこで使うのが船です。関東・関西の港と志布志港を結ぶ船に、荷台部分のシャシーを載せて運びます。長い海の区間では、運転手がハンドルを握らずに済みます。\n\n志布志港に着いた荷物は、港のそばの倉庫でいったん預かり、そこから南九州の各地へトラックで配る流れです。運転手が走るのは、港から先の区間だけです。",
+    "では、なぜ志布志なのか。志布志港は、鹿児島県の東の端、宮崎県との境に近い港です。都城志布志道路を使えば、宮崎県の都城インターチェンジまで約40分で着きます。\n\n港から内陸の道路網にすぐ出られるので、鹿児島・宮崎の両方へ荷物を回しやすい。港から約4キロの倉庫なら、船を降りた荷物をすぐ預けて、行き先ごとに分けられます。",
+    "関東・関西から南九州へ荷物を送るとき、選べるのは、トラックで走り切るか、長い区間を船に任せて港から先だけ走るか。この倉庫は後者の受け皿です。運賃の差や、飛行機を途中で使う方法は、同じ条件(区間・荷物の量・積み方)で比べられる公開資料がそろわなかったので、ここでは比べていません。\n\n今後の見立てとしては、運転手の不足が続くなら、長い距離は船、港から先はトラックという分け方が広がりやすいと考えています。\n\n物流の仕事をしている方へ。南九州への荷物で、船を使う便は増えていると感じますか。\n\nニュースの「なぜそこで?」を地理で読み解くメディアも作ろうとしています。応援してもらえると嬉しいです。\nhttps://www.threads.com/share/FDaknqR04"
+   ],
+   "image_url": "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202611/ando-20261121-46.png",
+   "reply_image_urls": [
+    "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202612/ando-20261216-shibushi-r1.png",
+    null,
+    "https://raw.githubusercontent.com/dmvipml-droid/threads-images/main/ando/202612/ando-20261216-shibushi-r3.png",
+    null,
+    null
+   ],
+   "hook_rationale": null,
+   "expected_reaction": null,
+   "anticipated_pushback": null,
+   "fact_ids": [
+    "F211",
+    "F278",
+    "F279"
+   ],
+   "expires_at": null,
+   "priority": null,
+   "post_id": "18113526032359075",
    "score": null,
    "score_reason": null
   },
