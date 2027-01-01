@@ -258,3 +258,4 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 2026-12-31 / CrowdWorks: 推奨セット(ID1225 の質問文を今すぐ送る、系統A を週5本、週1回のまとめ承認)の一括承認と、送る前の副業規程の確認。詳細 threads-ando: notes/muse-handoff-2026-12-31_crowdworks-revenue-pack.md
 - 2027-01-01 / 1月ポートフォリオ: 推奨セット(ID1225 の質問文を送る・事業承継の推奨セット・週1まとめ承認・眠っている資産の公開・止めるもの)の一括承認、期限 1/3。詳細 threads-ando: notes/muse-handoff-2027-01-01_january-revenue-portfolio.md
 - 2027-01-02 / Scape Note: ビジネスニュース版(トップ・記事・地球儀)を追加。詳細 scape-note-learning: notes/muse-handoff-2027-01-02_business-edition.md
+- 2027-01-02 / Scape Note: note記事をサイトに載せる流れを依頼。詳細 threads-ando: notes/muse-handoff-2027-01-02_note-to-site.md
