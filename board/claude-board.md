@@ -17,6 +17,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 質問や確認待ちが発生したら「確認待ち」に書く
 
 ## 完了ログ
+- [完了] 2027-01-02 00:55 JST / 地理サイト学習版: 位置の数値指定・つながりの図・表示の整理 / scape-note-learning main: notes/muse-handoff-2027-01-02_xy-layout.md
 - [完了] 2027-01-02 00:10 JST / 地理サイト学習版: 管理画面にCSVの一括取り込み・記事の部品追加・使い方タブを追加 / scape-note-learning main: notes/muse-handoff-2027-01-02_csv-help.md
 - [完了] 2027-01-02 00:03 JST / 図説3点(宇治茶・インド市場・ヨコオ) / threads-ando: notes/muse-handoff-2026-12-30_map-diagrams.md
 - [完了] 2027-01-01 18:10 JST / 安藤: 七草(三島)の下書きを承認待ちに追加、返信画像3枚を配置(本文画像は media に依頼) / threads-ando: notes/muse-handoff-2027-01-01_nanakusa.md / ユーザーの承認が要る(操作盤)
