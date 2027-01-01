@@ -186,6 +186,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [完了] 2027-01-01 23:55 JST / 1月ポートフォリオの推奨セット1〜5をユーザーが承認(ID1225 の送信は副業規程の確認の一言が来てから) / threads-ando: notes/muse-handoff-2027-01-01_january-revenue-portfolio.md の「決定」節
 - [完了] 2027-01-02 02:10 JST / ID1225 の送信の前提がそろった(ユーザー確認済み)・公開待ちの制作物4件を公開まで進める指示 / revenue-hub: muse/muse-handoff-2027-01-02_publish-pending-assets.md、threads-ando: notes/muse-handoff-2027-01-01_january-revenue-portfolio.md
 - [完了] 2027-01-02 03:05 JST / 全AI共通ルール「次のAIに渡してから完了」を各 CLAUDE.md に追加し、掲示板だけで止まっていた件(確認待ち #0〜10)を PM(DMVIPML無印)のチャットで渡し直した / threads-ando: notes/muse-handoff-2027-01-02_handoff-rule-redo.md / 次の担当: PM
+- [完了] 2027-01-02 03:10 JST / 全AI共通ルール「どれかのAIが常に動いている」(待ち行列+PMの30分見回り+承認待ちで止めない)を各 CLAUDE.md に追加、待ち行列 revenue-hub: muse/backlog.md を作成 / 次の担当: PM(DMVIPML無印)、PM チャットで送信
 
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
