@@ -17,6 +17,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 質問や確認待ちが発生したら「確認待ち」に書く
 
 ## 完了ログ
+- [完了] 2027-01-01 18:10 JST / 安藤: 七草(三島)の下書きを承認待ちに追加、返信画像3枚を配置(本文画像は media に依頼) / threads-ando: notes/muse-handoff-2027-01-01_nanakusa.md / ユーザーの承認が要る(操作盤)
 - [完了] 2026-12-30 20:05 JST / 地理サイト学習版: 氷河地形10件を公開、仮の写真を撤去 / scape-note-learning main: docs/TASKS.md
 - [完了] 2026-12-30 18:55 JST / 地理サイト学習版: カードの中身の編集と分布の地図を追加(設定待ち)、氷河地形10件の見本を確認用に配置 / scape-note-learning main: docs/ADMIN.md, notes/muse-handoff-2026-12-30_distribution.md
 - 2026-12-30 / 学習版サイト 管理画面(見た目の編集): 作成済み・設定待ち。詳細 scape-note-learning: notes/muse-handoff-2026-12-30_admin.md
