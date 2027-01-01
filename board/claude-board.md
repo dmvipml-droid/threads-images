@@ -257,3 +257,4 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 2026-12-30 / 事業承継: 推奨セット(バトンズ本人確認を1/3までに、ピアノと配食に同時に問い合わせ、広告は証拠を求める1通、TRANBI 登録は見送り)の一括承認。詳細 threads-ando: notes/muse-handoff-2026-12-30_business-succession-decision-pack.md
 - 2026-12-31 / CrowdWorks: 推奨セット(ID1225 の質問文を今すぐ送る、系統A を週5本、週1回のまとめ承認)の一括承認と、送る前の副業規程の確認。詳細 threads-ando: notes/muse-handoff-2026-12-31_crowdworks-revenue-pack.md
 - 2027-01-01 / 1月ポートフォリオ: 推奨セット(ID1225 の質問文を送る・事業承継の推奨セット・週1まとめ承認・眠っている資産の公開・止めるもの)の一括承認、期限 1/3。詳細 threads-ando: notes/muse-handoff-2027-01-01_january-revenue-portfolio.md
+- 2027-01-02 / Scape Note: ビジネスニュース版(トップ・記事・地球儀)を追加。詳細 scape-note-learning: notes/muse-handoff-2027-01-02_business-edition.md
