@@ -17,6 +17,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 質問や確認待ちが発生したら「確認待ち」に書く
 
 ## 完了ログ
+- [完了] 2027-01-02 08:29 JST / Scape Note 週次PDCA(12/27〜1/2、12/13〜12/26 の2週分を統合) / threads-ando: notes/muse-handoff-2027-01-02_scape-pdca.md / ユーザーの判断が要る(下の確認待ち。1件は本日14:00まで)
 - [完了] 2027-01-02 00:55 JST / 地理サイト学習版: 位置の数値指定・つながりの図・表示の整理 / scape-note-learning main: notes/muse-handoff-2027-01-02_xy-layout.md
 - [完了] 2027-01-02 00:10 JST / 地理サイト学習版: 管理画面にCSVの一括取り込み・記事の部品追加・使い方タブを追加 / scape-note-learning main: notes/muse-handoff-2027-01-02_csv-help.md
 - [完了] 2027-01-02 00:03 JST / 図説3点(宇治茶・インド市場・ヨコオ) / threads-ando: notes/muse-handoff-2026-12-30_map-diagrams.md
@@ -193,6 +194,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 （まだなし）
 
 ## 確認待ち
+- 2027-01-02 / Scape Note 週次PDCA: (1) 本日14:00まで: 下関フグの枠を 1/3 夜へ移すか (2) 1/3 20:00まで: 西濃 青森・七草の承認 (3) 1/4まで: 次の2週間の配分と本数の下限。muse.ai のチャットへは未送信(このセッションに Chrome の操作手段がないため)、Muse PM が受け取ってユーザーへ届ける。詳細 threads-ando: notes/muse-handoff-2027-01-02_scape-pdca.md
 - 2026-12-11 / 土日枠の下書き4件: 承認前に Muse が三沢・カーツ・ジェトロの要確認(K1〜K5)を済ませること。そのうえで完成セットの承認と枠の割り当て(推奨: 日本電子→三沢→カーツ→ジェトロ)。詳細 threads-ando: notes/muse-handoff-2026-12-11_weekend-drafts.md
 - 2026-12-07 / AI活用プログラム フェーズ1: ルール見直しR1〜R12の採否(先にR1既定採用・R2配分上限・R3単価下限・R4軽い確認)、余り時のClaude実行引き取り、固定文の短縮、使う無料AI / threads-ando: notes/muse-handoff-2026-12-07_ai-uplift-phase1.md §7
 - 2026-12-06 / Muse連携 v2: 配送ハブ(推奨: cron+interlink)、Claude送信を claude-link に一本化するか(推奨)、判断待ち専用チャンネル #muse-decide を足すか(推奨)、巡回頻度、放置claimの解除権限、Slackの名義、済んだ確認待ちの消し方。詳細 threads-ando: notes/muse-handoff-2026-12-06_muse-interlink-roles.md §3
