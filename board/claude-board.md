@@ -263,3 +263,4 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 2027-01-02 / Scape Note: ビジネスニュース版(トップ・記事・地球儀)を追加。詳細 scape-note-learning: notes/muse-handoff-2027-01-02_business-edition.md
 - 2027-01-02 / Scape Note: note記事をサイトに載せる流れを依頼。詳細 threads-ando: notes/muse-handoff-2027-01-02_note-to-site.md
 - 2027-01-02 / Scape Note: 地球儀の矢印を立体に、登場と画面移動の演出を追加。詳細 scape-note-learning: docs/NEWS.md
+- 2027-01-02 / 見回り・監視のクレジット点検: PM の高頻度監視(りと操作盤15分・chiri-site監視30分・Scape Note操作盤毎時)の統合と、作成中の30分見回りを作らない提案。PM チャットへの送信は未達(PC につながらず) → PC が戻ったら PM に渡す。詳細 threads-ando: notes/muse-handoff-2027-01-02_heartbeat-credit-audit.md
