@@ -180,6 +180,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [完了] 2026-12-30 02:00 JST / 事業承継 候補5件の判断パック(順位・キル基準・推奨セット・問い合わせの質問と判定基準・すぐできること) / threads-ando: notes/muse-handoff-2026-12-30_business-succession-decision-pack.md / ユーザー判断が要る(期限 1/3)
 - [完了] 2026-12-31 02:10 JST / CrowdWorks 判断パック(ID1225 の再評価と判定基準・貼れる文面3点・能動探索の型・推奨セット) / threads-ando: notes/muse-handoff-2026-12-31_crowdworks-revenue-pack.md / ユーザー判断が要る
 - [完了] 2027-01-01 02:20 JST / 2027年1月の収益最短ポートフォリオ(統合ランキング・1月カレンダー・推奨セット・止めるもの・判断なしで進める範囲) / threads-ando: notes/muse-handoff-2027-01-01_january-revenue-portfolio.md / ユーザー判断が要る(期限 1/3)
+- [完了] 2027-01-01 23:55 JST / 1月ポートフォリオの推奨セット1〜5をユーザーが承認(ID1225 の送信は副業規程の確認の一言が来てから) / threads-ando: notes/muse-handoff-2027-01-01_january-revenue-portfolio.md の「決定」節
 
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
