@@ -270,3 +270,4 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 2027-01-02 / Scape Note: note記事をサイトに載せる流れを依頼。詳細 threads-ando: notes/muse-handoff-2027-01-02_note-to-site.md
 - 2027-01-02 / Scape Note: 地球儀の矢印を立体に、登場と画面移動の演出を追加。詳細 scape-note-learning: docs/NEWS.md
 - 2027-01-02 / 見回り・監視のクレジット点検: PM の高頻度監視(りと操作盤15分・chiri-site監視30分・Scape Note操作盤毎時)の統合と、作成中の30分見回りを作らない提案。→ 渡した: PM 1/2 08:51(受け取り確認済み)。詳細 threads-ando: notes/muse-handoff-2027-01-02_heartbeat-credit-audit.md
+- 2027-01-02 / ツバキ・ナカシマ(インド): FB返却済み、PM チャットへの送信は未達(Chrome につながらず)。PM は申し送りを読んで事務の key:scape/panel-pickup-gate-rerequest-0102-1403 を閉じ、インド市場→本投稿の順で森さんに承認依頼(1/6 までに出すか expires_at を 1/10 まで延ばすか)。詳細 threads-ando: notes/muse-handoff-2027-01-02_tsubaki-india-fb.md
