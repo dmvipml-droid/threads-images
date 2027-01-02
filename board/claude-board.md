@@ -17,6 +17,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - 質問や確認待ちが発生したら「確認待ち」に書く
 
 ## 完了ログ
+- [完了] 2027-01-02 15:45 JST / ジェトロ本文画像 v3(矢印の数字を本文に一致、本文に出ない63件を外した) / threads-ando: notes/muse-handoff-2027-01-02_jetro-map-v3.md / 次の担当: Muse PM(DMVIPML無印)
 - [完了] 2027-01-02 08:29 JST / Scape Note 週次PDCA(12/27〜1/2、12/13〜12/26 の2週分を統合) / threads-ando: notes/muse-handoff-2027-01-02_scape-pdca.md / ユーザーの判断が要る(下の確認待ち。1件は本日14:00まで)
 - [完了] 2027-01-02 00:55 JST / 地理サイト学習版: 位置の数値指定・つながりの図・表示の整理 / scape-note-learning main: notes/muse-handoff-2027-01-02_xy-layout.md
 - [完了] 2027-01-02 00:10 JST / 地理サイト学習版: 管理画面にCSVの一括取り込み・記事の部品追加・使い方タブを追加 / scape-note-learning main: notes/muse-handoff-2027-01-02_csv-help.md
