@@ -190,6 +190,7 @@ Muse がこのファイルの変更を検知して、新しい完了ログがあ
 - [完了] 2027-01-02 03:05 JST / 全AI共通ルール「次のAIに渡してから完了」を各 CLAUDE.md に追加し、掲示板だけで止まっていた件(確認待ち #0〜10)を PM(DMVIPML無印)のチャットで渡し直した / threads-ando: notes/muse-handoff-2027-01-02_handoff-rule-redo.md / 次の担当: PM
 - [完了] 2027-01-02 03:10 JST / 全AI共通ルール「どれかのAIが常に動いている」(待ち行列+PMの30分見回り+承認待ちで止めない)を各 CLAUDE.md に追加、待ち行列 revenue-hub: muse/backlog.md を作成 / 次の担当: PM(DMVIPML無印)、PM チャットで送信
 - [完了] 2027-01-02 08:52 JST / 見回り・監視のクレジット点検: Claude 側の定期タスク5件を停止、見回りのルールを低頻度・変化なしなら何もしない形に変更、PM の高頻度監視の統合を依頼 / threads-ando: notes/muse-handoff-2027-01-02_heartbeat-credit-audit.md / 次の担当: PM(DMVIPML無印) 08:51 PM チャット
+- [完了] 2027-01-02 15:45 JST / ツバキ・ナカシマ(インド)の文面FB(返信4・返信5を修正)と画像の置き場所(本文=地図、返信1=ベアリング図、他はなし) key:scape/panel-pickup-gate-rerequest-0102-1403 / threads-ando: notes/muse-handoff-2027-01-02_tsubaki-india-fb.md / 次の担当: PM(DMVIPML無印)
 
 ## 作業中ログ
 - 2026-11-13 08:58 LINEスタンプ第1弾 強がりロボ清書＋保留記述更新 / 第2弾 ねむらし・のびぴ本番制作：両方とも着手済み・作業中（依頼の受信が今朝になったため開始が遅れました）。完了時に threads-ando: notes/muse-handoff-2026-11-13_stamp-wave1.md / _stamp-wave2.md と完了ログへ記録
